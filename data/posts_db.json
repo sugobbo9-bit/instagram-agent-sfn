@@ -11729,6 +11729,64 @@
       "metrics": {},
       "performance_tier": null,
       "derivatives_created": []
+    },
+    {
+      "post_id": "18162839068512464",
+      "local_id": "draft_033",
+      "publication_date": "2026-11-30T14:54:11.098820+00:00",
+      "format": "carousel",
+      "topic": "mentol na boca e desempenho no calor: sensação térmica muda, temperatura central não",
+      "content_pillar": "heat",
+      "hook": "No calor, o mentol te faz sentir frio — sem baixar 1 grau do seu corpo.",
+      "caption": "No calor, a gente associa 'sentir frio' a 'estar mais frio'. O mentol vive exatamente dessa confusão.\n\nMentol e gelo ativam o mesmo receptor de frio (TRPM8) na boca e na pele. O cérebro lê o sinal, o desconforto do calor cai — mas a sua temperatura central não muda. É percepção, não resfriamento.\n\nO detalhe mais interessante: num estudo com 11 corredores num 5 km a 33 °C (Stevens, 2016), o bochecho de mentol melhorou o tempo (25,3 vs 26,0 min), enquanto a raspadinha de gelo — que de fato baixou a temperatura central em 0,3 °C — não melhorou. A percepção mexeu o ponteiro; o resfriamento real, não.\n\nAntes de tratar isso como regra: a meta-análise mais ampla (Gavel, 2024; 10 estudos) encontrou efeito pequeno e não significativo no desempenho geral (DMP 0,12; p=0,23), com possível ganho pequeno no endurance no calor. Ou seja: evidência mista, vale testar, não é bala de prata.\n\nE o alerta que importa: mentol te faz sentir mais fresco sem te deixar mais fresco. Não use a sensação pra ignorar os sinais de calor do corpo.\n\nFontes: Stevens CJ et al. Scand J Med Sci Sports. 2016;26(10):1209-16. | Gavel EH et al. Sports Med Open. 2024;10:18.",
+      "cta": "Salva e manda pro parceiro que jura que bochechar mentol 'abaixa a temperatura'.",
+      "scientific_sources": [
+        {
+          "title": "Running performance and thermal sensation in the heat are improved with menthol mouth rinse but not ice slurry ingestion",
+          "authors": "Stevens CJ, Thoseby B, Sculley DV, Callister R, Taylor L, Dascombe BJ",
+          "journal": "Scandinavian Journal of Medicine & Science in Sports",
+          "year": 2016,
+          "volume": "26",
+          "issue": "10",
+          "pages": "1209-1216",
+          "doi": "10.1111/sms.12555",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26408395/",
+          "level": "B"
+        },
+        {
+          "title": "How Cool is That? The Effects of Menthol Mouth Rinsing on Exercise Capacity and Performance: A Systematic Review and Meta-analysis",
+          "authors": "Gavel EH, Barreto G, Hawke KV, Stellingwerff T, James LJ, Saunders B, Logan-Sprenger HM",
+          "journal": "Sports Medicine - Open",
+          "year": 2024,
+          "volume": "10",
+          "issue": "1",
+          "pages": "18",
+          "doi": "10.1186/s40798-024-00679-8",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881929/",
+          "level": "A"
+        }
+      ],
+      "creative_files": [
+        "content/drafts/draft_033/slide_01.png",
+        "content/drafts/draft_033/slide_02.png",
+        "content/drafts/draft_033/slide_03.png",
+        "content/drafts/draft_033/slide_04.png",
+        "content/drafts/draft_033/slide_05.png",
+        "content/drafts/draft_033/slide_06.png"
+      ],
+      "experiment_tags": [
+        "hook:contrarian",
+        "topic:mentol",
+        "format:carousel",
+        "visual:foto",
+        "time:12brt",
+        "family:calor-termorregulacao"
+      ],
+      "metrics": {},
+      "performance_tier": null,
+      "derivatives_created": [],
+      "ghost_post_id": "6b0d8e1584e80500015e24f6",
+      "ghost_url": "https://somente-os-fatos-nutricao.ghost.io/mentol-calor-sensacao-termica-desempenho-ciencia/"
     }
   ]
 }

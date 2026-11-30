@@ -800,3 +800,10 @@
 {"ts": "2026-11-27T20:41:01.467666+00:00", "level": "INFO", "msg": "Fila sem itens aprovados. Nada a publicar."}
 {"ts": "2026-11-28T19:32:08.492579+00:00", "level": "INFO", "msg": "Fila sem itens aprovados. Nada a publicar."}
 {"ts": "2026-11-29T19:55:20.373371+00:00", "level": "INFO", "msg": "Fila sem itens aprovados. Nada a publicar."}
+{"ts": "2026-11-30T14:53:31.098235+00:00", "level": "INFO", "msg": "Publicando draft_033 (carousel) \u2014 mentol na boca e desempenho no calor: sensacao termica muda, temperatura central nao"}
+{"ts": "2026-11-30T14:53:31.102396+00:00", "level": "INFO", "msg": "Quality gate aprovado."}
+{"ts": "2026-11-30T14:53:31.102476+00:00", "level": "INFO", "msg": "6 imagens: https://raw.githubusercontent.com/sugobbo9-bit/instagram-agent-sfn/main/content/drafts/draft_033/slide_01.png"}
+{"ts": "2026-11-30T14:53:33.910191+00:00", "level": "INFO", "msg": "Todas as imagens acessiveis publicamente."}
+{"ts": "2026-11-30T14:54:02.312477+00:00", "level": "INFO", "msg": "6 containers filhos criados."}
+{"ts": "2026-11-30T14:54:11.098606+00:00", "level": "INFO", "msg": "PUBLICADO: draft_033 -> media_id 18162839068512464"}
+{"ts": "2026-11-30T14:54:11.122099+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}
