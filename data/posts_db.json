@@ -11787,6 +11787,63 @@
       "derivatives_created": [],
       "ghost_post_id": "6b0d8e1584e80500015e24f6",
       "ghost_url": "https://somente-os-fatos-nutricao.ghost.io/mentol-calor-sensacao-termica-desempenho-ciencia/"
+    },
+    {
+      "post_id": "18093684947259523",
+      "local_id": "vs_027",
+      "publication_date": "2026-11-30T20:15:53.786378+00:00",
+      "format": "carousel",
+      "topic": "gel de carboidrato: Maurten Gel 100 (hidrogel) vs Probiótica Carb-Up Gel Super Fórmula (rótulo lado a lado)",
+      "content_pillar": "products",
+      "hook": "Maurten Gel 100 vs. Carb-Up Super Fórmula. Só o rótulo.",
+      "caption": "Lado a lado, só com o que está no rótulo. Sem nota e sem vencedor: a escolha depende da sua prova, do seu estômago e do seu bolso.\n\nMaurten Gel 100: sachê de 40 g, 100 kcal, 25 g de carboidrato (glicose e frutose, 0,8:1), 20 mg de sódio, sem cafeína. Usa tecnologia de hidrogel (alginato de sódio); há uma versão Caf 100, com 100 mg de cafeína.\n\nProbiótica Carb-Up Gel Super Fórmula (sabor Chocolate): sachê de 30 g, 80 kcal, 20 g de carboidrato (maltodextrina, frutose e dextrose), 89 mg de sódio, 78 mg de magnésio, sem cafeína; há a versão Carb-Up Black, com cafeína.\n\nSão dois jeitos de levar carboidrato em gel para o treino.\n\nDados dos rótulos e sites oficiais, consultados em 30/11/2026. O rótulo da Maurten consultado é o da versão vendida nos EUA; a embalagem vendida no Brasil pode ter diferenças. As tabelas são dos sabores acima; outros sabores podem mudar os números.\n\nQue dupla você quer ver lado a lado? 👇\n\nReferências:\n• Jeukendrup A. A step towards personalized sports nutrition: carbohydrate intake during exercise. Sports Med. 2014;44(Suppl 1):S25–33.\n• Baker LB. Sweating rate and sweat sodium concentration in athletes. Sports Med. 2017;47(Suppl 1):111–128.\n\nImagens: fotos de produto dos sites oficiais da Maurten e da Probiótica.\n\n#nutricaoesportiva #geldecarboidrato #corrida #ciclismo #triathlon #maratona #endurance",
+      "cta": "Que dupla você quer ver lado a lado?",
+      "scientific_sources": [
+        {
+          "title": "A step towards personalized sports nutrition: carbohydrate intake during exercise",
+          "authors": "Jeukendrup A",
+          "journal": "Sports Medicine",
+          "year": 2014,
+          "volume": "44",
+          "issue": "Suppl 1",
+          "pages": "S25-33",
+          "doi": "10.1007/s40279-014-0148-z",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24791914/",
+          "level": "B"
+        },
+        {
+          "title": "Sweating Rate and Sweat Sodium Concentration in Athletes: A Review of Methodology and Intra/Interindividual Variability",
+          "authors": "Baker LB",
+          "journal": "Sports Medicine",
+          "year": 2017,
+          "volume": "47",
+          "issue": "Suppl 1",
+          "pages": "111-128",
+          "doi": "10.1007/s40279-017-0691-5",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28332116/",
+          "level": "B"
+        }
+      ],
+      "creative_files": [
+        "content/drafts/vs_027/slide_01.png",
+        "content/drafts/vs_027/slide_02.png",
+        "content/drafts/vs_027/slide_03.png",
+        "content/drafts/vs_027/slide_04.png",
+        "content/drafts/vs_027/slide_05.png",
+        "content/drafts/vs_027/slide_06.png",
+        "content/drafts/vs_027/slide_07.png",
+        "content/drafts/vs_027/slide_08.png"
+      ],
+      "experiment_tags": [
+        "format:carousel",
+        "template:versus",
+        "series:marca-vs-marca",
+        "category:gel-carbo",
+        "pair:maurten-probiotica"
+      ],
+      "metrics": {},
+      "performance_tier": null,
+      "derivatives_created": []
     }
   ]
 }

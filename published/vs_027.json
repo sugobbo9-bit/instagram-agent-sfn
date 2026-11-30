@@ -1,0 +1,239 @@
+{
+  "local_id": "vs_027",
+  "format": "carousel",
+  "template": "versus",
+  "series": "marca-vs-marca",
+  "comparativo": true,
+  "distinct_formulas": true,
+  "status": "published",
+  "created_at": "2026-11-30T00:00:00Z",
+  "topic": "gel de carboidrato: Maurten Gel 100 (hidrogel) vs Probiótica Carb-Up Gel Super Fórmula (rótulo lado a lado)",
+  "content_pillar": "products",
+  "hook": "Maurten Gel 100 vs. Carb-Up Super Fórmula. Só o rótulo.",
+  "experiment_tags": [
+    "format:carousel",
+    "template:versus",
+    "series:marca-vs-marca",
+    "category:gel-carbo",
+    "pair:maurten-probiotica"
+  ],
+  "username": "@sofatosnutricao",
+  "design": {
+    "bg": "#F1ECE4",
+    "text_color": "#1F1E1B",
+    "ink2": "#6B665C",
+    "accent": "#4F6B2A"
+  },
+  "products": [
+    {
+      "name": "Maurten Gel 100",
+      "brand": "Maurten",
+      "image": "content/drafts/vs_027/img/maurten_gel100.jpg",
+      "label_source": {
+        "url": "https://www.maurten.com/products/gel-100-box-us",
+        "consulted": "2026-11-30",
+        "notes": "Nutrition Facts (versão EUA): sachê 40 g, 100 kcal, 25 g carbo (25 g açúcares), 20 mg sódio, 0 g gordura/proteína. Texto da página: glicose + frutose 0,8:1; tecnologia de hidrogel (ingredientes: água, glicose, frutose, alginato de sódio, ácido glucônico, carbonato de cálcio). Sem cafeína (há versão Gel 100 Caf 100, com 100 mg)."
+      }
+    },
+    {
+      "name": "Probiótica Carb-Up Gel Super Fórmula",
+      "brand": "Probiótica",
+      "image": "content/drafts/vs_027/img/carbup_gel_super_formula.jpg",
+      "label_source": {
+        "url": "https://www.probiotica.com.br/carb-up-gel-super-formula-10-saches-c--30g/p",
+        "consulted": "2026-11-30",
+        "notes": "Informação Nutricional (sabor Chocolate, imagem no site): porção 30 g (1 sachê), 80 kcal, 20 g carbo (6,6 g açúcares), 89 mg sódio, 78 mg magnésio; não contém proteína/gordura significativa. Carbo: maltodextrina, frutose e dextrose. Sem cafeína (há a versão Carb-Up Black, com cafeína). Caixa com 10 sachês."
+      }
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "vs": true,
+      "headline": "Dois géis.\nSó o rótulo.",
+      "items": [
+        {
+          "image": "content/drafts/vs_027/img/maurten_gel100.jpg",
+          "mode": "multiply",
+          "label": "Maurten Gel 100"
+        },
+        {
+          "image": "content/drafts/vs_027/img/carbup_gel_super_formula.jpg",
+          "mode": "multiply",
+          "label": "Carb-Up Super Fórmula"
+        }
+      ],
+      "tagline": "Sem nota. Sem vencedor."
+    },
+    {
+      "type": "metric",
+      "headline": "Tamanho do sachê",
+      "values": [
+        {
+          "value": "40 g"
+        },
+        {
+          "value": "30 g"
+        }
+      ]
+    },
+    {
+      "type": "metric",
+      "headline": "Carboidrato por sachê",
+      "values": [
+        {
+          "value": "25 g"
+        },
+        {
+          "value": "20 g"
+        }
+      ],
+      "footnote": "Tabelas dos sabores consultados (Maurten versão EUA; Carb-Up Chocolate)."
+    },
+    {
+      "type": "metric",
+      "headline": "Energia por sachê",
+      "values": [
+        {
+          "value": "100 kcal"
+        },
+        {
+          "value": "80 kcal"
+        }
+      ]
+    },
+    {
+      "type": "metric",
+      "headline": "De onde vem o carbo",
+      "values": [
+        {
+          "value": "Glicose + frutose",
+          "note": "0,8 de frutose para 1 de glicose"
+        },
+        {
+          "value": "Maltodextrina, frutose e dextrose",
+          "note": "proporção não informada"
+        }
+      ]
+    },
+    {
+      "type": "metric",
+      "headline": "Sódio por sachê",
+      "values": [
+        {
+          "value": "20 mg"
+        },
+        {
+          "value": "89 mg"
+        }
+      ]
+    },
+    {
+      "type": "metric",
+      "headline": "O que mais vem dentro",
+      "values": [
+        {
+          "value": "Tecnologia de hidrogel",
+          "note": "à base de alginato de sódio"
+        },
+        {
+          "value": "Magnésio",
+          "note": "78 mg por sachê"
+        }
+      ],
+      "footnote": "Nenhum dos dois traz cafeína; cada marca tem uma versão à parte com cafeína (Gel 100 Caf e Carb-Up Black)."
+    },
+    {
+      "type": "fact",
+      "label": "O que o rótulo não diz",
+      "headline": "Como ler esses números.",
+      "body": "Num esforço longo, a conta que importa é carboidrato por hora. Até cerca de 60 g/h, o corpo dá conta de uma fonte só, como glicose ou maltodextrina. Acima disso, a recomendação é somar essa fonte com frutose, que usa outro transportador no intestino — é assim que se chega a até ~90 g/h.\n\nO sódio de um sachê é pequeno perto do que sai no suor: de ~230 a ~2.000 mg por litro, conforme a pessoa e o clima. 'Hidrogel' é o nome de uma tecnologia de gelificação à base de alginato.",
+      "source": "Rótulos e sites oficiais Maurten (Gel 100, versão EUA) e Probiótica (Carb-Up Gel Super Fórmula, Chocolate), consultados em 30/11/2026.\nJeukendrup A. Sports Med. 2014;44(S1):S25‑33. Baker LB. Sports Med. 2017;47(S1):111‑128.",
+      "cta": "Que dupla você quer ver lado a lado?"
+    }
+  ],
+  "caption": "Lado a lado, só com o que está no rótulo. Sem nota e sem vencedor: a escolha depende da sua prova, do seu estômago e do seu bolso.\n\nMaurten Gel 100: sachê de 40 g, 100 kcal, 25 g de carboidrato (glicose e frutose, 0,8:1), 20 mg de sódio, sem cafeína. Usa tecnologia de hidrogel (alginato de sódio); há uma versão Caf 100, com 100 mg de cafeína.\n\nProbiótica Carb-Up Gel Super Fórmula (sabor Chocolate): sachê de 30 g, 80 kcal, 20 g de carboidrato (maltodextrina, frutose e dextrose), 89 mg de sódio, 78 mg de magnésio, sem cafeína; há a versão Carb-Up Black, com cafeína.\n\nSão dois jeitos de levar carboidrato em gel para o treino.\n\nDados dos rótulos e sites oficiais, consultados em 30/11/2026. O rótulo da Maurten consultado é o da versão vendida nos EUA; a embalagem vendida no Brasil pode ter diferenças. As tabelas são dos sabores acima; outros sabores podem mudar os números.\n\nQue dupla você quer ver lado a lado? 👇\n\nReferências:\n• Jeukendrup A. A step towards personalized sports nutrition: carbohydrate intake during exercise. Sports Med. 2014;44(Suppl 1):S25–33.\n• Baker LB. Sweating rate and sweat sodium concentration in athletes. Sports Med. 2017;47(Suppl 1):111–128.\n\nImagens: fotos de produto dos sites oficiais da Maurten e da Probiótica.\n\n#nutricaoesportiva #geldecarboidrato #corrida #ciclismo #triathlon #maratona #endurance",
+  "cta": "Que dupla você quer ver lado a lado?",
+  "scientific_sources": [
+    {
+      "title": "A step towards personalized sports nutrition: carbohydrate intake during exercise",
+      "authors": "Jeukendrup A",
+      "journal": "Sports Medicine",
+      "year": 2014,
+      "volume": "44",
+      "issue": "Suppl 1",
+      "pages": "S25-33",
+      "doi": "10.1007/s40279-014-0148-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24791914/",
+      "level": "B"
+    },
+    {
+      "title": "Sweating Rate and Sweat Sodium Concentration in Athletes: A Review of Methodology and Intra/Interindividual Variability",
+      "authors": "Baker LB",
+      "journal": "Sports Medicine",
+      "year": 2017,
+      "volume": "47",
+      "issue": "Suppl 1",
+      "pages": "111-128",
+      "doi": "10.1007/s40279-017-0691-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28332116/",
+      "level": "B"
+    }
+  ],
+  "image_credits": [
+    {
+      "slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "label": "Maurten Gel 100",
+      "kind": "packshot",
+      "title": "Maurten-Gel-100.jpg",
+      "creator": "Maurten AB",
+      "license": "foto oficial do produto (uso editorial)",
+      "source_url": "https://www.maurten.com/products/gel-100-box-us",
+      "changes": "fundo aparado"
+    },
+    {
+      "slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "label": "Probiótica Carb-Up Gel Super Fórmula",
+      "kind": "packshot",
+      "title": "PROB-Carb-Up-Super-Formula-Chocolate.jpg",
+      "creator": "Probiótica (Grupo Supley)",
+      "license": "foto oficial do produto (uso editorial)",
+      "source_url": "https://www.probiotica.com.br/carb-up-gel-super-formula-10-saches-c--30g/p",
+      "changes": "fundo aparado"
+    }
+  ],
+  "notes": "Dados de rótulo conferidos em 2026-11-30 nas páginas oficiais. Maurten Gel 100 (Nutrition Facts US): sachê 40 g, 100 kcal, 25 g carbo (25 g açúcares), 20 mg sódio, 0 g gordura/proteína; glicose+frutose 0,8:1; hidrogel de alginato de sódio; sem cafeína (Caf 100 à parte). Probiótica Carb-Up Gel Super Fórmula (Chocolate, imagem da tabela no site): porção 30 g, 80 kcal, 20 g carbo (6,6 g açúcares), 89 mg sódio, 78 mg magnésio; maltodextrina, frutose e dextrose; sem cafeína (Carb-Up Black à parte). distinct_formulas:true — hidrogel (alginato) x gel comum. Sem julgamento de valor.",
+  "creative_files": [
+    "content/drafts/vs_027/slide_01.png",
+    "content/drafts/vs_027/slide_02.png",
+    "content/drafts/vs_027/slide_03.png",
+    "content/drafts/vs_027/slide_04.png",
+    "content/drafts/vs_027/slide_05.png",
+    "content/drafts/vs_027/slide_06.png",
+    "content/drafts/vs_027/slide_07.png",
+    "content/drafts/vs_027/slide_08.png"
+  ],
+  "face_check": {
+    "checked": 2,
+    "unverified": [],
+    "with_faces": []
+  },
+  "post_id": "18093684947259523",
+  "published_at": "2026-11-30T20:15:53.786378+00:00"
+}

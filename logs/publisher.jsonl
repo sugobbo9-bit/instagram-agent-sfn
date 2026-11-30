@@ -807,3 +807,10 @@
 {"ts": "2026-11-30T14:54:02.312477+00:00", "level": "INFO", "msg": "6 containers filhos criados."}
 {"ts": "2026-11-30T14:54:11.098606+00:00", "level": "INFO", "msg": "PUBLICADO: draft_033 -> media_id 18162839068512464"}
 {"ts": "2026-11-30T14:54:11.122099+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}
+{"ts": "2026-11-30T20:15:06.411320+00:00", "level": "INFO", "msg": "Publicando vs_027 (carousel) \u2014 gel de carboidrato: Maurten Gel 100 (hidrogel) vs Probi\u00f3tica Carb-Up Gel Super F\u00f3rmula"}
+{"ts": "2026-11-30T20:15:06.415327+00:00", "level": "INFO", "msg": "Quality gate aprovado."}
+{"ts": "2026-11-30T20:15:06.415416+00:00", "level": "INFO", "msg": "8 imagens: https://raw.githubusercontent.com/sugobbo9-bit/instagram-agent-sfn/main/content/drafts/vs_027/slide_01.png"}
+{"ts": "2026-11-30T20:15:07.668097+00:00", "level": "INFO", "msg": "Todas as imagens acessiveis publicamente."}
+{"ts": "2026-11-30T20:15:45.514647+00:00", "level": "INFO", "msg": "8 containers filhos criados."}
+{"ts": "2026-11-30T20:15:53.786207+00:00", "level": "INFO", "msg": "PUBLICADO: vs_027 -> media_id 18093684947259523"}
+{"ts": "2026-11-30T20:15:53.843337+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}
