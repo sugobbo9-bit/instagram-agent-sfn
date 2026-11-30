@@ -1433,6 +1433,17 @@
       "notes": "marca x marca — category:nitrato-beterraba, pair:dux-dobro",
       "published_at": "2026-11-22T19:58:52.367931+00:00",
       "post_id": "17965628274208304"
+    },
+    {
+      "local_id": "draft_033",
+      "format": "carousel",
+      "topic": "mentol na boca e desempenho no calor: sensacao termica muda, temperatura central nao",
+      "hook": "No calor, o mentol te faz sentir frio — sem baixar 1 grau do seu corpo.",
+      "status": "approved",
+      "created_at": "2026-11-30T00:00:00Z",
+      "scheduled_for": null,
+      "priority": 1,
+      "notes": "Tema novo (Step 3c): mentol/TRPM8 no calor — sensacao termica cai mas temperatura central nao muda; myth-buster contrarian, foto, slot 12h BRT. Fontes: Stevens 2016 (RCT n=11, 5km 33C: bochecho mentol melhorou 25.3 vs 26.0 min, gelo baixou 0.3C mas nao melhorou) nivel B + Gavel 2024 (meta 10 estudos, SMD 0.12 p=0.23, nao significativo, evidencia mista) nivel A. Familia nova: calor/termorregulacao."
     }
   ]
 }

@@ -1,0 +1,170 @@
+{
+  "local_id": "draft_033",
+  "format": "carousel",
+  "status": "rendered",
+  "created_at": "2026-11-30T00:00:00Z",
+  "topic": "mentol na boca e desempenho no calor: sensação térmica muda, temperatura central não",
+  "content_pillar": "heat",
+  "hook": "No calor, o mentol te faz sentir frio — sem baixar 1 grau do seu corpo.",
+  "experiment_tags": [
+    "hook:contrarian",
+    "topic:mentol",
+    "format:carousel",
+    "visual:foto",
+    "time:12brt",
+    "family:calor-termorregulacao"
+  ],
+  "username": "@sofatosnutricao",
+  "design": {
+    "bg": "#0A0A0A",
+    "text_color": "#F5F5F0",
+    "accent": "#D4FF00",
+    "padding": 80
+  },
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "O MITO",
+      "headline": "Sentir frio\nnão é estar frio.",
+      "body": null,
+      "label": null,
+      "image": {
+        "path": "/tmp/img/draft_033/cover/cand_01.jpg",
+        "focus": "center 50%"
+      },
+      "divider": false
+    },
+    {
+      "type": "problem",
+      "label": "A PROMESSA",
+      "headline": "O 'resfriamento' que te vendem",
+      "body": "Géis, toalhas e bebidas 'refrescantes' com mentol prometem abaixar sua temperatura e render mais no calor.\n\nBochechar algo mentolado daria um 'choque de frio' contra o superaquecimento.\n\nA sensação é real. O resfriamento, não.",
+      "image": {
+        "path": "/tmp/img/draft_033/s2/cand_04.jpg",
+        "focus": "center 55%"
+      },
+      "divider": true
+    },
+    {
+      "type": "insight",
+      "label": "COMO FUNCIONA",
+      "headline": "Ativa o sensor, não o termômetro",
+      "body": "O frio de verdade e o mentol apertam o mesmo botão: o receptor TRPM8, o sensor de frio da sua pele e da sua boca.\n\nO cérebro lê esse sinal como 'estou mais fresco' e o desconforto do calor cai. Só que nada no corpo esfriou: o mentol engana o sensor sem tocar na sua temperatura central.\n\nÉ um truque de percepção — não de termodinâmica.",
+      "divider": true
+    },
+    {
+      "type": "evidence",
+      "label": "A EVIDÊNCIA",
+      "headline": "A percepção mexeu o ponteiro. O gelo, não.",
+      "body": "Estudo com 11 corredores, 5 km a 33 °C (Stevens, 2016):\n\n• Bochecho de mentol: ritmo melhorou (25,3 vs 26,0 min) e a sensação de calor caiu.\n• Raspadinha de gelo, que de fato baixou a temperatura central em 0,3 °C: não melhorou o tempo.\n\nNesse teste, sentir-se fresco rendeu mais que estar fresco. Amostra pequena — não é lei.",
+      "divider": true
+    },
+    {
+      "type": "practical",
+      "label": "NA PRÁTICA",
+      "headline": "Vale testar — com a cabeça no lugar",
+      "body": "A meta-análise maior (10 estudos) achou efeito pequeno e não significativo: pode haver ganho no endurance no calor, longe de garantido.\n\nQuer testar? Bochecho leve de mentol, sem engolir — barato, legal, zero peso no estômago.\n\nMas atenção: você vai se sentir mais fresco sem estar. Não ignore os sinais de calor do corpo.",
+      "image": {
+        "path": "/tmp/img/draft_033/s5/cand_01.jpg",
+        "focus": "center 45%"
+      },
+      "divider": true
+    },
+    {
+      "type": "cta",
+      "headline": "No calor, confie no termômetro — não só na boca.",
+      "body": "Salva pra sua próxima prova quente e manda pro parceiro que jura que mentol 'resfria'.",
+      "label": null,
+      "divider": false
+    }
+  ],
+  "caption": "No calor, a gente associa 'sentir frio' a 'estar mais frio'. O mentol vive exatamente dessa confusão.\n\nMentol e gelo ativam o mesmo receptor de frio (TRPM8) na boca e na pele. O cérebro lê o sinal, o desconforto do calor cai — mas a sua temperatura central não muda. É percepção, não resfriamento.\n\nO detalhe mais interessante: num estudo com 11 corredores num 5 km a 33 °C (Stevens, 2016), o bochecho de mentol melhorou o tempo (25,3 vs 26,0 min), enquanto a raspadinha de gelo — que de fato baixou a temperatura central em 0,3 °C — não melhorou. A percepção mexeu o ponteiro; o resfriamento real, não.\n\nAntes de tratar isso como regra: a meta-análise mais ampla (Gavel, 2024; 10 estudos) encontrou efeito pequeno e não significativo no desempenho geral (DMP 0,12; p=0,23), com possível ganho pequeno no endurance no calor. Ou seja: evidência mista, vale testar, não é bala de prata.\n\nE o alerta que importa: mentol te faz sentir mais fresco sem te deixar mais fresco. Não use a sensação pra ignorar os sinais de calor do corpo.\n\nFontes: Stevens CJ et al. Scand J Med Sci Sports. 2016;26(10):1209-16. | Gavel EH et al. Sports Med Open. 2024;10:18.",
+  "cta": "Salva e manda pro parceiro que jura que bochechar mentol 'abaixa a temperatura'.",
+  "scientific_sources": [
+    {
+      "title": "Running performance and thermal sensation in the heat are improved with menthol mouth rinse but not ice slurry ingestion",
+      "authors": "Stevens CJ, Thoseby B, Sculley DV, Callister R, Taylor L, Dascombe BJ",
+      "journal": "Scandinavian Journal of Medicine & Science in Sports",
+      "year": 2016,
+      "volume": "26",
+      "issue": "10",
+      "pages": "1209-1216",
+      "doi": "10.1111/sms.12555",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26408395/",
+      "level": "B"
+    },
+    {
+      "title": "How Cool is That? The Effects of Menthol Mouth Rinsing on Exercise Capacity and Performance: A Systematic Review and Meta-analysis",
+      "authors": "Gavel EH, Barreto G, Hawke KV, Stellingwerff T, James LJ, Saunders B, Logan-Sprenger HM",
+      "journal": "Sports Medicine - Open",
+      "year": 2024,
+      "volume": "10",
+      "issue": "1",
+      "pages": "18",
+      "doi": "10.1186/s40798-024-00679-8",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881929/",
+      "level": "A"
+    }
+  ],
+  "image_credits": [
+    {
+      "slides": [
+        1
+      ],
+      "label": "capa",
+      "title": "Fresh Mint Leaves",
+      "creator": "autor desconhecido",
+      "license": "CC0 1.0",
+      "source_url": "https://openverse.org/search/?q=Fresh%20Mint%20Leaves"
+    },
+    {
+      "slides": [
+        2
+      ],
+      "label": "a promessa",
+      "title": "A close-up of a glass of green drink garnished with mint",
+      "creator": "Abishkaar Chettri",
+      "license": "CC0 1.0",
+      "source_url": "https://openverse.org/search/?q=green%20drink%20garnished%20with%20mint"
+    },
+    {
+      "slides": [
+        5
+      ],
+      "label": "na pratica",
+      "title": "Athlete Water",
+      "creator": "Healthy Living",
+      "license": "CC0 1.0",
+      "source_url": "https://openverse.org/search/?q=Athlete%20Water"
+    }
+  ],
+  "article": {
+    "title": "Mentol no calor: por que você sente frio sem ficar mais frio",
+    "slug": "mentol-calor-sensacao-termica-desempenho-ciencia",
+    "excerpt": "Mentol na boca ativa os receptores de frio (TRPM8) e reduz o desconforto do calor — mas não baixa a temperatura central do corpo. Veja o que a evidência mostra sobre desempenho no calor e o alerta de segurança que ninguém comenta.",
+    "meta_title": "Mentol e desempenho no calor: o que a ciência mostra",
+    "tags": [
+      "Mentol",
+      "Calor",
+      "Termorregulação",
+      "Endurance",
+      "Desempenho"
+    ],
+    "html": "<p>Toda vez que algo gela a boca — um gole de bebida com mentol, uma bala de menta, um gel 'refrescante' — a gente tem a sensação imediata de ter esfriado. É aí que mora a confusão: <strong>sentir frio não é a mesma coisa que estar mais frio</strong>. E boa parte do marketing de produtos 'cooling' com mentol vive exatamente dessa confusão.</p>\n\n<h2>Mentol ativa o sensor de frio — não a sua temperatura</h2>\n\n<p>O mentol age sobre o <strong>TRPM8</strong>, o mesmo receptor de frio que o gelo ativa na sua pele e na sua boca. Quando ele dispara, o cérebro interpreta o sinal como 'estou mais fresco' e o desconforto térmico diminui. O ponto central: <strong>isso é um sinal de sensor, não uma queda de temperatura</strong>. Nenhum calor é removido do corpo. A sua temperatura central continua exatamente onde estava.</p>\n\n<p>Em outras palavras, o mentol engana o termostato da percepção sem mexer no termômetro de verdade. É um truque perceptual — útil, mas que precisa ser entendido para não ser perigoso.</p>\n\n<h2>A evidência: a percepção mexeu o ponteiro, o resfriamento real não</h2>\n\n<p>O exemplo mais ilustrativo vem de um estudo de Stevens e colegas (<em>Scandinavian Journal of Medicine &amp; Science in Sports</em>, 2016). Onze corredores treinados fizeram contrarrelógios de <strong>5 km a 33 °C</strong> em três condições: bochecho de mentol durante o esforço, ingestão de raspadinha de gelo (<em>ice slurry</em>) e controle.</p>\n\n<ul>\n<li><strong>Bochecho de mentol:</strong> melhorou o tempo de prova (25,3 vs 26,0 min no controle) e reduziu a sensação térmica — sem baixar a temperatura central.</li>\n<li><strong>Raspadinha de gelo:</strong> de fato reduziu a temperatura retal (em cerca de 0,3 °C), mas <em>não</em> melhorou o tempo (26,3 min).</li>\n</ul>\n\n<p>Ou seja: nesse teste, a intervenção que só mudou a <em>percepção</em> rendeu mais do que a que de fato esfriou o corpo. É um resultado contraintuitivo e interessante — mas com apenas 11 participantes, não é lei.</p>\n\n<h2>Quando a gente junta tudo, o efeito encolhe</h2>\n\n<p>Olhar um único estudo favorável é armadilha. A revisão sistemática mais ampla sobre bochecho de mentol (Gavel e colegas, <em>Sports Medicine - Open</em>, 2024), reunindo <strong>10 estudos</strong>, encontrou um efeito <strong>pequeno e não estatisticamente significativo</strong> no desempenho geral (diferença média padronizada de 0,12; IC 95% −0,08 a 0,31; p = 0,23). Os autores apontam um possível benefício pequeno especificamente no exercício de endurance, mas com certeza da evidência baixa.</p>\n\n<p>A leitura honesta é: <strong>a evidência é mista</strong>. O mentol pode dar uma vantagem pequena no calor para alguns, mas está longe de ser um resfriador confiável ou uma bala de prata de desempenho.</p>\n\n<table>\n<thead><tr><th>O que muda</th><th>O que NÃO muda</th></tr></thead>\n<tbody>\n<tr><td>Sensação térmica (você se sente mais fresco)</td><td>Temperatura central do corpo</td></tr>\n<tr><td>Conforto / percepção de esforço no calor</td><td>A carga de calor real sobre o organismo</td></tr>\n<tr><td>Possível ganho pequeno de desempenho (incerto)</td><td>A necessidade de hidratar e se refrescar de verdade</td></tr>\n</tbody>\n</table>\n\n<h2>Na prática (e o alerta de segurança)</h2>\n\n<p>Se quiser testar: um <strong>bochecho leve de solução de mentol, sem engolir</strong>, é barato, permitido e não pesa no estômago. Vale como experimento pessoal numa prova quente.</p>\n\n<p>Mas o ponto mais importante é de <strong>segurança</strong>: como o mentol te faz sentir mais fresco sem te deixar mais fresco, ele pode <em>mascarar</em> o estresse térmico. Não use a sensação de alívio para ignorar os sinais do corpo (tontura, calafrio, queda de rendimento abrupta, parar de suar). Para reduzir risco de verdade no calor, o que conta é resfriamento real (líquidos gelados, gelo, sombra, redução de ritmo) e hidratação — o mentol é, no máximo, um bônus perceptual.</p>\n\n<h2>Resumo</h2>\n\n<p>Mentol engana o cérebro, não o corpo. Ele reduz a sensação de calor via TRPM8 sem baixar a temperatura central, pode dar um ganho pequeno e incerto de desempenho no calor, e nunca substitui resfriamento e hidratação reais. Sentir frio não é estar frio.</p>\n\n<h2>Referências</h2>\n\n<ol>\n<li>Stevens CJ, Thoseby B, Sculley DV, Callister R, Taylor L, Dascombe BJ. Running performance and thermal sensation in the heat are improved with menthol mouth rinse but not ice slurry ingestion. <em>Scand J Med Sci Sports</em>. 2016;26(10):1209–1216. doi:10.1111/sms.12555</li>\n<li>Gavel EH, Barreto G, Hawke KV, Stellingwerff T, James LJ, Saunders B, Logan-Sprenger HM. How Cool is That? The Effects of Menthol Mouth Rinsing on Exercise Capacity and Performance: A Systematic Review and Meta-analysis. <em>Sports Med Open</em>. 2024;10(1):18. doi:10.1186/s40798-024-00679-8</li>\n</ol>\n",
+    "cover": "content/drafts/draft_033/cover.png",
+    "cover_alt": "Mentol no calor: você sente frio sem ficar mais frio — Somente os Fatos Nutrição"
+  },
+  "creative_files": [
+    "content/drafts/draft_033/slide_01.png",
+    "content/drafts/draft_033/slide_02.png",
+    "content/drafts/draft_033/slide_03.png",
+    "content/drafts/draft_033/slide_04.png",
+    "content/drafts/draft_033/slide_05.png",
+    "content/drafts/draft_033/slide_06.png"
+  ],
+  "face_check": {
+    "checked": 3,
+    "unverified": [],
+    "with_faces": []
+  }
+}
