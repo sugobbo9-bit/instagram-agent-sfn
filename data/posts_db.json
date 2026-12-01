@@ -11844,6 +11844,87 @@
       "metrics": {},
       "performance_tier": null,
       "derivatives_created": []
+    },
+    {
+      "post_id": "18126090824120364",
+      "local_id": "draft_034",
+      "publication_date": "2026-12-01T14:52:31.836919+00:00",
+      "format": "carousel",
+      "topic": "desidratação e desempenho de endurance (a 'regra dos 2%' e beber pela sede)",
+      "content_pillar": "hydration",
+      "hook": "A regra dos 2% de desidratação não vale pra prova de verdade.",
+      "caption": "Você provavelmente ouviu que perder 2% do peso em líquido já derruba o desempenho — e que por isso precisa beber sem parar. Esse número virou regra, mas vale saber de onde ele veio.\n\nA “regra dos 2%” foi estabelecida em testes de laboratório de intensidade fixa (clamped): o atleta mantém uma potência imposta até a exaustão, às vezes sem ventilação. Isso mede capacidade até a falha — não é uma prova. Quando a pesquisa usa contrarrelógio (ritmo livre, como numa prova de verdade), o quadro muda.\n\nO que as meta-análises mostram:\n• 5 contrarrelógios de ciclismo (Goulet, 2011): desidratar ~2,2% do peso não reduziu o desempenho (variação de +0,06%); intensidade e duração pesam muito mais que a desidratação.\n• 15 estudos (Goulet, 2013): sob ritmo livre, perda de até 4% do peso não prejudicou o desempenho; a “regra dos 2%” vem só dos protocolos de intensidade fixa.\n• Beber pela sede x cronograma fixo (Goulet & Hoffman, 2019): a sede usou metade do líquido e rendeu igual em provas de 1–2 h.\n\nNa prática: leve líquido e beba de acordo com a sede, em vez de seguir um cronograma rígido. Isso vale para esforços de até ~2 h, em clima temperado a quente e com ritmo autorregulado — ultramaratona e calor extremo têm suas próprias regras. E atenção ao outro extremo: beber demais “por garantia” pode causar hiponatremia, que é perigosa.\n\nFontes:\nGoulet ED. Br J Sports Med. 2011;45(14):1149-56. doi:10.1136/bjsm.2010.077966\nGoulet ED. Br J Sports Med. 2013;47(11):679-86. doi:10.1136/bjsports-2012-090958\nGoulet ED, Hoffman MD. Sports Med. 2019;49(2):221-232. doi:10.1007/s40279-018-01051-z",
+      "cta": "Salva e manda pro parceiro que bebe no cronômetro, não na sede.",
+      "scientific_sources": [
+        {
+          "title": "Effect of exercise-induced dehydration on time-trial exercise performance: a meta-analysis",
+          "authors": "Goulet ED",
+          "journal": "British Journal of Sports Medicine",
+          "year": 2011,
+          "volume": "45",
+          "issue": "14",
+          "pages": "1149-1156",
+          "doi": "10.1136/bjsm.2010.077966",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21454440/",
+          "level": "A"
+        },
+        {
+          "title": "Effect of exercise-induced dehydration on endurance performance: evaluating the impact of exercise protocols on outcomes using a meta-analytic procedure",
+          "authors": "Goulet ED",
+          "journal": "British Journal of Sports Medicine",
+          "year": 2013,
+          "volume": "47",
+          "issue": "11",
+          "pages": "679-686",
+          "doi": "10.1136/bjsports-2012-090958",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22763119/",
+          "level": "A"
+        },
+        {
+          "title": "Impact of Ad Libitum Versus Programmed Drinking on Endurance Performance: A Systematic Review with Meta-Analysis",
+          "authors": "Goulet ED, Hoffman MD",
+          "journal": "Sports Medicine",
+          "year": 2019,
+          "volume": "49",
+          "issue": "2",
+          "pages": "221-232",
+          "doi": "10.1007/s40279-018-01051-z",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30659500/",
+          "level": "A"
+        },
+        {
+          "title": "Impact of dehydration on perceived exertion during endurance exercise: A systematic review with meta-analysis",
+          "authors": "Deshayes TA, Pancrate T, Goulet EDB",
+          "journal": "Journal of Exercise Science & Fitness",
+          "year": 2022,
+          "volume": "20",
+          "issue": "3",
+          "pages": "224-235",
+          "doi": "10.1016/j.jesf.2022.03.006",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35601980/",
+          "level": "A"
+        }
+      ],
+      "creative_files": [
+        "content/drafts/draft_034/slide_01.png",
+        "content/drafts/draft_034/slide_02.png",
+        "content/drafts/draft_034/slide_03.png",
+        "content/drafts/draft_034/slide_04.png",
+        "content/drafts/draft_034/slide_05.png",
+        "content/drafts/draft_034/slide_06.png"
+      ],
+      "experiment_tags": [
+        "hook:contrarian",
+        "topic:hidratacao",
+        "format:carousel",
+        "visual:foto",
+        "time:12brt"
+      ],
+      "metrics": {},
+      "performance_tier": null,
+      "derivatives_created": [],
+      "ghost_post_id": "6b0edf323564c30001524d02",
+      "ghost_url": "https://somente-os-fatos-nutricao.ghost.io/regra-2-por-cento-desidratacao-desempenho-endurance/"
     }
   ]
 }

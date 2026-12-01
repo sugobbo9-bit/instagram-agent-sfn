@@ -1468,11 +1468,16 @@
       "format": "carousel",
       "topic": "desidratação e desempenho de endurance (a 'regra dos 2%' e beber pela sede)",
       "hook": "A regra dos 2% de desidratação não vale pra prova de verdade.",
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-01T00:00:00Z",
       "scheduled_for": null,
       "priority": 1,
-      "notes": "Tema novo (fila sem der_ disponivel: ambos der_nitrato_* bloqueados pela regra de tema repetido nos ultimos 10 posts — nitrato saiu em vs_026/draft_029). Myth-busting contrarian: a 'regra dos 2%' de desidratacao vem de protocolos de intensidade fixa e nao se aplica a prova de ritmo livre; beber pela sede. Nivel A: Goulet 2011/2013, Goulet & Hoffman 2019, Deshayes 2022. Tecnico com foto, slot ~12h BRT."
+      "notes": "Tema novo (fila sem der_ disponivel: ambos der_nitrato_* bloqueados pela regra de tema repetido nos ultimos 10 posts — nitrato saiu em vs_026/draft_029). Myth-busting contrarian: a 'regra dos 2%' de desidratacao vem de protocolos de intensidade fixa e nao se aplica a prova de ritmo livre; beber pela sede. Nivel A: Goulet 2011/2013, Goulet & Hoffman 2019, Deshayes 2022. Tecnico com foto, slot ~12h BRT.",
+      "published_at": "2026-12-01T14:52:31.836919+00:00",
+      "post_id": "18126090824120364",
+      "ghost_post_id": "6b0edf323564c30001524d02",
+      "ghost_url": "https://somente-os-fatos-nutricao.ghost.io/regra-2-por-cento-desidratacao-desempenho-endurance/",
+      "ghost_status": "published"
     }
   ]
 }
