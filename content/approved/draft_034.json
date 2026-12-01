@@ -1,0 +1,192 @@
+{
+  "local_id": "draft_034",
+  "format": "carousel",
+  "status": "rendered",
+  "created_at": "2026-12-01T00:00:00Z",
+  "topic": "desidratação e desempenho de endurance (a 'regra dos 2%' e beber pela sede)",
+  "content_pillar": "hydration",
+  "hook": "A regra dos 2% de desidratação não vale pra prova de verdade.",
+  "experiment_tags": [
+    "hook:contrarian",
+    "topic:hidratacao",
+    "format:carousel",
+    "visual:foto",
+    "time:12brt"
+  ],
+  "username": "@sofatosnutricao",
+  "design": {
+    "bg": "#0A0A0A",
+    "text_color": "#F5F5F0",
+    "accent": "#D4FF00",
+    "padding": 80
+  },
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "O MITO",
+      "headline": "A regra dos 2% não vale na prova real",
+      "body": null,
+      "label": null,
+      "divider": false,
+      "image": {
+        "path": "/tmp/img/draft_034/cover/cand_01.jpg",
+        "focus": "center 50%"
+      }
+    },
+    {
+      "type": "problem",
+      "label": "O MITO",
+      "headline": "“Perdeu 2% do peso, perdeu a prova”",
+      "body": "A regra que todo mundo repete: desidratar 2% do peso corporal já derruba o desempenho. Então beba sem parar, de preferência num cronograma.\n\nO problema está na origem desse número — e no que acontece quando você troca o laboratório pela estrada.",
+      "divider": true
+    },
+    {
+      "type": "insight",
+      "label": "DE ONDE VEM",
+      "headline": "Os 2% saíram de um teste que não é prova",
+      "body": "A “regra dos 2%” veio de testes de intensidade fixa: o atleta pedala num ritmo imposto até não aguentar mais, muitas vezes sem ventilador na frente.\n\nIsso mede capacidade até a falha, não desempenho de prova. Numa prova você regula o próprio ritmo — e o corpo compensa a desidratação leve.",
+      "divider": true
+    },
+    {
+      "type": "evidence",
+      "label": "A EVIDÊNCIA",
+      "headline": "Até 4% de perda não piorou o desempenho real",
+      "body": "Meta-análise de 5 contrarrelógios (Goulet, 2011): desidratar ~2,2% do peso não reduziu o desempenho — variou +0,06%.\n\nRevisão de 15 estudos (2013): em prova de ritmo livre, perda de até 4% não prejudicou. A “regra dos 2%” só aparece nos testes de intensidade fixa.",
+      "divider": true,
+      "image": {
+        "path": "/tmp/img/draft_034/bottle/cand_03.jpg",
+        "focus": "center 50%"
+      }
+    },
+    {
+      "type": "practical",
+      "label": "NA PRÁTICA",
+      "headline": "Beba pela sede — não pelo relógio",
+      "body": "Beber pela sede usou metade do líquido de um cronograma fixo e rendeu igual em provas de 1–2 h (Goulet & Hoffman, 2019).\n\nLeve líquido e beba quando sentir sede. Cuidado com o outro extremo: beber demais “por garantia” pode causar hiponatremia.",
+      "divider": true,
+      "image": {
+        "path": "/tmp/img/draft_034/bottle/cand_01.jpg",
+        "focus": "center 45%"
+      }
+    },
+    {
+      "type": "cta",
+      "headline": "Hidratação não é encher o tanque. É ouvir o corpo.",
+      "body": "Salva e manda pro parceiro que bebe de 15 em 15 minutos por obrigação.",
+      "label": null,
+      "divider": false
+    }
+  ],
+  "caption": "Você provavelmente ouviu que perder 2% do peso em líquido já derruba o desempenho — e que por isso precisa beber sem parar. Esse número virou regra, mas vale saber de onde ele veio.\n\nA “regra dos 2%” foi estabelecida em testes de laboratório de intensidade fixa (clamped): o atleta mantém uma potência imposta até a exaustão, às vezes sem ventilação. Isso mede capacidade até a falha — não é uma prova. Quando a pesquisa usa contrarrelógio (ritmo livre, como numa prova de verdade), o quadro muda.\n\nO que as meta-análises mostram:\n• 5 contrarrelógios de ciclismo (Goulet, 2011): desidratar ~2,2% do peso não reduziu o desempenho (variação de +0,06%); intensidade e duração pesam muito mais que a desidratação.\n• 15 estudos (Goulet, 2013): sob ritmo livre, perda de até 4% do peso não prejudicou o desempenho; a “regra dos 2%” vem só dos protocolos de intensidade fixa.\n• Beber pela sede x cronograma fixo (Goulet & Hoffman, 2019): a sede usou metade do líquido e rendeu igual em provas de 1–2 h.\n\nNa prática: leve líquido e beba de acordo com a sede, em vez de seguir um cronograma rígido. Isso vale para esforços de até ~2 h, em clima temperado a quente e com ritmo autorregulado — ultramaratona e calor extremo têm suas próprias regras. E atenção ao outro extremo: beber demais “por garantia” pode causar hiponatremia, que é perigosa.\n\nFontes:\nGoulet ED. Br J Sports Med. 2011;45(14):1149-56. doi:10.1136/bjsm.2010.077966\nGoulet ED. Br J Sports Med. 2013;47(11):679-86. doi:10.1136/bjsports-2012-090958\nGoulet ED, Hoffman MD. Sports Med. 2019;49(2):221-232. doi:10.1007/s40279-018-01051-z",
+  "cta": "Salva e manda pro parceiro que bebe no cronômetro, não na sede.",
+  "scientific_sources": [
+    {
+      "title": "Effect of exercise-induced dehydration on time-trial exercise performance: a meta-analysis",
+      "authors": "Goulet ED",
+      "journal": "British Journal of Sports Medicine",
+      "year": 2011,
+      "volume": "45",
+      "issue": "14",
+      "pages": "1149-1156",
+      "doi": "10.1136/bjsm.2010.077966",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21454440/",
+      "level": "A"
+    },
+    {
+      "title": "Effect of exercise-induced dehydration on endurance performance: evaluating the impact of exercise protocols on outcomes using a meta-analytic procedure",
+      "authors": "Goulet ED",
+      "journal": "British Journal of Sports Medicine",
+      "year": 2013,
+      "volume": "47",
+      "issue": "11",
+      "pages": "679-686",
+      "doi": "10.1136/bjsports-2012-090958",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22763119/",
+      "level": "A"
+    },
+    {
+      "title": "Impact of Ad Libitum Versus Programmed Drinking on Endurance Performance: A Systematic Review with Meta-Analysis",
+      "authors": "Goulet ED, Hoffman MD",
+      "journal": "Sports Medicine",
+      "year": 2019,
+      "volume": "49",
+      "issue": "2",
+      "pages": "221-232",
+      "doi": "10.1007/s40279-018-01051-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30659500/",
+      "level": "A"
+    },
+    {
+      "title": "Impact of dehydration on perceived exertion during endurance exercise: A systematic review with meta-analysis",
+      "authors": "Deshayes TA, Pancrate T, Goulet EDB",
+      "journal": "Journal of Exercise Science & Fitness",
+      "year": 2022,
+      "volume": "20",
+      "issue": "3",
+      "pages": "224-235",
+      "doi": "10.1016/j.jesf.2022.03.006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35601980/",
+      "level": "A"
+    }
+  ],
+  "image_credits": [
+    {
+      "slides": [
+        1
+      ],
+      "label": "capa — mão passando garrafa de água",
+      "title": "Free public domain CC0 photo (hand passing water bottle)",
+      "creator": "rawpixel",
+      "license": "CC0 1.0",
+      "source_url": "https://www.rawpixel.com/image/5946480/free-public-domain-cc0-photo"
+    },
+    {
+      "slides": [
+        4
+      ],
+      "label": "garrafa de água esportiva",
+      "title": "Free public domain CC0 photo (sport water bottle)",
+      "creator": "rawpixel",
+      "license": "CC0 1.0",
+      "source_url": "https://www.rawpixel.com/image/5943098/free-public-domain-cc0-photo"
+    },
+    {
+      "slides": [
+        5
+      ],
+      "label": "atleta com garrafa de água",
+      "title": "Athlete Water",
+      "creator": "Healthy Living",
+      "license": "CC0 1.0",
+      "source_url": "https://stocksnap.io/photo/athlete-water-IJWJDIWG0Z"
+    }
+  ],
+  "article": {
+    "title": "A regra dos 2% de desidratação: o que a ciência realmente mostra",
+    "slug": "regra-2-por-cento-desidratacao-desempenho-endurance",
+    "excerpt": "A ideia de que perder 2% do peso em líquido arruína o desempenho vem de testes de laboratório de intensidade fixa. Em prova de ritmo livre, as meta-análises mostram outra coisa — e apontam para beber pela sede.",
+    "meta_title": "Desidratação e desempenho: a regra dos 2% não vale na prova",
+    "tags": [
+      "Hidratação",
+      "Desidratação",
+      "Endurance",
+      "Desempenho"
+    ],
+    "html": "<p>Poucos números são repetidos com tanta confiança na nutrição esportiva quanto a <strong>“regra dos 2%”</strong>: perder 2% do peso corporal em líquido durante o exercício já prejudicaria o desempenho. Daí a recomendação de beber o tempo todo, muitas vezes seguindo um cronograma fixo. O problema é que esse limite nasceu de um tipo específico de teste — e ele não descreve bem o que acontece numa prova de verdade.</p>\n\n<h2>De onde veio a regra dos 2%</h2>\n<p>A maior parte dos estudos que sustentam o número usou protocolos de <strong>intensidade fixa</strong> (“clamped”): o atleta mantém uma potência ou velocidade imposta pelo pesquisador até a exaustão, frequentemente em ambiente quente e sem ventilação adequada. Esse desenho mede a <em>capacidade até a falha</em> sob condições controladas — útil para entender fisiologia, mas distante de uma competição, onde você <strong>regula o próprio ritmo</strong>.</p>\n\n<h2>O que muda no ritmo livre (contrarrelógio)</h2>\n<p>Quando a pesquisa troca a intensidade fixa pelo <strong>contrarrelógio</strong> (o atleta escolhe o próprio ritmo, como numa prova), o efeito da desidratação leve praticamente desaparece.</p>\n<p>A meta-análise de Goulet (<em>British Journal of Sports Medicine</em>, 2011), com 5 contrarrelógios de ciclismo, mostrou que desidratar em média <strong>~2,2% do peso não reduziu o desempenho</strong> — houve uma variação não significativa de +0,06%. Mais do que isso: a <strong>intensidade e a duração</strong> do esforço explicaram muito mais o resultado do que a perda de peso.</p>\n<p>Uma segunda análise do mesmo autor (<em>British Journal of Sports Medicine</em>, 2013), reunindo 15 estudos e 28 estimativas, foi direta: sob protocolos de ritmo livre, a desidratação de <strong>até 4% do peso</strong> é “muito improvável” de prejudicar o desempenho em condições reais. A queda só aparece nos protocolos de intensidade fixa — e é deles que a “regra dos 2%” foi tirada.</p>\n\n<h2>Beber pela sede x cronograma</h2>\n<p>Se a desidratação leve não derruba o desempenho, faz sentido perguntar: preciso mesmo seguir um plano rígido de líquidos? A meta-análise de Goulet e Hoffman (<em>Sports Medicine</em>, 2019) comparou <strong>beber por vontade (ad libitum)</strong> com <strong>beber programado</strong> em provas de 1 a 2 horas. Quem bebeu pela sede consumiu cerca de <strong>metade do líquido</strong> (perdendo ~2,1% do peso contra ~1,0% do grupo programado) e teve desempenho <strong>equivalente</strong> — a pequena diferença a favor da sede foi considerada trivial.</p>\n<table>\n<thead><tr><th>Situação</th><th>O que a evidência mostra</th></tr></thead>\n<tbody>\n<tr><td>Contrarrelógio, desidratação ~2,2%</td><td>Sem queda de desempenho (Goulet, 2011)</td></tr>\n<tr><td>Ritmo livre, perda até 4%</td><td>Muito improvável prejudicar (Goulet, 2013)</td></tr>\n<tr><td>Sede x cronograma (1–2 h)</td><td>Mesmo desempenho, metade do líquido (Goulet &amp; Hoffman, 2019)</td></tr>\n</tbody>\n</table>\n\n<h2>Os limites honestos</h2>\n<p>Isso não é licença para ignorar a hidratação. As conclusões valem para esforços de <strong>até cerca de 2 horas</strong>, em clima temperado a quente e com <strong>ritmo autorregulado</strong>. Ultramaratonas, calor extremo e desidratação acentuada (bem acima de 4%) são cenários diferentes. E existe um perigo no extremo oposto: beber demais “por garantia” pode diluir o sódio do sangue e causar <strong>hiponatremia associada ao exercício</strong>, uma condição potencialmente grave. A própria sensação de esforço também muda pouco com a desidratação leve: uma revisão de 16 estudos (Deshayes e cols., 2022) estimou que o efeito só se torna prático a partir de ~3% de perda de peso.</p>\n\n<h2>O resumo prático</h2>\n<p>Leve líquido e <strong>beba de acordo com a sede</strong>, em vez de cumprir um cronograma. A sede é um guia suficientemente bom para provas de até ~2 h. A “regra dos 2%” descreve um teste de laboratório — não a sua prova.</p>\n\n<h2>Referências</h2>\n<ol>\n<li>Goulet ED. Effect of exercise-induced dehydration on time-trial exercise performance: a meta-analysis. <em>Br J Sports Med</em>. 2011;45(14):1149–1156. doi:10.1136/bjsm.2010.077966</li>\n<li>Goulet ED. Effect of exercise-induced dehydration on endurance performance: evaluating the impact of exercise protocols on outcomes using a meta-analytic procedure. <em>Br J Sports Med</em>. 2013;47(11):679–686. doi:10.1136/bjsports-2012-090958</li>\n<li>Goulet ED, Hoffman MD. Impact of Ad Libitum Versus Programmed Drinking on Endurance Performance: A Systematic Review with Meta-Analysis. <em>Sports Med</em>. 2019;49(2):221–232. doi:10.1007/s40279-018-01051-z</li>\n<li>Deshayes TA, Pancrate T, Goulet EDB. Impact of dehydration on perceived exertion during endurance exercise: A systematic review with meta-analysis. <em>J Exerc Sci Fit</em>. 2022;20(3):224–235. doi:10.1016/j.jesf.2022.03.006</li>\n</ol>\n",
+    "cover": "content/drafts/draft_034/cover.png",
+    "cover_alt": "A regra dos 2% de desidratação no endurance — Somente os Fatos Nutrição"
+  },
+  "face_check": {
+    "checked": 3,
+    "unverified": [],
+    "with_faces": []
+  },
+  "creative_files": [
+    "content/drafts/draft_034/slide_01.png",
+    "content/drafts/draft_034/slide_02.png",
+    "content/drafts/draft_034/slide_03.png",
+    "content/drafts/draft_034/slide_04.png",
+    "content/drafts/draft_034/slide_05.png",
+    "content/drafts/draft_034/slide_06.png"
+  ]
+}
