@@ -822,3 +822,10 @@
 {"ts": "2026-12-01T14:52:22.542076+00:00", "level": "INFO", "msg": "6 containers filhos criados."}
 {"ts": "2026-12-01T14:52:31.836717+00:00", "level": "INFO", "msg": "PUBLICADO: draft_034 -> media_id 18126090824120364"}
 {"ts": "2026-12-01T14:52:31.853310+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}
+{"ts": "2026-12-01T20:03:32.040989+00:00", "level": "INFO", "msg": "Publicando vs_028 (carousel) \u2014 repositor de eletr\u00f3litos: Dobro Hidra vs Essential Hydrolift Sport (r\u00f3tulo lado a lado)"}
+{"ts": "2026-12-01T20:03:32.045750+00:00", "level": "INFO", "msg": "Quality gate aprovado."}
+{"ts": "2026-12-01T20:03:32.045859+00:00", "level": "INFO", "msg": "8 imagens: https://raw.githubusercontent.com/sugobbo9-bit/instagram-agent-sfn/main/content/drafts/vs_028/slide_01.png"}
+{"ts": "2026-12-01T20:03:32.811297+00:00", "level": "INFO", "msg": "Todas as imagens acessiveis publicamente."}
+{"ts": "2026-12-01T20:04:20.879276+00:00", "level": "INFO", "msg": "8 containers filhos criados."}
+{"ts": "2026-12-01T20:04:36.426194+00:00", "level": "INFO", "msg": "PUBLICADO: vs_028 -> media_id 18134336905884802"}
+{"ts": "2026-12-01T20:04:36.450539+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}

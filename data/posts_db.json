@@ -11925,6 +11925,63 @@
       "derivatives_created": [],
       "ghost_post_id": "6b0edf323564c30001524d02",
       "ghost_url": "https://somente-os-fatos-nutricao.ghost.io/regra-2-por-cento-desidratacao-desempenho-endurance/"
+    },
+    {
+      "post_id": "18134336905884802",
+      "local_id": "vs_028",
+      "publication_date": "2026-12-01T20:04:36.426359+00:00",
+      "format": "carousel",
+      "topic": "repositor de eletrólitos: Dobro Hidra vs Essential Hydrolift Sport (rótulo lado a lado)",
+      "content_pillar": "products",
+      "hook": "Dobro Hidra vs. Essential Hydrolift. Só o rótulo.",
+      "caption": "Lado a lado, só com o que está no rótulo. Sem nota e sem vencedor: a escolha depende da sua prova, do seu suor e do seu bolso.\n\nDobro Hidra Eletrólitos: 1 pastilha efervescente de 3,7 g dissolvida em 300 ml de água. Por pastilha: 400 mg de sódio, 18 mg de potássio, 63 mg de magnésio e 90 mg de vitamina C. Zero caloria, zero carboidrato e sem cafeína. O cloreto não vem quantificado no painel (há cloreto de potássio na lista de ingredientes).\n\nEssential Hydrolift Sport: 1 stick em pó de 3,5 g dissolvido em 500 ml de água. Por stick: 520 mg de sódio, 179 mg de potássio, 63 mg de magnésio, 789 mg de cloreto, 180 mg de cálcio, 142 mg de fósforo e mais zinco, manganês, cromo, molibdênio e selênio. Zero caloria, zero carboidrato e sem cafeína.\n\nSão fórmulas e formatos diferentes: uma pastilha efervescente com sódio, potássio, magnésio e vitamina C, e um pó com 11 minerais e oligoelementos.\n\nDados dos rótulos e sites oficiais, consultados em 01/12/2026. Confira sempre o rótulo do produto e do sabor que você tem em mãos.\n\nQue dupla você quer ver lado a lado? 👇\n\nReferências:\n• Baker LB. Sweating rate and sweat sodium concentration in athletes: a review of methodology and intra/interindividual variability. Sports Med. 2017;47(Suppl 1):111–128.\n• McCubbin AJ, et al. Sports Dietitians Australia position statement: nutrition for exercise in hot environments. Int J Sport Nutr Exerc Metab. 2020;30(1):83–98.\n\nImagens: fotos de produto dos sites oficiais da Dobro e da Essential Nutrition.\n\n#nutricaoesportiva #eletrolitos #hidratacao #corrida #ciclismo #triathlon #endurance #maratona",
+      "cta": "Que dupla você quer ver lado a lado?",
+      "scientific_sources": [
+        {
+          "title": "Sweating Rate and Sweat Sodium Concentration in Athletes: A Review of Methodology and Intra/Interindividual Variability",
+          "authors": "Baker LB",
+          "journal": "Sports Medicine",
+          "year": 2017,
+          "volume": "47",
+          "issue": "Suppl 1",
+          "pages": "111-128",
+          "doi": "10.1007/s40279-017-0691-5",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28332116/",
+          "level": "B"
+        },
+        {
+          "title": "Sports Dietitians Australia Position Statement: Nutrition for Exercise in Hot Environments",
+          "authors": "McCubbin AJ, Allanson BA, Caldwell Odgers JN, et al",
+          "journal": "International Journal of Sport Nutrition and Exercise Metabolism",
+          "year": 2020,
+          "volume": "30",
+          "issue": "1",
+          "pages": "83-98",
+          "doi": "10.1123/ijsnem.2019-0300",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31891914/",
+          "level": "A"
+        }
+      ],
+      "creative_files": [
+        "content/drafts/vs_028/slide_01.png",
+        "content/drafts/vs_028/slide_02.png",
+        "content/drafts/vs_028/slide_03.png",
+        "content/drafts/vs_028/slide_04.png",
+        "content/drafts/vs_028/slide_05.png",
+        "content/drafts/vs_028/slide_06.png",
+        "content/drafts/vs_028/slide_07.png",
+        "content/drafts/vs_028/slide_08.png"
+      ],
+      "experiment_tags": [
+        "format:carousel",
+        "template:versus",
+        "series:marca-vs-marca",
+        "category:eletrolito",
+        "pair:dobro-essential"
+      ],
+      "metrics": {},
+      "performance_tier": null,
+      "derivatives_created": []
     }
   ]
 }
