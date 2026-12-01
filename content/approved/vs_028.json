@@ -1,0 +1,238 @@
+{
+  "local_id": "vs_028",
+  "format": "carousel",
+  "template": "versus",
+  "series": "marca-vs-marca",
+  "comparativo": true,
+  "distinct_formulas": true,
+  "status": "approved",
+  "created_at": "2026-12-01T00:00:00Z",
+  "topic": "repositor de eletrólitos: Dobro Hidra vs Essential Hydrolift Sport (rótulo lado a lado)",
+  "content_pillar": "products",
+  "hook": "Dobro Hidra vs. Essential Hydrolift. Só o rótulo.",
+  "experiment_tags": [
+    "format:carousel",
+    "template:versus",
+    "series:marca-vs-marca",
+    "category:eletrolito",
+    "pair:dobro-essential"
+  ],
+  "username": "@sofatosnutricao",
+  "design": {
+    "bg": "#F1ECE4",
+    "text_color": "#1F1E1B",
+    "ink2": "#6B665C",
+    "accent": "#4F6B2A"
+  },
+  "products": [
+    {
+      "name": "Dobro Hidra Eletrólitos",
+      "brand": "Dobro",
+      "image": "content/drafts/vs_028/img/dobro_hidra.png",
+      "label_source": {
+        "url": "https://www.soudobro.com.br/produto/hidra-eletrolitos-pastilha-sabor-limao-caixa-c-6-150154",
+        "consulted": "2026-12-01",
+        "notes": "Tabela nutricional por tablete (3,7 g): vitamina C 90 mg, magnésio 63 mg, sódio 400 mg, potássio 18 mg; sem valor energético/carbo significativo. Ingredientes com cloreto de potássio e bicarbonato de sódio; cloreto não quantificado no painel. Sem cafeína. Sabor Limão."
+      }
+    },
+    {
+      "name": "Essential Hydrolift Sport",
+      "brand": "Essential Nutrition",
+      "image": "content/drafts/vs_028/img/essential_hydrolift.png",
+      "label_source": {
+        "url": "https://www.essentialnutrition.com.br/hydrolift-sport-neutro",
+        "consulted": "2026-12-01",
+        "notes": "Tabela nutricional por stick (3,5 g): sódio 520 mg, potássio 179 mg, cloreto 789 mg, cálcio 180 mg, magnésio 63 mg, fósforo 142 mg, zinco 1,7 mg, manganês 0,45 mg, cromo 5,3 µg, molibdênio 6,8 µg, selênio 9 µg; 0 kcal, 0 carbo. Sem cafeína. Sabor Neutro. Diluir em 500 ml."
+      }
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "vs": true,
+      "headline": "Dois eletrólitos.\nSó o rótulo.",
+      "items": [
+        {
+          "image": "content/drafts/vs_028/img/dobro_hidra.png",
+          "mode": "multiply",
+          "label": "Dobro Hidra"
+        },
+        {
+          "image": "content/drafts/vs_028/img/essential_hydrolift.png",
+          "mode": "multiply",
+          "label": "Essential Hydrolift"
+        }
+      ],
+      "tagline": "Sem nota. Sem vencedor."
+    },
+    {
+      "type": "metric",
+      "headline": "A porção",
+      "values": [
+        {
+          "value": "1 pastilha",
+          "note": "efervescente, 3,7 g — dissolve em 300 ml de água"
+        },
+        {
+          "value": "1 stick",
+          "note": "pó, 3,5 g — dissolve em 500 ml de água"
+        }
+      ],
+      "footnote": "Os dois são zero caloria, zero carboidrato, zero açúcar e sem cafeína."
+    },
+    {
+      "type": "metric",
+      "headline": "Sódio por porção",
+      "values": [
+        {
+          "value": "400 mg"
+        },
+        {
+          "value": "520 mg"
+        }
+      ]
+    },
+    {
+      "type": "metric",
+      "headline": "Potássio por porção",
+      "values": [
+        {
+          "value": "18 mg"
+        },
+        {
+          "value": "179 mg"
+        }
+      ]
+    },
+    {
+      "type": "metric",
+      "headline": "Magnésio por porção",
+      "values": [
+        {
+          "value": "63 mg"
+        },
+        {
+          "value": "63 mg"
+        }
+      ],
+      "footnote": "O mesmo número declarado nos dois."
+    },
+    {
+      "type": "metric",
+      "headline": "Cloreto por porção",
+      "values": [
+        {
+          "value": "Não informado",
+          "note": "há cloreto de potássio na lista de ingredientes, sem quantidade no painel"
+        },
+        {
+          "value": "789 mg"
+        }
+      ]
+    },
+    {
+      "type": "metric",
+      "headline": "Minerais no rótulo",
+      "values": [
+        {
+          "value": "3",
+          "note": "sódio, potássio e magnésio — além de 90 mg de vitamina C"
+        },
+        {
+          "value": "11",
+          "note": "sódio, potássio, magnésio, cloreto, cálcio, fósforo, zinco, manganês, cromo, molibdênio e selênio"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "label": "O que o rótulo não diz",
+      "headline": "Como ler esses números.",
+      "body": "No suor, o que sai em quantidade é água, sódio e cloreto. Potássio e magnésio saem em proporção bem menor. Por isso, numa bebida de eletrólito, o sódio (e o cloreto, quando aparece no painel) são os números mais ligados ao que o suor leva embora; a lista longa de minerais cobre perdas pequenas.\n\nE o sódio que sai no suor varia muito: de cerca de 50 a 3.500 mg por hora, conforme a pessoa, o calor e a intensidade. Uma porção aqui traz de 400 a 520 mg. A reposição se calcula pela sua taxa de suor, não pela quantidade impressa na embalagem.",
+      "source": "Rótulos e sites oficiais Dobro (soudobro.com.br) e Essential Nutrition (essentialnutrition.com.br), consultados em 01/12/2026.\nBaker LB. Sports Med. 2017;47(S1):111‑128. McCubbin AJ et al. Int J Sport Nutr Exerc Metab. 2020;30(1):83‑98.",
+      "cta": "Que dupla você quer ver lado a lado?"
+    }
+  ],
+  "caption": "Lado a lado, só com o que está no rótulo. Sem nota e sem vencedor: a escolha depende da sua prova, do seu suor e do seu bolso.\n\nDobro Hidra Eletrólitos: 1 pastilha efervescente de 3,7 g dissolvida em 300 ml de água. Por pastilha: 400 mg de sódio, 18 mg de potássio, 63 mg de magnésio e 90 mg de vitamina C. Zero caloria, zero carboidrato e sem cafeína. O cloreto não vem quantificado no painel (há cloreto de potássio na lista de ingredientes).\n\nEssential Hydrolift Sport: 1 stick em pó de 3,5 g dissolvido em 500 ml de água. Por stick: 520 mg de sódio, 179 mg de potássio, 63 mg de magnésio, 789 mg de cloreto, 180 mg de cálcio, 142 mg de fósforo e mais zinco, manganês, cromo, molibdênio e selênio. Zero caloria, zero carboidrato e sem cafeína.\n\nSão fórmulas e formatos diferentes: uma pastilha efervescente com sódio, potássio, magnésio e vitamina C, e um pó com 11 minerais e oligoelementos.\n\nDados dos rótulos e sites oficiais, consultados em 01/12/2026. Confira sempre o rótulo do produto e do sabor que você tem em mãos.\n\nQue dupla você quer ver lado a lado? 👇\n\nReferências:\n• Baker LB. Sweating rate and sweat sodium concentration in athletes: a review of methodology and intra/interindividual variability. Sports Med. 2017;47(Suppl 1):111–128.\n• McCubbin AJ, et al. Sports Dietitians Australia position statement: nutrition for exercise in hot environments. Int J Sport Nutr Exerc Metab. 2020;30(1):83–98.\n\nImagens: fotos de produto dos sites oficiais da Dobro e da Essential Nutrition.\n\n#nutricaoesportiva #eletrolitos #hidratacao #corrida #ciclismo #triathlon #endurance #maratona",
+  "cta": "Que dupla você quer ver lado a lado?",
+  "scientific_sources": [
+    {
+      "title": "Sweating Rate and Sweat Sodium Concentration in Athletes: A Review of Methodology and Intra/Interindividual Variability",
+      "authors": "Baker LB",
+      "journal": "Sports Medicine",
+      "year": 2017,
+      "volume": "47",
+      "issue": "Suppl 1",
+      "pages": "111-128",
+      "doi": "10.1007/s40279-017-0691-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28332116/",
+      "level": "B"
+    },
+    {
+      "title": "Sports Dietitians Australia Position Statement: Nutrition for Exercise in Hot Environments",
+      "authors": "McCubbin AJ, Allanson BA, Caldwell Odgers JN, et al",
+      "journal": "International Journal of Sport Nutrition and Exercise Metabolism",
+      "year": 2020,
+      "volume": "30",
+      "issue": "1",
+      "pages": "83-98",
+      "doi": "10.1123/ijsnem.2019-0300",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31891914/",
+      "level": "A"
+    }
+  ],
+  "image_credits": [
+    {
+      "slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "label": "Dobro Hidra Eletrólitos",
+      "kind": "packshot",
+      "title": "dobro_hidra.png",
+      "creator": "Dobro",
+      "license": "foto oficial do produto (uso editorial)",
+      "source_url": "https://www.soudobro.com.br/produto/hidra-eletrolitos-pastilha-sabor-limao-caixa-c-6-150154",
+      "changes": "tubo isolado do fundo e recomposto sobre branco"
+    },
+    {
+      "slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "label": "Essential Hydrolift Sport",
+      "kind": "packshot",
+      "title": "essential_hydrolift.png",
+      "creator": "Essential Nutrition",
+      "license": "foto oficial do produto (uso editorial)",
+      "source_url": "https://www.essentialnutrition.com.br/hydrolift-sport-neutro",
+      "changes": "fundo normalizado para branco e aparado"
+    }
+  ],
+  "notes": "Dados de rótulo conferidos em 2026-12-01 nas páginas oficiais. Dobro Hidra (soudobro.com.br): por pastilha efervescente de 3,7 g — sódio 400 mg, potássio 18 mg, magnésio 63 mg, vitamina C 90 mg; cloreto não quantificado no painel (cloreto de potássio nos ingredientes); 0 kcal, 0 carbo; sem cafeína; sabor Limão; diluir em 300 ml. Essential Hydrolift Sport (essentialnutrition.com.br): por stick em pó de 3,5 g — sódio 520 mg, potássio 179 mg, magnésio 63 mg, cloreto 789 mg, cálcio 180 mg, fósforo 142 mg, zinco 1,7 mg, manganês 0,45 mg, cromo 5,3 µg, molibdênio 6,8 µg, selênio 9 µg; 0 kcal, 0 carbo; sem cafeína; sabor Neutro; diluir em 500 ml. distinct_formulas = true: pastilha efervescente de 3 minerais + vitamina C vs pó com 11 minerais/oligoelementos — gap real de fórmula e de forma de uso. Comparação por porção (1 unidade de uso), base declarada em cada slide.",
+  "creative_files": [
+    "content/drafts/vs_028/slide_01.png",
+    "content/drafts/vs_028/slide_02.png",
+    "content/drafts/vs_028/slide_03.png",
+    "content/drafts/vs_028/slide_04.png",
+    "content/drafts/vs_028/slide_05.png",
+    "content/drafts/vs_028/slide_06.png",
+    "content/drafts/vs_028/slide_07.png",
+    "content/drafts/vs_028/slide_08.png"
+  ],
+  "face_check": {
+    "checked": 2,
+    "unverified": [],
+    "with_faces": []
+  }
+}

@@ -1478,6 +1478,17 @@
       "ghost_post_id": "6b0edf323564c30001524d02",
       "ghost_url": "https://somente-os-fatos-nutricao.ghost.io/regra-2-por-cento-desidratacao-desempenho-endurance/",
       "ghost_status": "published"
+    },
+    {
+      "local_id": "vs_028",
+      "format": "carousel",
+      "topic": "repositor de eletrólitos: Dobro Hidra vs Essential Hydrolift Sport (rótulo lado a lado)",
+      "hook": "Dobro Hidra vs. Essential Hydrolift. Só o rótulo.",
+      "status": "approved",
+      "created_at": "2026-12-01T00:00:00Z",
+      "scheduled_for": null,
+      "priority": 1,
+      "notes": "marca x marca — category:eletrolito, pair:dobro-essential"
     }
   ]
 }
