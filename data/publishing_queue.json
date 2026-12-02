@@ -1507,6 +1507,17 @@
       "ghost_post_id": "6b10316c8d85320001e5d33c",
       "ghost_url": "https://somente-os-fatos-nutricao.ghost.io/vitamina-c-resfriado-atletas-endurance/",
       "ghost_status": "published"
+    },
+    {
+      "local_id": "vs_029",
+      "format": "carousel",
+      "topic": "whey protein: Max Titanium Iso Whey (isolado) vs Integralmédica Whey 100% Pure (concentrado) — rótulo lado a lado",
+      "hook": "Whey isolado vs. concentrado: o rótulo lado a lado.",
+      "status": "approved",
+      "created_at": "2026-12-02T00:00:00Z",
+      "scheduled_for": null,
+      "priority": 1,
+      "notes": "marca x marca — category:whey, pair:maxtitanium-integralmedica"
     }
   ]
 }
