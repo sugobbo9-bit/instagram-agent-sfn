@@ -837,3 +837,10 @@
 {"ts": "2026-12-02T14:55:22.856667+00:00", "level": "INFO", "msg": "6 containers filhos criados."}
 {"ts": "2026-12-02T14:55:39.035679+00:00", "level": "INFO", "msg": "PUBLICADO: draft_035 -> media_id 18174694006474573"}
 {"ts": "2026-12-02T14:55:39.053805+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}
+{"ts": "2026-12-02T20:11:58.663505+00:00", "level": "INFO", "msg": "Publicando vs_029 (carousel) \u2014 whey protein: Max Titanium Iso Whey (isolado) vs Integralm\u00e9dica Whey 100% Pure (concentrado) \u2014 r\u00f3tulo lado a lado"}
+{"ts": "2026-12-02T20:11:58.668537+00:00", "level": "INFO", "msg": "Quality gate aprovado."}
+{"ts": "2026-12-02T20:11:58.668643+00:00", "level": "INFO", "msg": "8 imagens: https://raw.githubusercontent.com/sugobbo9-bit/instagram-agent-sfn/main/content/drafts/vs_029/slide_01.png"}
+{"ts": "2026-12-02T20:11:59.985389+00:00", "level": "INFO", "msg": "Todas as imagens acessiveis publicamente."}
+{"ts": "2026-12-02T20:12:40.303127+00:00", "level": "INFO", "msg": "8 containers filhos criados."}
+{"ts": "2026-12-02T20:12:53.574426+00:00", "level": "INFO", "msg": "PUBLICADO: vs_029 -> media_id 18044382749839565"}
+{"ts": "2026-12-02T20:12:53.600235+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}

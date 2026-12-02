@@ -1513,11 +1513,13 @@
       "format": "carousel",
       "topic": "whey protein: Max Titanium Iso Whey (isolado) vs Integralmédica Whey 100% Pure (concentrado) — rótulo lado a lado",
       "hook": "Whey isolado vs. concentrado: o rótulo lado a lado.",
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-02T00:00:00Z",
       "scheduled_for": null,
       "priority": 1,
-      "notes": "marca x marca — category:whey, pair:maxtitanium-integralmedica"
+      "notes": "marca x marca — category:whey, pair:maxtitanium-integralmedica",
+      "published_at": "2026-12-02T20:12:53.574603+00:00",
+      "post_id": "18044382749839565"
     }
   ]
 }

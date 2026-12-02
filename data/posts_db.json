@@ -12039,6 +12039,50 @@
       "derivatives_created": [],
       "ghost_post_id": "6b10316c8d85320001e5d33c",
       "ghost_url": "https://somente-os-fatos-nutricao.ghost.io/vitamina-c-resfriado-atletas-endurance/"
+    },
+    {
+      "post_id": "18044382749839565",
+      "local_id": "vs_029",
+      "publication_date": "2026-12-02T20:12:53.574603+00:00",
+      "format": "carousel",
+      "topic": "whey protein: Max Titanium Iso Whey (isolado) vs Integralmédica Whey 100% Pure (concentrado) — rótulo lado a lado",
+      "content_pillar": "products",
+      "hook": "Whey isolado vs. concentrado: o rótulo lado a lado.",
+      "caption": "Lado a lado, só com o que está no rótulo. Sem nota e sem vencedor: a diferença entre whey isolado e concentrado está na filtragem.\n\nMax Titanium Iso Whey (isolado): porção de 30 g com 26 g de proteína, 2,3 g de carboidrato (0,7 g de açúcares), 0,5 g de gordura e 146 mg de sódio; 118 kcal.\n\nIntegralmédica Whey 100% Pure (concentrado): porção de 30 g com 21 g de proteína, 5,1 g de carboidrato (3,8 g de açúcares), 1,9 g de gordura e 65 mg de sódio; 122 kcal.\n\nOs dois são sabor baunilha, pote de 900 g (30 porções). Preço no site oficial em 02/12/2026: R$ 326,18 (Iso Whey) e R$ 229,00 (Whey 100% Pure).\n\nDados dos rótulos e sites oficiais, consultados em 02/12/2026. Confira o rótulo do produto que você tem em mãos.\n\nQue dupla você quer ver lado a lado? 👇\n\nReferências:\n• Jäger R, et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20.\n\nImagens: fotos de produto dos sites oficiais da Max Titanium e da Integralmédica.\n\n#nutricaoesportiva #whey #proteina #wheyprotein #endurance #corrida #hipertrofia",
+      "cta": "Que dupla você quer ver lado a lado?",
+      "scientific_sources": [
+        {
+          "title": "International Society of Sports Nutrition Position Stand: protein and exercise",
+          "authors": "Jäger R, Kerksick CM, Campbell BI, et al.",
+          "journal": "Journal of the International Society of Sports Nutrition",
+          "year": 2017,
+          "volume": "14",
+          "pages": "20",
+          "doi": "10.1186/s12970-017-0177-8",
+          "url": "https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0177-8",
+          "level": "A"
+        }
+      ],
+      "creative_files": [
+        "content/drafts/vs_029/slide_01.png",
+        "content/drafts/vs_029/slide_02.png",
+        "content/drafts/vs_029/slide_03.png",
+        "content/drafts/vs_029/slide_04.png",
+        "content/drafts/vs_029/slide_05.png",
+        "content/drafts/vs_029/slide_06.png",
+        "content/drafts/vs_029/slide_07.png",
+        "content/drafts/vs_029/slide_08.png"
+      ],
+      "experiment_tags": [
+        "format:carousel",
+        "template:versus",
+        "series:marca-vs-marca",
+        "category:whey",
+        "pair:maxtitanium-integralmedica"
+      ],
+      "metrics": {},
+      "performance_tier": null,
+      "derivatives_created": []
     }
   ]
 }

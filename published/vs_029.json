@@ -1,0 +1,231 @@
+{
+  "local_id": "vs_029",
+  "format": "carousel",
+  "template": "versus",
+  "series": "marca-vs-marca",
+  "comparativo": true,
+  "distinct_formulas": true,
+  "status": "published",
+  "created_at": "2026-12-02T00:00:00Z",
+  "topic": "whey protein: Max Titanium Iso Whey (isolado) vs Integralmédica Whey 100% Pure (concentrado) — rótulo lado a lado",
+  "content_pillar": "products",
+  "hook": "Whey isolado vs. concentrado: o rótulo lado a lado.",
+  "experiment_tags": [
+    "format:carousel",
+    "template:versus",
+    "series:marca-vs-marca",
+    "category:whey",
+    "pair:maxtitanium-integralmedica"
+  ],
+  "username": "@sofatosnutricao",
+  "design": {
+    "bg": "#F1ECE4",
+    "text_color": "#1F1E1B",
+    "ink2": "#6B665C",
+    "accent": "#4F6B2A"
+  },
+  "products": [
+    {
+      "name": "Max Titanium Iso Whey",
+      "brand": "Max Titanium",
+      "image": "content/drafts/vs_029/img/maxtitanium_iso_whey.png",
+      "label_source": {
+        "url": "https://www.maxtitanium.com.br/iso-whey-900g-max-titanium/p",
+        "consulted": "2026-12-02",
+        "notes": "Informação Nutricional (imagem oficial Iso-Whey-900g-Baunilha-Tabela-Nutricional.jpg): porção 30 g (2 dosadores), 118 kcal, proteína 26 g, carbo 2,3 g, açúcares 0,7 g, gordura 0,5 g, sódio 146 mg. Texto da página: 100% WPI, ingredientes, preço."
+      }
+    },
+    {
+      "name": "Integralmédica Whey 100% Pure",
+      "brand": "Integralmédica",
+      "image": "content/drafts/vs_029/img/integralmedica_whey_concentrado.png",
+      "label_source": {
+        "url": "https://www.integralmedica.com.br/whey-protein-concentrado-900g/p",
+        "consulted": "2026-12-02",
+        "notes": "Tabela nutricional (texto da página, sabor Baunilha): porção 30 g (2 dosadores), 122 kcal, proteína 21 g, carbo 5,1 g, açúcares 3,8 g, gordura 1,9 g, sódio 65 mg; ingredientes e preço no texto."
+      }
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "vs": true,
+      "headline": "Isolado e concentrado.\nSó o rótulo.",
+      "items": [
+        {
+          "image": "content/drafts/vs_029/img/maxtitanium_iso_whey.png",
+          "mode": "multiply",
+          "label": "Max Titanium Iso Whey"
+        },
+        {
+          "image": "content/drafts/vs_029/img/integralmedica_whey_concentrado.png",
+          "mode": "multiply",
+          "label": "Integralmédica Whey 100% Pure"
+        }
+      ],
+      "tagline": "Sem nota. Sem vencedor."
+    },
+    {
+      "type": "metric",
+      "headline": "A fórmula",
+      "values": [
+        {
+          "value": "Isolado",
+          "note": "proteína isolada do soro do leite"
+        },
+        {
+          "value": "Concentrado",
+          "note": "proteína concentrada do soro do leite"
+        }
+      ],
+      "footnote": "Os dois partem do mesmo soro do leite; o isolado passa por mais filtragem."
+    },
+    {
+      "type": "metric",
+      "headline": "Proteína por porção",
+      "values": [
+        {
+          "value": "26 g"
+        },
+        {
+          "value": "21 g"
+        }
+      ],
+      "footnote": "Os dois declaram porção de 30 g (2 dosadores), sabor baunilha, pote de 900 g."
+    },
+    {
+      "type": "metric",
+      "headline": "Carboidrato por porção",
+      "values": [
+        {
+          "value": "2,3 g",
+          "note": "sendo 0,7 g de açúcares"
+        },
+        {
+          "value": "5,1 g",
+          "note": "sendo 3,8 g de açúcares"
+        }
+      ]
+    },
+    {
+      "type": "metric",
+      "headline": "Gordura por porção",
+      "values": [
+        {
+          "value": "0,5 g"
+        },
+        {
+          "value": "1,9 g"
+        }
+      ]
+    },
+    {
+      "type": "metric",
+      "headline": "Sódio por porção",
+      "values": [
+        {
+          "value": "146 mg"
+        },
+        {
+          "value": "65 mg"
+        }
+      ]
+    },
+    {
+      "type": "metric",
+      "headline": "Preço no pote de 900 g",
+      "values": [
+        {
+          "value": "R$ 326,18",
+          "note": "R$ 316,39 no Pix"
+        },
+        {
+          "value": "R$ 229,00",
+          "note": "R$ 217,55 no Pix"
+        }
+      ],
+      "footnote": "Preços no site oficial de cada marca em 02/12/2026."
+    },
+    {
+      "type": "fact",
+      "label": "O que o rótulo não diz",
+      "headline": "Como ler esses números.",
+      "body": "Isolado e concentrado começam no mesmo soro do leite. O isolado passa por mais filtragem: sobra mais proteína por grama e menos carboidrato, lactose e gordura. O concentrado mantém parte desses carboidratos e gorduras do leite.\n\nPara o estímulo de síntese muscular, a literatura destaca a dose por refeição: cerca de 0,25 g de proteína por quilo de peso, ou 20 a 40 g, com 0,7 a 3 g de leucina. Uma porção de qualquer um dos dois já entra nessa faixa. A diferença entre as fórmulas pesa mais para quem controla lactose, carboidrato ou calorias.",
+      "source": "Rótulos e sites oficiais Max Titanium e Integralmédica, consultados em 02/12/2026.\nJäger R et al. J Int Soc Sports Nutr. 2017;14:20.",
+      "cta": "Que dupla você quer ver lado a lado?"
+    }
+  ],
+  "caption": "Lado a lado, só com o que está no rótulo. Sem nota e sem vencedor: a diferença entre whey isolado e concentrado está na filtragem.\n\nMax Titanium Iso Whey (isolado): porção de 30 g com 26 g de proteína, 2,3 g de carboidrato (0,7 g de açúcares), 0,5 g de gordura e 146 mg de sódio; 118 kcal.\n\nIntegralmédica Whey 100% Pure (concentrado): porção de 30 g com 21 g de proteína, 5,1 g de carboidrato (3,8 g de açúcares), 1,9 g de gordura e 65 mg de sódio; 122 kcal.\n\nOs dois são sabor baunilha, pote de 900 g (30 porções). Preço no site oficial em 02/12/2026: R$ 326,18 (Iso Whey) e R$ 229,00 (Whey 100% Pure).\n\nDados dos rótulos e sites oficiais, consultados em 02/12/2026. Confira o rótulo do produto que você tem em mãos.\n\nQue dupla você quer ver lado a lado? 👇\n\nReferências:\n• Jäger R, et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20.\n\nImagens: fotos de produto dos sites oficiais da Max Titanium e da Integralmédica.\n\n#nutricaoesportiva #whey #proteina #wheyprotein #endurance #corrida #hipertrofia",
+  "cta": "Que dupla você quer ver lado a lado?",
+  "scientific_sources": [
+    {
+      "title": "International Society of Sports Nutrition Position Stand: protein and exercise",
+      "authors": "Jäger R, Kerksick CM, Campbell BI, et al.",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "year": 2017,
+      "volume": "14",
+      "pages": "20",
+      "doi": "10.1186/s12970-017-0177-8",
+      "url": "https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0177-8",
+      "level": "A"
+    }
+  ],
+  "image_credits": [
+    {
+      "slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "label": "Max Titanium Iso Whey",
+      "kind": "packshot",
+      "title": "iso-whey-max-titanium-900g-baunilha-1.jpg",
+      "creator": "Max Titanium",
+      "license": "foto oficial do produto (uso editorial)",
+      "source_url": "https://www.maxtitanium.com.br/iso-whey-900g-max-titanium/p",
+      "changes": "fundo aparado, composto sobre branco"
+    },
+    {
+      "slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "label": "Integralmédica Whey 100% Pure",
+      "kind": "packshot",
+      "title": "whey-protein-concentrado-pote-900g-3796966.png",
+      "creator": "Integralmédica",
+      "license": "foto oficial do produto (uso editorial)",
+      "source_url": "https://www.integralmedica.com.br/whey-protein-concentrado-900g/p",
+      "changes": "fundo aparado, composto sobre branco"
+    }
+  ],
+  "notes": "marca x marca — category:whey, pair:maxtitanium-integralmedica. Isolado (Max Titanium Iso Whey) vs concentrado (Integralmédica Whey 100% Pure), ambos sabor baunilha, porção 30 g, pote 900 g. distinct_formulas:true (isolado x concentrado — filtragem distinta). Dados: Max Titanium Informação Nutricional lida da imagem oficial da tabela (porção 30 g: 118 kcal, 26 g proteína, 2,3 g carbo, 0,7 g açúcares, 0,5 g gordura, 146 mg sódio); Integralmédica tabela do site oficial (30 g: 122 kcal, 21 g proteína, 5,1 g carbo, 3,8 g açúcares, 1,9 g gordura, 65 mg sódio). Preços dos sites oficiais em 02/12/2026. Fonte científica: ISSN protein position stand (Jäger 2017), DOI confirmado via CrossRef; dose 0,25 g/kg ou 20-40 g, 0,7-3 g leucina confirmados no texto completo (Europe PMC).",
+  "creative_files": [
+    "content/drafts/vs_029/slide_01.png",
+    "content/drafts/vs_029/slide_02.png",
+    "content/drafts/vs_029/slide_03.png",
+    "content/drafts/vs_029/slide_04.png",
+    "content/drafts/vs_029/slide_05.png",
+    "content/drafts/vs_029/slide_06.png",
+    "content/drafts/vs_029/slide_07.png",
+    "content/drafts/vs_029/slide_08.png"
+  ],
+  "face_check": {
+    "checked": 2,
+    "unverified": [],
+    "with_faces": []
+  },
+  "post_id": "18044382749839565",
+  "published_at": "2026-12-02T20:12:53.574603+00:00"
+}
