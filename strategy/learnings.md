@@ -1,5 +1,5 @@
 # Learnings Acumulados — Instagram Agent
-_Última atualização: 2026-11-18_
+_Última atualização: 2026-12-02_
 
 ## Sobre a Conta
 9.266 seguidores (snapshot 20/09/2026; +137 desde 09/09). Token da Página revalidado no bootstrap de 20/09 (não expira) — demografia a puxar no próximo ciclo.
@@ -273,3 +273,13 @@ Hook contrarian (343, n=25) > myth (312, n=16). Fluxo técnico der_ 406 / draft_
 | 2026-11-22 | +1 vencedor (draft_029 nitrato 779) — NOVA família nitrato/beterraba; +2 derivados na fila | Winner/recycling system; estreia de família com hook contrarian | winner_library / publishing_queue |
 | 2026-11-22 | failure_log atualizado com a root cause do vazamento de versus | Rastreabilidade do erro de curadoria | failure_log (vs_commodity_allowlist_leak) |
 | 2026-11-22 | **Reescalado: horário dos dispatches (19–20h mortos), claim-check (0 em 3+ semanas) e token do Mac** seguem fora do alcance do loop | Dependem da rotina diária / ação humana | posts_db: vs_ em 20h, nenhum claim_*, follows/reach 0/232 |
+
+
+## Estudo de Audiência — 2026-12-02 (rotina de análise, coleta 22/11; 1ª leitura de audiência sobre ela)
+- **Novo recorte por PILAR confirma o lastro no nível de comportamento do público (forte, n=25).** O pilar **products** (comparações "marca vs marca / rótulo lado a lado") é o **mais fraco da conta**: interações/alcance **0,035** e alcance mediano **144**, vs ~0,06 e ~244 dos demais pilares, com **mediana de shares = 0**. É a mesma ineficiência que a estratégia vê pelo fluxo `vs_`, agora medida como engajamento de audiência: o público **não salva nem compartilha** comparação de commodity de nicho. Corrobora a trava `VERSUS_COMMODITY_BLOCKED` + a correção da allowlist (22/11).
+- **Reel é conversor fraco, não alcance fraco (reconfirmado, 9 coletas).** Reel recebe alcance (256, perto do carrossel 292) mas interações/alcance **3,4× menor** (0,019 vs 0,063) e **shares mediano 0**. Top 10% = **20/23 carrossel**; bottom 25% = **47/58 reel** + comparação de produto + notícia. Regra mantida: carrossel = padrão; Reel só quando o conteúdo é intrinsecamente visual.
+- **Hook contrarian ≥ myth com n=25 vs 16** (alcance 343/312; saves/r 0,0152/0,0113). Famílias de maior engajamento por tema: **cafeína** (inter/r 0,090, n=5) e **carga de carbo** (0,075, alcance 492, n=4).
+- **Janela:** **12h BR = pico de alcance (mediana 760)**; bloco forte 11h–14h BR; **19h (134) e madrugada (23h–00h, inter/r 0,015) fracos** — 19h ainda confundido com onde o lastro `vs_`/`card_` é despejado.
+- **Seguidores: 8.845 (−5) — estabilização confirmada** (…−430 → −236 → −5), 1ª vez que o doc de audiência registra.
+- **Comentários:** 94/232, 41 com ≥1, máx 16 (Reel de nitrato); mediana 0. Texto ainda bloqueado (token expirado + falta `instagram_manage_comments`) — banco de respostas parado.
+- **Token do Mac:** 10ª rodada de demografia/comentários bloqueada — re-testado 02/12, ainda expirado 26/08 (OAuthException 190). Renovar credencial está fora do escopo desta rotina de análise.
