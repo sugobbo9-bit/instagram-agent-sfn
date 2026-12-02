@@ -1497,11 +1497,16 @@
       "format": "carousel",
       "topic": "vitamina C, imunidade e resfriado em atletas de endurance",
       "hook": "Vitamina C não previne resfriado. A não ser que você treine pesado.",
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-02T14:53:46Z",
       "scheduled_for": null,
       "priority": 1,
-      "notes": "Tema novo (contrarian): vitamina C nao previne resfriado na populacao geral (RR 0,97, Cochrane 2013) mas corta ~pela metade em quem treina pesado (RR 0,48, 5 estudos / 598 pessoas). Tecnico com foto + hook contrarian+numerico, slot 12h BRT. Ressalva honesta: ~1g/dia ao redor do treino pode frear adaptacoes (Paulsen 2014)."
+      "notes": "Tema novo (contrarian): vitamina C nao previne resfriado na populacao geral (RR 0,97, Cochrane 2013) mas corta ~pela metade em quem treina pesado (RR 0,48, 5 estudos / 598 pessoas). Tecnico com foto + hook contrarian+numerico, slot 12h BRT. Ressalva honesta: ~1g/dia ao redor do treino pode frear adaptacoes (Paulsen 2014).",
+      "published_at": "2026-12-02T14:55:39.035877+00:00",
+      "post_id": "18174694006474573",
+      "ghost_post_id": "6b10316c8d85320001e5d33c",
+      "ghost_url": "https://somente-os-fatos-nutricao.ghost.io/vitamina-c-resfriado-atletas-endurance/",
+      "ghost_status": "published"
     }
   ]
 }

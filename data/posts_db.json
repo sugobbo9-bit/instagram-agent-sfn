@@ -11982,6 +11982,63 @@
       "metrics": {},
       "performance_tier": null,
       "derivatives_created": []
+    },
+    {
+      "post_id": "18174694006474573",
+      "local_id": "draft_035",
+      "publication_date": "2026-12-02T14:55:39.035877+00:00",
+      "format": "carousel",
+      "topic": "vitamina C, imunidade e resfriado em atletas de endurance",
+      "content_pillar": "supplements",
+      "hook": "Vitamina C não previne resfriado. A não ser que você treine pesado.",
+      "caption": "A vitamina C ganhou fama de escudo contra resfriado — e, pra maioria das pessoas, essa fama não se sustenta. Mas existe um grupo em que ela realmente funciona: quem treina pesado.\n\nA revisão Cochrane (Hemilä & Chalker, 2013) reuniu 29 estudos e mais de 11 mil pessoas tomando vitamina C diariamente. Na população geral, o risco de pegar resfriado praticamente não mudou (risco relativo 0,97). E tomar vitamina C depois que o resfriado já começou não reduziu duração nem gravidade de forma consistente.\n\nO ponto de virada aparece quando se olha para quem está sob estresse físico extremo. Em 5 estudos com maratonistas, esquiadores e soldados em exercício intenso (598 pessoas no total), a suplementação diária cortou o risco de resfriado quase pela metade: risco relativo 0,48. É o único subgrupo em que a prevenção apareceu de forma clara.\n\nNa prática: nesses estudos a dose foi de 0,25 a 1 g por dia, de forma contínua — não a megadose de última hora quando já está doente. Uma ressalva honesta: cerca de 1 g/dia de vitamina C ao redor do treino pode atenuar adaptações ao endurance (Paulsen et al., 2014). Ou seja, faz sentido numa fase de carga alta, competição ou viagem com muito contato — não o ano inteiro em dose alta buscando mais performance.\n\nResumo: pra maioria, vitamina C não previne resfriado. Pra quem está treinando no limite, pode cortar o risco pela metade.\n\nFontes: Hemilä H, Chalker E. Cochrane Database Syst Rev. 2013;(1):CD000980 (revisão sistemática, 29 estudos). | Paulsen G et al. J Physiol. 2014;592(8):1887-1901 (ensaio randomizado controlado).",
+      "cta": "Salva pra lembrar na próxima fase de carga — e manda pro parceiro que toma vitamina C achando que nunca mais vai resfriar.",
+      "scientific_sources": [
+        {
+          "title": "Vitamin C for preventing and treating the common cold",
+          "authors": "Hemilä H, Chalker E",
+          "journal": "Cochrane Database of Systematic Reviews",
+          "year": 2013,
+          "volume": "2013",
+          "issue": "1",
+          "pages": "CD000980",
+          "doi": "10.1002/14651858.CD000980.pub4",
+          "url": "https://doi.org/10.1002/14651858.CD000980.pub4",
+          "level": "A"
+        },
+        {
+          "title": "Vitamin C and E supplementation hampers cellular adaptation to endurance training in humans: a double-blind, randomised, controlled trial",
+          "authors": "Paulsen G, Cumming KT, Holden G, et al.",
+          "journal": "The Journal of Physiology",
+          "year": 2014,
+          "volume": "592",
+          "issue": "8",
+          "pages": "1887-1901",
+          "doi": "10.1113/jphysiol.2013.267419",
+          "url": "https://doi.org/10.1113/jphysiol.2013.267419",
+          "level": "B"
+        }
+      ],
+      "creative_files": [
+        "content/drafts/draft_035/slide_01.png",
+        "content/drafts/draft_035/slide_02.png",
+        "content/drafts/draft_035/slide_03.png",
+        "content/drafts/draft_035/slide_04.png",
+        "content/drafts/draft_035/slide_05.png",
+        "content/drafts/draft_035/slide_06.png"
+      ],
+      "experiment_tags": [
+        "hook:contrarian",
+        "topic:vitamina-c-imunidade",
+        "format:carousel",
+        "visual:foto",
+        "time:12brt"
+      ],
+      "metrics": {},
+      "performance_tier": null,
+      "derivatives_created": [],
+      "ghost_post_id": "6b10316c8d85320001e5d33c",
+      "ghost_url": "https://somente-os-fatos-nutricao.ghost.io/vitamina-c-resfriado-atletas-endurance/"
     }
   ]
 }

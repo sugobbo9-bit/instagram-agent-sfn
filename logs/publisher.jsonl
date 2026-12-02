@@ -830,3 +830,10 @@
 {"ts": "2026-12-01T20:04:36.426194+00:00", "level": "INFO", "msg": "PUBLICADO: vs_028 -> media_id 18134336905884802"}
 {"ts": "2026-12-01T20:04:36.450539+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}
 {"ts": "2026-12-02T10:05:56.336638+00:00", "level": "INFO", "msg": "Fila sem itens aprovados. Nada a publicar."}
+{"ts": "2026-12-02T14:54:48.726724+00:00", "level": "INFO", "msg": "Publicando draft_035 (carousel) \u2014 vitamina C, imunidade e resfriado em atletas de endurance"}
+{"ts": "2026-12-02T14:54:48.729861+00:00", "level": "INFO", "msg": "Quality gate aprovado."}
+{"ts": "2026-12-02T14:54:48.729926+00:00", "level": "INFO", "msg": "6 imagens: https://raw.githubusercontent.com/sugobbo9-bit/instagram-agent-sfn/main/content/drafts/draft_035/slide_01.png"}
+{"ts": "2026-12-02T14:54:49.854106+00:00", "level": "INFO", "msg": "Todas as imagens acessiveis publicamente."}
+{"ts": "2026-12-02T14:55:22.856667+00:00", "level": "INFO", "msg": "6 containers filhos criados."}
+{"ts": "2026-12-02T14:55:39.035679+00:00", "level": "INFO", "msg": "PUBLICADO: draft_035 -> media_id 18174694006474573"}
+{"ts": "2026-12-02T14:55:39.053805+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}
