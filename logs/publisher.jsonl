@@ -852,3 +852,10 @@
 {"ts": "2026-12-03T14:54:38.707542+00:00", "level": "INFO", "msg": "6 containers filhos criados."}
 {"ts": "2026-12-03T14:54:50.660368+00:00", "level": "INFO", "msg": "PUBLICADO: der_nitrato_dose -> media_id 18362862004267307"}
 {"ts": "2026-12-03T14:54:50.683786+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}
+{"ts": "2026-12-03T20:17:51.135135+00:00", "level": "INFO", "msg": "Publicando vs_030 (carousel) \u2014 refrigerante vs isot\u00f4nico: Coca-Cola Original vs Powerade (r\u00f3tulo lado a lado, por 100 ml)"}
+{"ts": "2026-12-03T20:17:51.139725+00:00", "level": "INFO", "msg": "Quality gate aprovado."}
+{"ts": "2026-12-03T20:17:51.139826+00:00", "level": "INFO", "msg": "8 imagens: https://raw.githubusercontent.com/sugobbo9-bit/instagram-agent-sfn/main/content/drafts/vs_030/slide_01.png"}
+{"ts": "2026-12-03T20:17:54.641816+00:00", "level": "INFO", "msg": "Todas as imagens acessiveis publicamente."}
+{"ts": "2026-12-03T20:18:44.479918+00:00", "level": "INFO", "msg": "8 containers filhos criados."}
+{"ts": "2026-12-03T20:18:59.850223+00:00", "level": "INFO", "msg": "PUBLICADO: vs_030 -> media_id 17954622021348068"}
+{"ts": "2026-12-03T20:18:59.875019+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}

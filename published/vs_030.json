@@ -1,0 +1,240 @@
+{
+  "local_id": "vs_030",
+  "format": "carousel",
+  "template": "versus",
+  "series": "marca-vs-marca",
+  "comparativo": true,
+  "status": "published",
+  "created_at": "2026-12-03T00:00:00Z",
+  "topic": "refrigerante vs isotônico: Coca-Cola Original vs Powerade (rótulo lado a lado, por 100 ml)",
+  "content_pillar": "products",
+  "hook": "Coca-Cola vs. Powerade. Só o rótulo.",
+  "experiment_tags": [
+    "format:carousel",
+    "template:versus",
+    "series:marca-vs-marca",
+    "category:bebida-pronta",
+    "pair:cocacola-powerade"
+  ],
+  "username": "@sofatosnutricao",
+  "design": {
+    "bg": "#F1ECE4",
+    "text_color": "#1F1E1B",
+    "ink2": "#6B665C",
+    "accent": "#4F6B2A"
+  },
+  "products": [
+    {
+      "name": "Coca-Cola Original",
+      "brand": "Coca-Cola",
+      "image": "content/drafts/vs_030/img/coca.jpg",
+      "label_source": {
+        "url": "https://www.coca-cola.com/br/pt/brands/coca-cola/produtos",
+        "consulted": "2026-12-03",
+        "notes": "Tabela nutricional oficial Coca-Cola Sabor Original, porção de 200 ml: 85 kcal, 21 g carboidrato, 21 g açúcares, 10 mg sódio. Valores por 100 ml recalculados (÷2): 42,5 kcal, 10,5 g carbo/açúcar, 5 mg sódio. Potássio não consta. Cafeína: FAQ oficial diz 'abaixo de 15 mg/100 ml', valor exato não divulgado."
+      }
+    },
+    {
+      "name": "Powerade Laranja",
+      "brand": "Powerade",
+      "image": "content/drafts/vs_030/img/powerade.jpg",
+      "label_source": {
+        "url": "https://www.coca-cola.com/br/pt/brands/powerade",
+        "consulted": "2026-12-03",
+        "notes": "Tabela nutricional oficial Powerade sabor Laranja, porção de 500 ml: 108 kcal, 27 g carboidrato, 27 g açúcares, 290 mg sódio, 52 mg potássio, mais niacina/B6/B12. Valores por 100 ml recalculados (÷5): 21,6 kcal, 5,4 g carbo/açúcar, 58 mg sódio, 10,4 mg potássio. Sódio varia muito por sabor na tabela (250–445 mg/500 ml = 50–89 mg/100 ml); sem cafeína."
+      }
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "vs": true,
+      "headline": "Refrigerante\nou isotônico?",
+      "items": [
+        {
+          "image": "content/drafts/vs_030/img/coca.jpg",
+          "mode": "multiply",
+          "label": "Coca-Cola Original"
+        },
+        {
+          "image": "content/drafts/vs_030/img/powerade.jpg",
+          "mode": "multiply",
+          "label": "Powerade Laranja"
+        }
+      ],
+      "tagline": "Sem nota. Sem vencedor."
+    },
+    {
+      "type": "metric",
+      "headline": "Calorias",
+      "values": [
+        {
+          "value": "~43 kcal"
+        },
+        {
+          "value": "~22 kcal"
+        }
+      ],
+      "footnote": "Tudo aqui é por 100 ml, recalculado da porção do rótulo (Coca: 200 ml; Powerade: 500 ml, sabor Laranja)."
+    },
+    {
+      "type": "metric",
+      "headline": "Açúcar por 100 ml",
+      "values": [
+        {
+          "value": "10,5 g"
+        },
+        {
+          "value": "5,4 g",
+          "note": "sabor Laranja; varia"
+        }
+      ],
+      "footnote": "Nos dois, o carboidrato declarado é todo açúcar."
+    },
+    {
+      "type": "metric",
+      "headline": "Sódio por 100 ml",
+      "values": [
+        {
+          "value": "5 mg"
+        },
+        {
+          "value": "58 mg",
+          "note": "varia com o sabor (50–89 mg)"
+        }
+      ]
+    },
+    {
+      "type": "metric",
+      "headline": "Potássio por 100 ml",
+      "values": [
+        {
+          "value": "não informado"
+        },
+        {
+          "value": "~10 mg",
+          "note": "sabor Laranja; varia"
+        }
+      ]
+    },
+    {
+      "type": "metric",
+      "headline": "Cafeína",
+      "values": [
+        {
+          "value": "contém",
+          "note": "abaixo de 15 mg/100 ml; exato não divulgado"
+        },
+        {
+          "value": "0 mg"
+        }
+      ]
+    },
+    {
+      "type": "metric",
+      "headline": "O que mais traz",
+      "values": [
+        {
+          "value": "Gás carbônico",
+          "note": "sem eletrólitos no rótulo"
+        },
+        {
+          "value": "Sódio, potássio e vitaminas B",
+          "note": "niacina, B6 e B12"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "label": "O que o rótulo não diz",
+      "headline": "Como ler esses números.",
+      "body": "Os dois são, no fim, água com carboidrato — a diferença é a concentração e o que vem junto. A Coca tem ~10,5 g de açúcar por 100 ml, numa bebida concentrada e gaseificada; o isotônico fica em torno de 4 a 6 g por 100 ml, perto da faixa que o intestino esvazia e absorve bem durante o esforço.\n\nO sódio também separa: o isotônico traz ~50 a 90 mg por 100 ml, o refrigerante ~5 mg. Em esforço longo, parte do sódio perdido no suor (230 a 2.000 mg por litro, conforme a pessoa) precisa voltar. A cafeína da Coca tem efeito ergogênico conhecido; o isotônico não tem.",
+      "source": "Rótulos e site oficial Coca-Cola e Powerade (Brasil), consultados em 03/12/2026.\nJeukendrup A. Sports Med. 2014;44(S1):S25-33. Baker LB. Sports Med. 2017;47(S1):111-128.",
+      "cta": "Que dupla você quer ver lado a lado?"
+    }
+  ],
+  "caption": "Lado a lado, só com o que está no rótulo. Sem nota e sem vencedor: cada bebida foi feita para uma coisa, e no fim da prova muita gente usa as duas.\n\nValores por 100 ml, recalculados da porção de cada rótulo (Coca-Cola: 200 ml; Powerade: 500 ml, sabor Laranja).\n\nCoca-Cola Original: por 100 ml, ~43 kcal, 10,5 g de açúcar, 5 mg de sódio, sem potássio no rótulo e com cafeína (abaixo de 15 mg/100 ml, valor exato não divulgado). Bebida gaseificada, sem eletrólitos de reposição.\n\nPowerade Laranja: por 100 ml, ~22 kcal, 5,4 g de açúcar, 58 mg de sódio, ~10 mg de potássio, sem cafeína, mais niacina, B6 e B12. O sódio varia bastante com o sabor na tabela (de 50 a 90 mg por 100 ml).\n\nDados dos rótulos e do site oficial (coca-cola.com/br), consultados em 03/12/2026. Confira sempre o rótulo do produto que você tem em mãos.\n\nQue dupla você quer ver lado a lado? 👇\n\nReferências:\n• Jeukendrup A. A step towards personalized sports nutrition: carbohydrate intake during exercise. Sports Med. 2014;44(Suppl 1):S25–33.\n• Baker LB. Sweating rate and sweat sodium concentration in athletes. Sports Med. 2017;47(Suppl 1):111–128.\n\nImagens: fotos de produto dos sites oficiais da Coca-Cola e da Powerade.\n\n#nutricaoesportiva #hidratacao #isotonico #corrida #ciclismo #triathlon #maratona #endurance",
+  "cta": "Que dupla você quer ver lado a lado?",
+  "scientific_sources": [
+    {
+      "title": "A step towards personalized sports nutrition: carbohydrate intake during exercise",
+      "authors": "Jeukendrup A",
+      "journal": "Sports Medicine",
+      "year": 2014,
+      "volume": "44",
+      "issue": "Suppl 1",
+      "pages": "S25-33",
+      "doi": "10.1007/s40279-014-0148-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24791914/",
+      "level": "B"
+    },
+    {
+      "title": "Sweating Rate and Sweat Sodium Concentration in Athletes: A Review of Methodology and Intra/Interindividual Variability",
+      "authors": "Baker LB",
+      "journal": "Sports Medicine",
+      "year": 2017,
+      "volume": "47",
+      "issue": "Suppl 1",
+      "pages": "111-128",
+      "doi": "10.1007/s40279-017-0691-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28332116/",
+      "level": "B"
+    }
+  ],
+  "image_credits": [
+    {
+      "slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "label": "Coca-Cola Original",
+      "kind": "packshot",
+      "title": "brazil_pt_coca_cola_original_750x750.jpg",
+      "creator": "The Coca-Cola Company",
+      "license": "foto oficial do produto (uso editorial)",
+      "source_url": "https://www.coca-cola.com/br/pt/brands/coca-cola/produtos",
+      "changes": "fundo aparado"
+    },
+    {
+      "slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "label": "Powerade Laranja",
+      "kind": "packshot",
+      "title": "garrafa_laranja_750x750px.png",
+      "creator": "The Coca-Cola Company (Powerade)",
+      "license": "foto oficial do produto (uso editorial)",
+      "source_url": "https://www.coca-cola.com/br/pt/brands/powerade",
+      "changes": "composto sobre branco e fundo aparado"
+    }
+  ],
+  "notes": "Dupla mainstream (Coca-Cola x Powerade) exigida pela curadoria do quality gate (2026-11-01): versus de nicho-vs-nicho é bloqueado; marcas de massa (coca-cola, powerade) liberam o formato por gap de curiosidade. Dados de rótulo oficiais (coca-cola.com/br), conferidos em 2026-12-03, normalizados por 100 ml a partir das porções do rótulo. Categoria anterior foi whey (vs_029). Dupla cocacola-powerade inédita.",
+  "creative_files": [
+    "content/drafts/vs_030/slide_01.png",
+    "content/drafts/vs_030/slide_02.png",
+    "content/drafts/vs_030/slide_03.png",
+    "content/drafts/vs_030/slide_04.png",
+    "content/drafts/vs_030/slide_05.png",
+    "content/drafts/vs_030/slide_06.png",
+    "content/drafts/vs_030/slide_07.png",
+    "content/drafts/vs_030/slide_08.png"
+  ],
+  "face_check": {
+    "checked": 2,
+    "unverified": [],
+    "with_faces": []
+  },
+  "post_id": "17954622021348068",
+  "published_at": "2026-12-03T20:18:59.850425+00:00"
+}

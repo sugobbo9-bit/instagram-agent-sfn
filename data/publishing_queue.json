@@ -1531,11 +1531,13 @@
       "format": "carousel",
       "topic": "refrigerante vs isotônico: Coca-Cola Original vs Powerade (rótulo lado a lado, por 100 ml)",
       "hook": "Coca-Cola vs. Powerade. Só o rótulo.",
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-03T00:00:00Z",
       "scheduled_for": null,
       "priority": 1,
-      "notes": "marca x marca — category:bebida-pronta, pair:cocacola-powerade"
+      "notes": "marca x marca — category:bebida-pronta, pair:cocacola-powerade",
+      "published_at": "2026-12-03T20:18:59.850425+00:00",
+      "post_id": "17954622021348068"
     }
   ]
 }

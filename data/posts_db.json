@@ -12136,6 +12136,63 @@
       "derivatives_created": [],
       "ghost_post_id": "6b1182bcbf6f1800019370f0",
       "ghost_url": "https://somente-os-fatos-nutricao.ghost.io/beterraba-nitrato-dose-e-timing-que-funcionam/"
+    },
+    {
+      "post_id": "17954622021348068",
+      "local_id": "vs_030",
+      "publication_date": "2026-12-03T20:18:59.850425+00:00",
+      "format": "carousel",
+      "topic": "refrigerante vs isotônico: Coca-Cola Original vs Powerade (rótulo lado a lado, por 100 ml)",
+      "content_pillar": "products",
+      "hook": "Coca-Cola vs. Powerade. Só o rótulo.",
+      "caption": "Lado a lado, só com o que está no rótulo. Sem nota e sem vencedor: cada bebida foi feita para uma coisa, e no fim da prova muita gente usa as duas.\n\nValores por 100 ml, recalculados da porção de cada rótulo (Coca-Cola: 200 ml; Powerade: 500 ml, sabor Laranja).\n\nCoca-Cola Original: por 100 ml, ~43 kcal, 10,5 g de açúcar, 5 mg de sódio, sem potássio no rótulo e com cafeína (abaixo de 15 mg/100 ml, valor exato não divulgado). Bebida gaseificada, sem eletrólitos de reposição.\n\nPowerade Laranja: por 100 ml, ~22 kcal, 5,4 g de açúcar, 58 mg de sódio, ~10 mg de potássio, sem cafeína, mais niacina, B6 e B12. O sódio varia bastante com o sabor na tabela (de 50 a 90 mg por 100 ml).\n\nDados dos rótulos e do site oficial (coca-cola.com/br), consultados em 03/12/2026. Confira sempre o rótulo do produto que você tem em mãos.\n\nQue dupla você quer ver lado a lado? 👇\n\nReferências:\n• Jeukendrup A. A step towards personalized sports nutrition: carbohydrate intake during exercise. Sports Med. 2014;44(Suppl 1):S25–33.\n• Baker LB. Sweating rate and sweat sodium concentration in athletes. Sports Med. 2017;47(Suppl 1):111–128.\n\nImagens: fotos de produto dos sites oficiais da Coca-Cola e da Powerade.\n\n#nutricaoesportiva #hidratacao #isotonico #corrida #ciclismo #triathlon #maratona #endurance",
+      "cta": "Que dupla você quer ver lado a lado?",
+      "scientific_sources": [
+        {
+          "title": "A step towards personalized sports nutrition: carbohydrate intake during exercise",
+          "authors": "Jeukendrup A",
+          "journal": "Sports Medicine",
+          "year": 2014,
+          "volume": "44",
+          "issue": "Suppl 1",
+          "pages": "S25-33",
+          "doi": "10.1007/s40279-014-0148-z",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24791914/",
+          "level": "B"
+        },
+        {
+          "title": "Sweating Rate and Sweat Sodium Concentration in Athletes: A Review of Methodology and Intra/Interindividual Variability",
+          "authors": "Baker LB",
+          "journal": "Sports Medicine",
+          "year": 2017,
+          "volume": "47",
+          "issue": "Suppl 1",
+          "pages": "111-128",
+          "doi": "10.1007/s40279-017-0691-5",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28332116/",
+          "level": "B"
+        }
+      ],
+      "creative_files": [
+        "content/drafts/vs_030/slide_01.png",
+        "content/drafts/vs_030/slide_02.png",
+        "content/drafts/vs_030/slide_03.png",
+        "content/drafts/vs_030/slide_04.png",
+        "content/drafts/vs_030/slide_05.png",
+        "content/drafts/vs_030/slide_06.png",
+        "content/drafts/vs_030/slide_07.png",
+        "content/drafts/vs_030/slide_08.png"
+      ],
+      "experiment_tags": [
+        "format:carousel",
+        "template:versus",
+        "series:marca-vs-marca",
+        "category:bebida-pronta",
+        "pair:cocacola-powerade"
+      ],
+      "metrics": {},
+      "performance_tier": null,
+      "derivatives_created": []
     }
   ]
 }
