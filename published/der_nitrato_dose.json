@@ -1,0 +1,167 @@
+{
+  "local_id": "der_nitrato_dose",
+  "format": "carousel",
+  "status": "published",
+  "created_at": "2026-12-03T00:00:00Z",
+  "topic": "nitrato/beterraba: dose que realmente funciona (~6–8 mmol) e timing (2–3h antes)",
+  "content_pillar": "supplements",
+  "hook": "Suco de beterraba na largada chega tarde: o nitrato só vira gás 2–3h depois.",
+  "experiment_tags": [
+    "hook:contrarian",
+    "topic:nitrato-beterraba",
+    "format:carousel",
+    "visual:foto",
+    "time:12brt"
+  ],
+  "username": "@sofatosnutricao",
+  "design": {
+    "bg": "#0A0A0A",
+    "text_color": "#F5F5F0",
+    "accent": "#D4FF00",
+    "padding": 80
+  },
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "O erro",
+      "headline": "Beterraba na largada chega tarde.",
+      "body": null,
+      "label": null,
+      "divider": false,
+      "image": {
+        "path": "/tmp/img/der_nitrato_dose/cover/cover.jpg",
+        "focus": "center 50%"
+      }
+    },
+    {
+      "type": "problem",
+      "label": "O ERRO",
+      "headline": "Pouco nitrato, e na hora errada",
+      "body": "Dois furos acabam com o efeito da beterraba: tomar na largada e tomar de menos.\n\nO nitrato do suco não age direto. Ele precisa ser convertido no corpo — e isso leva horas. Um copo tomado minutos antes não dá tempo.",
+      "divider": true
+    },
+    {
+      "type": "insight",
+      "label": "COMO FUNCIONA",
+      "headline": "O nitrato vira óxido nítrico com atraso",
+      "body": "A rota é nitrato → nitrito → óxido nítrico. É o óxido nítrico que melhora a economia de oxigênio.\n\nO nitrito no sangue só chega ao pico cerca de 2 a 3 horas depois de você ingerir. Antes disso, pouca coisa mudou.",
+      "divider": true
+    },
+    {
+      "type": "evidence",
+      "label": "A EVIDÊNCIA",
+      "headline": "Tem uma dose mínima — e um teto",
+      "body": "Dose-resposta (Wylie, 2013): 70 ml de suco concentrado (4,2 mmol) não mudou nada. Já 140 ml (8,4 mmol) reduziu 1,7% o oxigênio e rendeu 14% mais tempo até a exaustão.\n\nDobrar para 280 ml (16,8 mmol) não melhorou mais.",
+      "divider": true,
+      "image": {
+        "path": "/tmp/img/der_nitrato_dose/track/track.jpg",
+        "focus": "center 50%"
+      }
+    },
+    {
+      "type": "practical",
+      "label": "NA PRÁTICA",
+      "headline": "O protocolo que a evidência sustenta",
+      "body": "Dose: 6 a 8 mmol de nitrato (~350 a 500 mg) — o que um shot concentrado garante, não um copo qualquer de suco.\n\nTempo: 2 a 3 horas antes. Passar de 10–12 mmol não rende mais.\n\nE quem já tem VO₂máx muito alto (acima de ~65) responde pouco.",
+      "divider": true,
+      "image": {
+        "path": "/tmp/img/der_nitrato_dose/beet/beet.jpg",
+        "focus": "center 50%"
+      }
+    },
+    {
+      "type": "cta",
+      "headline": "Não é o copo antes de sair. É o shot, 2–3h antes.",
+      "body": "Salva e manda pro parceiro que toma suco de beterraba na porta de casa.",
+      "label": null,
+      "divider": false
+    }
+  ],
+  "caption": "Suco de beterraba tem evidência de melhorar o desempenho de endurance — mas só se a dose e o horário estiverem certos, e é aí que quase todo mundo erra.\n\nO nitrato do suco não age sozinho: ele é convertido no corpo pela rota nitrato → nitrito → óxido nítrico, e o nitrito no sangue só chega ao pico cerca de 2 a 3 horas depois da ingestão. Por isso tomar na largada chega tarde demais.\n\nA dose também tem piso. No estudo de dose-resposta de Wylie e colegas (2013), 70 ml de suco concentrado (4,2 mmol de nitrato) não alterou nada; 140 ml (8,4 mmol) reduziu o custo de oxigênio em 1,7% e aumentou em 14% o tempo até a exaustão; e dobrar para 280 ml (16,8 mmol) não trouxe ganho extra. O quadro bate com o protocolo do Australian Institute of Sport: 6 a 8 mmol (~350 a 500 mg) de nitrato, 2 a 3 horas antes, sem benefício em passar de 10 a 12 mmol.\n\nUma ressalva honesta: em atletas muito treinados (VO₂máx acima de ~65 ml/kg/min) o efeito é bem menor ou incerto.\n\nFontes: Wylie et al. J Appl Physiol. 2013;115(3):325-336. | Australian Institute of Sport — Beetroot Juice/Nitrate, AIS Sports Supplement Framework.",
+  "cta": "Salva e manda pra quem toma suco de beterraba na largada achando que vai render.",
+  "scientific_sources": [
+    {
+      "title": "Beetroot juice and exercise: pharmacodynamic and dose-response relationships",
+      "authors": "Wylie LJ, Kelly J, Bailey SJ, Blackwell JR, Skiba PF, Winyard PG, Jeukendrup AE, Vanhatalo A, Jones AM",
+      "journal": "Journal of Applied Physiology",
+      "year": 2013,
+      "volume": "115",
+      "issue": "3",
+      "pages": "325-336",
+      "doi": "10.1152/japplphysiol.00372.2013",
+      "url": "https://journals.physiology.org/doi/full/10.1152/japplphysiol.00372.2013",
+      "level": "B"
+    },
+    {
+      "title": "Beetroot Juice / Nitrate — AIS Sports Supplement Framework",
+      "authors": "Australian Institute of Sport",
+      "journal": "Australian Institute of Sport (Sport Australia)",
+      "year": 2021,
+      "url": "https://www.ais.gov.au/__data/assets/pdf_file/0013/1000552/36194_Sport-supplement-fact-sheets-Beetroot-Juice-Nitrate-v3.pdf",
+      "level": "A"
+    }
+  ],
+  "article": {
+    "title": "Suco de beterraba: a dose e o horário que fazem o nitrato funcionar",
+    "slug": "beterraba-nitrato-dose-e-timing-que-funcionam",
+    "excerpt": "Beterraba tem evidência no endurance — mas tomar na largada e em dose baixa não funciona. Entenda a rota do nitrato, por que o efeito demora 2-3h e qual é a dose com evidência (~6-8 mmol).",
+    "meta_title": "Beterraba no endurance: dose (~6-8 mmol) e timing (2-3h) com evidência",
+    "tags": [
+      "Nitrato",
+      "Beterraba",
+      "Endurance",
+      "Suplementação",
+      "Desempenho"
+    ],
+    "html": "<p>O suco de beterraba é um dos poucos recursos ergogênicos de endurance com evidência consistente. Mas o efeito depende de duas coisas que a maioria das pessoas erra: <strong>a dose</strong> e <strong>o horário</strong>. Tomar um copo de suco na largada, achando que vai dar gás, é quase sempre jogar fora o potencial do nitrato.</p>\n\n<h2>Por que o efeito demora</h2>\n\n<p>O nitrato do suco não age diretamente. Ele segue uma rota de conversão no corpo: <strong>nitrato → nitrito → óxido nítrico</strong>. É o óxido nítrico que melhora a economia de oxigênio (você gasta menos O₂ no mesmo ritmo) e ajuda a tolerar o esforço por mais tempo.</p>\n\n<p>Essa conversão leva horas. O nitrito plasmático — o passo intermediário que importa — só chega ao <strong>pico cerca de 2 a 3 horas</strong> depois da ingestão. Por isso o protocolo com evidência manda tomar a beterraba <strong>2 a 3 horas antes</strong> do esforço, não minutos antes da largada.</p>\n\n<h2>A dose tem piso — e teto</h2>\n\n<p>O estudo de dose-resposta de Wylie e colegas (<em>Journal of Applied Physiology</em>, 2013) testou três doses de suco de beterraba concentrado em relação a um placebo sem nitrato:</p>\n\n<table>\n<thead><tr><th>Dose</th><th>Nitrato</th><th>Efeito</th></tr></thead>\n<tbody>\n<tr><td>70 ml</td><td>4,2 mmol</td><td>Não alterou o consumo de oxigênio nem a tolerância</td></tr>\n<tr><td>140 ml</td><td>8,4 mmol</td><td>Reduziu o O₂ em 1,7% e aumentou em 14% o tempo até a exaustão</td></tr>\n<tr><td>280 ml</td><td>16,8 mmol</td><td>Reduziu o O₂ em 3,0%, mas sem ganho adicional de tolerância sobre a dose de 8,4 mmol</td></tr>\n</tbody>\n</table>\n\n<p>Ou seja: existe uma <strong>dose mínima</strong> abaixo da qual nada acontece, e um <strong>teto</strong> acima do qual tomar mais não rende mais. O <em>AIS Sports Supplement Framework</em> (Australian Institute of Sport) resume o protocolo prático: <strong>6 a 8 mmol de nitrato (~350 a 500 mg), 2 a 3 horas antes</strong>, sem benefício em ultrapassar 10 a 12 mmol.</p>\n\n<h2>O copo de suco do mercado costuma ser pouco</h2>\n\n<p>Um copo comum de suco de beterraba do supermercado raramente garante 6 a 8 mmol de nitrato — o teor varia muito com a planta, o solo e o processamento. Os estudos usam <strong>suco concentrado</strong> ou <strong>shots</strong> com teor padronizado, justamente para entregar a dose eficaz de forma confiável. O AIS recomenda produtos que garantam pelo menos 5 a 6 mmol de nitrato por porção.</p>\n\n<h2>Para quem funciona (e para quem funciona menos)</h2>\n\n<p>A resposta ao nitrato diminui conforme a aptidão aeróbia aumenta. Em atletas de endurance <strong>muito treinados</strong> (VO₂máx acima de ~65 ml/kg/min), o efeito tende a ser pequeno ou inconsistente — exatamente o padrão que o vencedor da nossa série sobre beterraba já apontava: <em>funciona, mas cada vez menos quanto mais você treina</em>. Para a maioria dos amadores, porém, o protocolo de dose e timing acima é a forma de extrair o que a evidência sustenta.</p>\n\n<h2>Resumo prático</h2>\n\n<ul>\n<li><strong>Dose:</strong> 6 a 8 mmol de nitrato (~350 a 500 mg) — um shot concentrado com teor garantido, não um copo qualquer.</li>\n<li><strong>Timing:</strong> 2 a 3 horas antes do esforço.</li>\n<li><strong>Teto:</strong> passar de 10 a 12 mmol não melhora o desempenho.</li>\n<li><strong>Público:</strong> efeito menor em quem já tem VO₂máx muito alto.</li>\n</ul>\n\n<h2>Referências</h2>\n\n<ol>\n<li>Wylie LJ, Kelly J, Bailey SJ, et al. Beetroot juice and exercise: pharmacodynamic and dose-response relationships. <em>J Appl Physiol</em>. 2013;115(3):325–336. doi:10.1152/japplphysiol.00372.2013</li>\n<li>Australian Institute of Sport. Beetroot Juice / Nitrate — AIS Sports Supplement Framework. Sport Australia.</li>\n</ol>\n",
+    "cover": "content/drafts/der_nitrato_dose/cover.png",
+    "cover_alt": "Suco de beterraba: dose e timing que fazem o nitrato funcionar — Somente os Fatos Nutrição"
+  },
+  "image_credits": [
+    {
+      "slides": [
+        1
+      ],
+      "label": "capa — suco vermelho de vegetais",
+      "title": "Free public domain CC0 photo — red vegetable juice",
+      "creator": "rawpixel",
+      "license": "CC0 1.0",
+      "source_url": "https://www.rawpixel.com/image/5949621/free-public-domain-cc0-photo"
+    },
+    {
+      "slides": [
+        4
+      ],
+      "label": "blocos de largada na pista",
+      "title": "Running People",
+      "creator": "Braden Collum",
+      "license": "CC0 1.0",
+      "source_url": "https://stocksnap.io/photo/running-people-G443L74KXK"
+    },
+    {
+      "slides": [
+        5
+      ],
+      "label": "salada de beterraba",
+      "title": "Free top view fresh salad",
+      "creator": "rawpixel",
+      "license": "CC0 1.0",
+      "source_url": "https://www.rawpixel.com/image/5912478/image-public-domain-plant-green"
+    }
+  ],
+  "creative_files": [
+    "content/drafts/der_nitrato_dose/slide_01.png",
+    "content/drafts/der_nitrato_dose/slide_02.png",
+    "content/drafts/der_nitrato_dose/slide_03.png",
+    "content/drafts/der_nitrato_dose/slide_04.png",
+    "content/drafts/der_nitrato_dose/slide_05.png",
+    "content/drafts/der_nitrato_dose/slide_06.png"
+  ],
+  "face_check": {
+    "checked": 3,
+    "unverified": [],
+    "with_faces": []
+  },
+  "post_id": "18362862004267307",
+  "published_at": "2026-12-03T14:54:50.660536+00:00"
+}

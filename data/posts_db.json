@@ -12083,6 +12083,59 @@
       "metrics": {},
       "performance_tier": null,
       "derivatives_created": []
+    },
+    {
+      "post_id": "18362862004267307",
+      "local_id": "der_nitrato_dose",
+      "publication_date": "2026-12-03T14:54:50.660536+00:00",
+      "format": "carousel",
+      "topic": "nitrato/beterraba: dose que realmente funciona (~6–8 mmol) e timing (2–3h antes)",
+      "content_pillar": "supplements",
+      "hook": "Suco de beterraba na largada chega tarde: o nitrato só vira gás 2–3h depois.",
+      "caption": "Suco de beterraba tem evidência de melhorar o desempenho de endurance — mas só se a dose e o horário estiverem certos, e é aí que quase todo mundo erra.\n\nO nitrato do suco não age sozinho: ele é convertido no corpo pela rota nitrato → nitrito → óxido nítrico, e o nitrito no sangue só chega ao pico cerca de 2 a 3 horas depois da ingestão. Por isso tomar na largada chega tarde demais.\n\nA dose também tem piso. No estudo de dose-resposta de Wylie e colegas (2013), 70 ml de suco concentrado (4,2 mmol de nitrato) não alterou nada; 140 ml (8,4 mmol) reduziu o custo de oxigênio em 1,7% e aumentou em 14% o tempo até a exaustão; e dobrar para 280 ml (16,8 mmol) não trouxe ganho extra. O quadro bate com o protocolo do Australian Institute of Sport: 6 a 8 mmol (~350 a 500 mg) de nitrato, 2 a 3 horas antes, sem benefício em passar de 10 a 12 mmol.\n\nUma ressalva honesta: em atletas muito treinados (VO₂máx acima de ~65 ml/kg/min) o efeito é bem menor ou incerto.\n\nFontes: Wylie et al. J Appl Physiol. 2013;115(3):325-336. | Australian Institute of Sport — Beetroot Juice/Nitrate, AIS Sports Supplement Framework.",
+      "cta": "Salva e manda pra quem toma suco de beterraba na largada achando que vai render.",
+      "scientific_sources": [
+        {
+          "title": "Beetroot juice and exercise: pharmacodynamic and dose-response relationships",
+          "authors": "Wylie LJ, Kelly J, Bailey SJ, Blackwell JR, Skiba PF, Winyard PG, Jeukendrup AE, Vanhatalo A, Jones AM",
+          "journal": "Journal of Applied Physiology",
+          "year": 2013,
+          "volume": "115",
+          "issue": "3",
+          "pages": "325-336",
+          "doi": "10.1152/japplphysiol.00372.2013",
+          "url": "https://journals.physiology.org/doi/full/10.1152/japplphysiol.00372.2013",
+          "level": "B"
+        },
+        {
+          "title": "Beetroot Juice / Nitrate — AIS Sports Supplement Framework",
+          "authors": "Australian Institute of Sport",
+          "journal": "Australian Institute of Sport (Sport Australia)",
+          "year": 2021,
+          "url": "https://www.ais.gov.au/__data/assets/pdf_file/0013/1000552/36194_Sport-supplement-fact-sheets-Beetroot-Juice-Nitrate-v3.pdf",
+          "level": "A"
+        }
+      ],
+      "creative_files": [
+        "content/drafts/der_nitrato_dose/slide_01.png",
+        "content/drafts/der_nitrato_dose/slide_02.png",
+        "content/drafts/der_nitrato_dose/slide_03.png",
+        "content/drafts/der_nitrato_dose/slide_04.png",
+        "content/drafts/der_nitrato_dose/slide_05.png",
+        "content/drafts/der_nitrato_dose/slide_06.png"
+      ],
+      "experiment_tags": [
+        "hook:contrarian",
+        "topic:nitrato-beterraba",
+        "format:carousel",
+        "visual:foto",
+        "time:12brt"
+      ],
+      "metrics": {},
+      "performance_tier": null,
+      "derivatives_created": [],
+      "ghost_post_id": "6b1182bcbf6f1800019370f0",
+      "ghost_url": "https://somente-os-fatos-nutricao.ghost.io/beterraba-nitrato-dose-e-timing-que-funcionam/"
     }
   ]
 }

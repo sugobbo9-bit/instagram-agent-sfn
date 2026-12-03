@@ -845,3 +845,10 @@
 {"ts": "2026-12-02T20:12:53.574426+00:00", "level": "INFO", "msg": "PUBLICADO: vs_029 -> media_id 18044382749839565"}
 {"ts": "2026-12-02T20:12:53.600235+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}
 {"ts": "2026-12-03T14:28:13.107829+00:00", "level": "INFO", "msg": "Fila sem itens aprovados. Nada a publicar."}
+{"ts": "2026-12-03T14:54:11.014998+00:00", "level": "INFO", "msg": "Publicando der_nitrato_dose (carousel) \u2014 nitrato/beterraba: dose que realmente funciona (6,4\u201312,8 mmol) e timing (2\u20133h antes)"}
+{"ts": "2026-12-03T14:54:11.018865+00:00", "level": "INFO", "msg": "Quality gate aprovado."}
+{"ts": "2026-12-03T14:54:11.018947+00:00", "level": "INFO", "msg": "6 imagens: https://raw.githubusercontent.com/sugobbo9-bit/instagram-agent-sfn/main/content/drafts/der_nitrato_dose/slide_01.png"}
+{"ts": "2026-12-03T14:54:12.063528+00:00", "level": "INFO", "msg": "Todas as imagens acessiveis publicamente."}
+{"ts": "2026-12-03T14:54:38.707542+00:00", "level": "INFO", "msg": "6 containers filhos criados."}
+{"ts": "2026-12-03T14:54:50.660368+00:00", "level": "INFO", "msg": "PUBLICADO: der_nitrato_dose -> media_id 18362862004267307"}
+{"ts": "2026-12-03T14:54:50.683786+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}
