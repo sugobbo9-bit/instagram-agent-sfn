@@ -873,3 +873,4 @@
 {"ts": "2026-12-04T20:11:34.712793+00:00", "level": "INFO", "msg": "8 containers filhos criados."}
 {"ts": "2026-12-04T20:11:50.143614+00:00", "level": "INFO", "msg": "PUBLICADO: vs_031 -> media_id 17980108533169481"}
 {"ts": "2026-12-04T20:11:50.165483+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}
+{"ts": "2026-12-04T20:18:51.877202+00:00", "level": "INFO", "msg": "Fila sem itens aprovados. Nada a publicar."}
