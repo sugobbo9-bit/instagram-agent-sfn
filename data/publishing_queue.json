@@ -1538,6 +1538,17 @@
       "notes": "marca x marca — category:bebida-pronta, pair:cocacola-powerade",
       "published_at": "2026-12-03T20:18:59.850425+00:00",
       "post_id": "17954622021348068"
+    },
+    {
+      "local_id": "draft_036",
+      "format": "carousel",
+      "topic": "proteína alta e função renal: o mito da 'sobrecarga' do rim em pessoas saudáveis",
+      "hook": "Proteína alta não destrói rim saudável. 28 estudos confirmam.",
+      "status": "approved",
+      "created_at": "2026-12-04",
+      "scheduled_for": null,
+      "priority": 1,
+      "post_id": null
     }
   ]
 }

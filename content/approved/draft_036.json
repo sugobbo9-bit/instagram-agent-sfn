@@ -1,0 +1,167 @@
+{
+  "local_id": "draft_036",
+  "format": "carousel",
+  "status": "approved",
+  "created_at": "2026-12-04T00:00:00Z",
+  "topic": "proteína alta e função renal: o mito da 'sobrecarga' do rim em pessoas saudáveis",
+  "content_pillar": "protein",
+  "hook": "Proteína alta não destrói rim saudável. 28 estudos confirmam.",
+  "experiment_tags": [
+    "hook:myth",
+    "topic:proteina-rins",
+    "format:carousel",
+    "visual:foto",
+    "time:12brt"
+  ],
+  "username": "@sofatosnutricao",
+  "design": {
+    "bg": "#0A0A0A",
+    "text_color": "#F5F5F0",
+    "accent": "#D4FF00",
+    "padding": 80
+  },
+  "slides": [
+    {
+      "type": "hook",
+      "headline": "Proteína não destrói rim saudável.",
+      "kicker": "O MITO",
+      "image": {
+        "path": "/tmp/img/draft_036/cover/cand_01.jpg",
+        "focus": "center 62%"
+      },
+      "body": null,
+      "label": null,
+      "divider": false
+    },
+    {
+      "type": "problem",
+      "label": "O MITO",
+      "headline": "\"Proteína demais sobrecarrega o rim\"",
+      "image": {
+        "path": "/tmp/img/draft_036/eggs/cand_01.jpg",
+        "focus": "center 50%"
+      },
+      "body": "A crença: comer muita proteína força o rim a trabalhar demais e, com o tempo, o desgasta.\n\nEla nasceu de um dado real em quem já tem doença renal — e foi esticada, sem prova, para quem tem o rim saudável.",
+      "divider": true
+    },
+    {
+      "type": "insight",
+      "label": "COMO FUNCIONA",
+      "headline": "Filtrar mais não é se desgastar",
+      "body": "Proteína eleva a taxa de filtração do rim (a TFG). Esse \"trabalhar mais\" é ajuste normal, não lesão.\n\nA ideia de que essa filtração a mais vira dano foi confirmada em rins já doentes — não em rins saudáveis. Nestes, a TFG sobe e se mantém estável.",
+      "divider": true
+    },
+    {
+      "type": "evidence",
+      "label": "A EVIDÊNCIA",
+      "headline": "O que os estudos mediram",
+      "body": "Meta-análise (Devries, 2018): 28 ensaios clínicos, 1.358 pessoas. A mudança na função renal (TFG) não diferiu entre dieta rica e dieta normal em proteína.\n\nAntonio (2016): homens treinados comendo mais de 3 g/kg por 1 ano — sem dano no rim, no fígado ou no colesterol.",
+      "divider": true
+    },
+    {
+      "type": "practical",
+      "label": "NA PRÁTICA",
+      "headline": "Pra quem isso vale (e pra quem não)",
+      "image": {
+        "path": "/tmp/img/draft_036/water/cand_01.jpg",
+        "focus": "center 45%"
+      },
+      "body": "Rim saudável: as faixas do esporte (1,2 a 2 g/kg) estão longe de qualquer risco.\n\nDoença renal já diagnosticada é outra história — aí a proteína se ajusta com o médico.\n\nNa dúvida? Um exame de sangue e urina responde.",
+      "divider": true
+    },
+    {
+      "type": "cta",
+      "headline": "Rim saudável lida bem com proteína.",
+      "body": "Salva e manda pro parceiro que corta proteína com medo do rim — sem ter motivo pra isso.",
+      "label": null,
+      "divider": false
+    }
+  ],
+  "caption": "\"Proteína demais faz mal pro rim\" é um dos mitos mais teimosos da nutrição. Ele vem de um raciocínio que vale para quem JÁ tem doença renal e foi estendido, sem prova, para quem tem o rim saudável.\n\nO que acontece de fato: proteína aumenta a taxa de filtração glomerular (TFG). Esse \"trabalhar mais\" é uma adaptação normal, não um sinal de desgaste. A hipótese de que essa hiperfiltração leva a dano renal se sustenta em rins já comprometidos — não em rins saudáveis.\n\nO que a evidência mostra:\n• Meta-análise de Devries e colegas (2018): 28 ensaios clínicos randomizados, 1.358 participantes. A mudança na função renal (TFG) NÃO diferiu entre quem comia mais proteína e quem comia a quantidade normal.\n• Antonio e colegas (2016): homens treinados consumindo mais de 3 g/kg/dia por um ano inteiro não tiveram efeito adverso no rim, no fígado ou nos lípides do sangue.\n\nO recado honesto: isso vale para quem tem o rim SAUDÁVEL. As faixas usadas no esporte (1,2 a 2 g/kg) estão bem abaixo do que esses estudos testaram. Quem tem doença renal diagnosticada é outra conversa: aí a proteína é ajustada com acompanhamento médico. Na dúvida sobre a sua função renal, um exame de sangue e urina responde.\n\nFontes: Devries MC et al. J Nutr. 2018;148(11):1760-1775 (meta-análise). | Antonio J et al. J Nutr Metab. 2016;2016:9104792 (estudo de 1 ano).",
+  "cta": "Salva e manda pra quem evita proteína com medo de 'forçar o rim'.",
+  "scientific_sources": [
+    {
+      "title": "Changes in Kidney Function Do Not Differ between Healthy Adults Consuming Higher- Compared with Lower- or Normal-Protein Diets: A Systematic Review and Meta-Analysis",
+      "authors": "Devries MC, Sithamparapillai A, Brimble KS, Banfield L, Morton RW, Phillips SM",
+      "journal": "The Journal of Nutrition",
+      "year": 2018,
+      "volume": "148",
+      "issue": "11",
+      "pages": "1760-1775",
+      "doi": "10.1093/jn/nxy197",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6236074/",
+      "level": "A"
+    },
+    {
+      "title": "A High Protein Diet Has No Harmful Effects: A One-Year Crossover Study in Resistance-Trained Males",
+      "authors": "Antonio J, Ellerbroek A, Silver T, Vargas L, Tamayo A, Buehn R, Peacock CA",
+      "journal": "Journal of Nutrition and Metabolism",
+      "year": 2016,
+      "volume": "2016",
+      "pages": "9104792",
+      "doi": "10.1155/2016/9104792",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5078648/",
+      "level": "B"
+    }
+  ],
+  "image_credits": [
+    {
+      "slides": [
+        1
+      ],
+      "label": "Bife grelhado em tábua de ardósia",
+      "title": "Grilled beef steak on a dark slate board",
+      "creator": "Swetha B Chandran",
+      "license": "CC0 1.0",
+      "source_url": "https://wordpress.org/photos/photo/2336ac62a6/"
+    },
+    {
+      "slides": [
+        2
+      ],
+      "label": "Ovos (fonte de proteína)",
+      "title": "Boiled egg, protein food",
+      "creator": "autor desconhecido",
+      "license": "CC0 1.0",
+      "source_url": "https://www.rawpixel.com/image/6025177/photo-image-public-domain-food-free"
+    },
+    {
+      "slides": [
+        5
+      ],
+      "label": "Copo de água",
+      "title": "Glass Water",
+      "creator": "Krzysztof Puszczynski",
+      "license": "CC0 1.0",
+      "source_url": "https://stocksnap.io/photo/glass-water-SVHF6MUWVZ"
+    }
+  ],
+  "article": {
+    "title": "Proteína alta \"sobrecarrega\" o rim? O que a ciência mostra em pessoas saudáveis",
+    "slug": "proteina-alta-funcao-renal-mito-rim-saudavel",
+    "excerpt": "A ideia de que comer muita proteína desgasta o rim nasceu de dados em doença renal e foi estendida sem prova para gente saudável. Veja o que uma meta-análise de 28 estudos e um RCT de um ano realmente encontraram.",
+    "meta_title": "Proteína alta e função renal: mito da sobrecarga em pessoas saudáveis",
+    "tags": [
+      "Proteína",
+      "Função renal",
+      "Mitos",
+      "Suplementação"
+    ],
+    "html": "<p>\"Proteína demais faz mal pro rim\" é um dos mitos mais persistentes da nutrição esportiva. Ele é tão repetido que virou senso comum — e é justamente por isso que vale olhar de onde ele vem e o que os estudos realmente mostram.</p>\n\n<h2>De onde vem a ideia</h2>\n\n<p>O raciocínio original tem fundamento, mas num contexto específico: em pessoas que <strong>já têm doença renal crônica (DRC)</strong>, reduzir a proteína da dieta ajuda a controlar alterações metabólicas e a aliviar a carga de trabalho de néfrons que já estão comprometidos. A partir daí, a recomendação foi <strong>estendida, sem a mesma base de evidência, para pessoas com rins saudáveis</strong> — como se o que protege um rim doente fosse necessário para um rim sadio.</p>\n\n<h2>Filtrar mais não é se desgastar</h2>\n\n<p>Quando você come mais proteína, a <strong>taxa de filtração glomerular (TFG)</strong> aumenta. Esse é o ponto que costuma ser mal interpretado: esse aumento é uma <strong>adaptação funcional normal</strong>, não um sinal de dano. A hipótese de que a hiperfiltração leva, com o tempo, a lesão renal se sustenta em rins que já estão comprometidos — e não foi demonstrada em rins saudáveis.</p>\n\n<h2>O que a evidência mostra</h2>\n\n<p>A meta-análise de <strong>Devries e colegas (2018)</strong>, publicada no <em>Journal of Nutrition</em>, reuniu <strong>28 ensaios clínicos randomizados e 1.358 participantes</strong> sem doença renal. O achado central: quando se compara a <strong>mudança</strong> na função renal (a variação da TFG do início ao fim do estudo), <strong>não houve diferença</strong> entre dietas ricas em proteína e dietas normais ou mais baixas (diferença padronizada de médias de 0,11; IC 95%: −0,05 a 0,27; P = 0,16). A conclusão dos autores é direta: dietas ricas em proteína <strong>não influenciam de forma adversa a função renal</strong> (medida pela TFG) em adultos saudáveis.</p>\n\n<p>Para reforçar com dados de longo prazo, o estudo de <strong>Antonio e colegas (2016)</strong> acompanhou homens treinados em resistência por <strong>um ano inteiro</strong>, consumindo mais de <strong>3 g de proteína por kg de peso por dia</strong> — bem acima do que a maioria das pessoas consegue manter. Mesmo nesse extremo, não houve efeito prejudicial sobre a <strong>função renal</strong>, a <strong>função hepática</strong> ou os <strong>lípides do sangue</strong>.</p>\n\n<h2>O recado honesto (e os limites)</h2>\n\n<p>Nada disso significa que proteína \"não tem limite\" para todo mundo. Os pontos que importam:</p>\n\n<ul>\n<li><strong>Isso vale para rins saudáveis.</strong> Quem tem <strong>doença renal já diagnosticada</strong> está em outra situação: nesse caso, a proteína deve ser ajustada com acompanhamento médico.</li>\n<li><strong>As faixas do esporte são modestas.</strong> As recomendações comuns para quem treina (cerca de <strong>1,2 a 2,0 g/kg/dia</strong>) estão bem abaixo do que os estudos acima testaram.</li>\n<li><strong>Os dados têm limites.</strong> A própria meta-análise aponta risco de viés nos ensaios incluídos e a maioria teve duração inferior a seis meses — por isso a leitura correta é \"não há evidência de dano\", e não \"está provado que é impossível fazer mal\".</li>\n<li><strong>Na dúvida, meça.</strong> Um exame simples de sangue e urina diz como está a sua função renal.</li>\n</ul>\n\n<h2>Resumo</h2>\n\n<p>Para quem tem o rim saudável, as evidências disponíveis <strong>não sustentam</strong> a ideia de que comer mais proteína, dentro das faixas usadas no esporte, prejudica a função renal. O cuidado com proteína faz sentido em quem já tem doença renal — e é com essas pessoas, sob orientação médica, que a conversa muda.</p>\n\n<h2>Referências</h2>\n\n<ol>\n<li>Devries MC, Sithamparapillai A, Brimble KS, Banfield L, Morton RW, Phillips SM. Changes in Kidney Function Do Not Differ between Healthy Adults Consuming Higher- Compared with Lower- or Normal-Protein Diets: A Systematic Review and Meta-Analysis. <em>J Nutr</em>. 2018;148(11):1760&ndash;1775. doi:10.1093/jn/nxy197</li>\n<li>Antonio J, Ellerbroek A, Silver T, et al. A High Protein Diet Has No Harmful Effects: A One-Year Crossover Study in Resistance-Trained Males. <em>J Nutr Metab</em>. 2016;2016:9104792. doi:10.1155/2016/9104792</li>\n</ol>\n",
+    "cover": "content/drafts/draft_036/cover.png",
+    "cover_alt": "Proteína alta e função renal: o que a ciência mostra em pessoas saudáveis — Somente os Fatos Nutrição"
+  },
+  "creative_files": [
+    "content/drafts/draft_036/slide_01.png",
+    "content/drafts/draft_036/slide_02.png",
+    "content/drafts/draft_036/slide_03.png",
+    "content/drafts/draft_036/slide_04.png",
+    "content/drafts/draft_036/slide_05.png",
+    "content/drafts/draft_036/slide_06.png"
+  ],
+  "face_check": {
+    "checked": 3,
+    "unverified": [],
+    "with_faces": []
+  }
+}
