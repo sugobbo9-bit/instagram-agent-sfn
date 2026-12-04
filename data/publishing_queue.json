@@ -1544,11 +1544,15 @@
       "format": "carousel",
       "topic": "proteína alta e função renal: o mito da 'sobrecarga' do rim em pessoas saudáveis",
       "hook": "Proteína alta não destrói rim saudável. 28 estudos confirmam.",
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-04",
       "scheduled_for": null,
       "priority": 1,
-      "post_id": null
+      "post_id": "17924242479240159",
+      "published_at": "2026-12-04T14:48:12.541801+00:00",
+      "ghost_post_id": "6b12d2aec7ebcf0001fece77",
+      "ghost_url": "https://somente-os-fatos-nutricao.ghost.io/proteina-alta-funcao-renal-mito-rim-saudavel/",
+      "ghost_status": "published"
     }
   ]
 }

@@ -859,3 +859,10 @@
 {"ts": "2026-12-03T20:18:44.479918+00:00", "level": "INFO", "msg": "8 containers filhos criados."}
 {"ts": "2026-12-03T20:18:59.850223+00:00", "level": "INFO", "msg": "PUBLICADO: vs_030 -> media_id 17954622021348068"}
 {"ts": "2026-12-03T20:18:59.875019+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}
+{"ts": "2026-12-04T14:47:31.005998+00:00", "level": "INFO", "msg": "Publicando draft_036 (carousel) \u2014 prote\u00edna alta e fun\u00e7\u00e3o renal: o mito da 'sobrecarga' do rim em pessoas saud\u00e1veis"}
+{"ts": "2026-12-04T14:47:31.009128+00:00", "level": "INFO", "msg": "Quality gate aprovado."}
+{"ts": "2026-12-04T14:47:31.009191+00:00", "level": "INFO", "msg": "6 imagens: https://raw.githubusercontent.com/sugobbo9-bit/instagram-agent-sfn/main/content/drafts/draft_036/slide_01.png"}
+{"ts": "2026-12-04T14:47:31.944223+00:00", "level": "INFO", "msg": "Todas as imagens acessiveis publicamente."}
+{"ts": "2026-12-04T14:48:00.134169+00:00", "level": "INFO", "msg": "6 containers filhos criados."}
+{"ts": "2026-12-04T14:48:12.541622+00:00", "level": "INFO", "msg": "PUBLICADO: draft_036 -> media_id 17924242479240159"}
+{"ts": "2026-12-04T14:48:12.557174+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}

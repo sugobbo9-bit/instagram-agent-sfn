@@ -12193,6 +12193,62 @@
       "metrics": {},
       "performance_tier": null,
       "derivatives_created": []
+    },
+    {
+      "post_id": "17924242479240159",
+      "local_id": "draft_036",
+      "publication_date": "2026-12-04T14:48:12.541801+00:00",
+      "format": "carousel",
+      "topic": "proteína alta e função renal: o mito da 'sobrecarga' do rim em pessoas saudáveis",
+      "content_pillar": "protein",
+      "hook": "Proteína alta não destrói rim saudável. 28 estudos confirmam.",
+      "caption": "\"Proteína demais faz mal pro rim\" é um dos mitos mais teimosos da nutrição. Ele vem de um raciocínio que vale para quem JÁ tem doença renal e foi estendido, sem prova, para quem tem o rim saudável.\n\nO que acontece de fato: proteína aumenta a taxa de filtração glomerular (TFG). Esse \"trabalhar mais\" é uma adaptação normal, não um sinal de desgaste. A hipótese de que essa hiperfiltração leva a dano renal se sustenta em rins já comprometidos — não em rins saudáveis.\n\nO que a evidência mostra:\n• Meta-análise de Devries e colegas (2018): 28 ensaios clínicos randomizados, 1.358 participantes. A mudança na função renal (TFG) NÃO diferiu entre quem comia mais proteína e quem comia a quantidade normal.\n• Antonio e colegas (2016): homens treinados consumindo mais de 3 g/kg/dia por um ano inteiro não tiveram efeito adverso no rim, no fígado ou nos lípides do sangue.\n\nO recado honesto: isso vale para quem tem o rim SAUDÁVEL. As faixas usadas no esporte (1,2 a 2 g/kg) estão bem abaixo do que esses estudos testaram. Quem tem doença renal diagnosticada é outra conversa: aí a proteína é ajustada com acompanhamento médico. Na dúvida sobre a sua função renal, um exame de sangue e urina responde.\n\nFontes: Devries MC et al. J Nutr. 2018;148(11):1760-1775 (meta-análise). | Antonio J et al. J Nutr Metab. 2016;2016:9104792 (estudo de 1 ano).",
+      "cta": "Salva e manda pra quem evita proteína com medo de 'forçar o rim'.",
+      "scientific_sources": [
+        {
+          "title": "Changes in Kidney Function Do Not Differ between Healthy Adults Consuming Higher- Compared with Lower- or Normal-Protein Diets: A Systematic Review and Meta-Analysis",
+          "authors": "Devries MC, Sithamparapillai A, Brimble KS, Banfield L, Morton RW, Phillips SM",
+          "journal": "The Journal of Nutrition",
+          "year": 2018,
+          "volume": "148",
+          "issue": "11",
+          "pages": "1760-1775",
+          "doi": "10.1093/jn/nxy197",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6236074/",
+          "level": "A"
+        },
+        {
+          "title": "A High Protein Diet Has No Harmful Effects: A One-Year Crossover Study in Resistance-Trained Males",
+          "authors": "Antonio J, Ellerbroek A, Silver T, Vargas L, Tamayo A, Buehn R, Peacock CA",
+          "journal": "Journal of Nutrition and Metabolism",
+          "year": 2016,
+          "volume": "2016",
+          "pages": "9104792",
+          "doi": "10.1155/2016/9104792",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5078648/",
+          "level": "B"
+        }
+      ],
+      "creative_files": [
+        "content/drafts/draft_036/slide_01.png",
+        "content/drafts/draft_036/slide_02.png",
+        "content/drafts/draft_036/slide_03.png",
+        "content/drafts/draft_036/slide_04.png",
+        "content/drafts/draft_036/slide_05.png",
+        "content/drafts/draft_036/slide_06.png"
+      ],
+      "experiment_tags": [
+        "hook:myth",
+        "topic:proteina-rins",
+        "format:carousel",
+        "visual:foto",
+        "time:12brt"
+      ],
+      "metrics": {},
+      "performance_tier": null,
+      "derivatives_created": [],
+      "ghost_post_id": "6b12d2aec7ebcf0001fece77",
+      "ghost_url": "https://somente-os-fatos-nutricao.ghost.io/proteina-alta-funcao-renal-mito-rim-saudavel/"
     }
   ]
 }
