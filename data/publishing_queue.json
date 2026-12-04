@@ -1553,6 +1553,17 @@
       "ghost_post_id": "6b12d2aec7ebcf0001fece77",
       "ghost_url": "https://somente-os-fatos-nutricao.ghost.io/proteina-alta-funcao-renal-mito-rim-saudavel/",
       "ghost_status": "published"
+    },
+    {
+      "local_id": "vs_031",
+      "format": "carousel",
+      "topic": "gel de carboidrato: Maurten Gel 100 (hidrogel) vs Honey Stinger Gold (gel de mel) — rótulo lado a lado",
+      "hook": "Maurten Gel 100 vs. Honey Stinger. Só o rótulo.",
+      "status": "approved",
+      "created_at": "2026-12-04T00:00:00Z",
+      "scheduled_for": null,
+      "priority": 1,
+      "notes": "marca x marca — category:gel-carbo, pair:maurten-honeystinger"
     }
   ]
 }
