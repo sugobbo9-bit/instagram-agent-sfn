@@ -12249,6 +12249,63 @@
       "derivatives_created": [],
       "ghost_post_id": "6b12d2aec7ebcf0001fece77",
       "ghost_url": "https://somente-os-fatos-nutricao.ghost.io/proteina-alta-funcao-renal-mito-rim-saudavel/"
+    },
+    {
+      "post_id": "17980108533169481",
+      "local_id": "vs_031",
+      "publication_date": "2026-12-04T20:11:50.143788+00:00",
+      "format": "carousel",
+      "topic": "gel de carboidrato: Maurten Gel 100 (hidrogel) vs Honey Stinger Gold (gel de mel) — rótulo lado a lado",
+      "content_pillar": "products",
+      "hook": "Maurten Gel 100 vs. Honey Stinger. Só o rótulo.",
+      "caption": "Lado a lado, só com o que está no rótulo. Sem nota e sem vencedor: a escolha depende da sua prova, do seu estômago e do seu bolso.\n\nMaurten Gel 100: sachê de 40 g, 100 kcal, 25 g de carboidrato (glicose e frutose, 1:0,8), 20 mg de sódio. É um \"hidrogel\" — alginato de sódio e carbonato de cálcio que gelificam o carboidrato. Sem cafeína (há a versão Caf 100, à parte, com 100 mg).\n\nHoney Stinger Gold: sachê de 31 g, 90 kcal, 24 g de carboidrato, 45 mg de sódio e 58 mg de potássio. O carbo vem do mel (primeiro ingrediente), sem agente gelificante. Sem cafeína.\n\nDados dos rótulos e sites oficiais, consultados em 04/12/2026. São as versões vendidas nos EUA; a embalagem vendida no Brasil pode ter diferenças, então confira o rótulo do produto que você tem em mãos.\n\nQue dupla você quer ver lado a lado? 👇\n\nReferências:\n• Jeukendrup A. A step towards personalized sports nutrition: carbohydrate intake during exercise. Sports Med. 2014;44(Suppl 1):S25–33.\n• Baker LB. Sweating rate and sweat sodium concentration in athletes. Sports Med. 2017;47(Suppl 1):111–128.\n\nImagens: fotos de produto dos sites oficiais da Maurten e da Honey Stinger.\n\n#nutricaoesportiva #geldecarboidrato #corrida #ciclismo #triathlon #maratona #endurance #maurten",
+      "cta": "Que dupla você quer ver lado a lado?",
+      "scientific_sources": [
+        {
+          "title": "A step towards personalized sports nutrition: carbohydrate intake during exercise",
+          "authors": "Jeukendrup A",
+          "journal": "Sports Medicine",
+          "year": 2014,
+          "volume": "44",
+          "issue": "Suppl 1",
+          "pages": "S25-33",
+          "doi": "10.1007/s40279-014-0148-z",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24791914/",
+          "level": "B"
+        },
+        {
+          "title": "Sweating Rate and Sweat Sodium Concentration in Athletes: A Review of Methodology and Intra/Interindividual Variability",
+          "authors": "Baker LB",
+          "journal": "Sports Medicine",
+          "year": 2017,
+          "volume": "47",
+          "issue": "Suppl 1",
+          "pages": "111-128",
+          "doi": "10.1007/s40279-017-0691-5",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28332116/",
+          "level": "B"
+        }
+      ],
+      "creative_files": [
+        "content/drafts/vs_031/slide_01.png",
+        "content/drafts/vs_031/slide_02.png",
+        "content/drafts/vs_031/slide_03.png",
+        "content/drafts/vs_031/slide_04.png",
+        "content/drafts/vs_031/slide_05.png",
+        "content/drafts/vs_031/slide_06.png",
+        "content/drafts/vs_031/slide_07.png",
+        "content/drafts/vs_031/slide_08.png"
+      ],
+      "experiment_tags": [
+        "format:carousel",
+        "template:versus",
+        "series:marca-vs-marca",
+        "category:gel-carbo",
+        "pair:maurten-honeystinger"
+      ],
+      "metrics": {},
+      "performance_tier": null,
+      "derivatives_created": []
     }
   ]
 }

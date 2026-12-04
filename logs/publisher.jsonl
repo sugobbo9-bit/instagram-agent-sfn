@@ -866,3 +866,10 @@
 {"ts": "2026-12-04T14:48:00.134169+00:00", "level": "INFO", "msg": "6 containers filhos criados."}
 {"ts": "2026-12-04T14:48:12.541622+00:00", "level": "INFO", "msg": "PUBLICADO: draft_036 -> media_id 17924242479240159"}
 {"ts": "2026-12-04T14:48:12.557174+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}
+{"ts": "2026-12-04T20:10:43.448471+00:00", "level": "INFO", "msg": "Publicando vs_031 (carousel) \u2014 gel de carboidrato: Maurten Gel 100 (hidrogel) vs Honey Stinger Gold (gel de mel) \u2014 r\u00f3tulo lado a lado"}
+{"ts": "2026-12-04T20:10:43.452358+00:00", "level": "INFO", "msg": "Quality gate aprovado."}
+{"ts": "2026-12-04T20:10:43.452438+00:00", "level": "INFO", "msg": "8 imagens: https://raw.githubusercontent.com/sugobbo9-bit/instagram-agent-sfn/main/content/drafts/vs_031/slide_01.png"}
+{"ts": "2026-12-04T20:10:44.512284+00:00", "level": "INFO", "msg": "Todas as imagens acessiveis publicamente."}
+{"ts": "2026-12-04T20:11:34.712793+00:00", "level": "INFO", "msg": "8 containers filhos criados."}
+{"ts": "2026-12-04T20:11:50.143614+00:00", "level": "INFO", "msg": "PUBLICADO: vs_031 -> media_id 17980108533169481"}
+{"ts": "2026-12-04T20:11:50.165483+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}
