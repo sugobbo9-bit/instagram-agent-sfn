@@ -1,0 +1,223 @@
+{
+  "local_id": "vs_032",
+  "format": "carousel",
+  "template": "versus",
+  "series": "marca-vs-marca",
+  "comparativo": true,
+  "distinct_formulas": true,
+  "status": "rendered",
+  "created_at": "2026-12-05T00:00:00Z",
+  "topic": "whey protein: Growth Top Whey Isolado (WPI) vs Integralmédica Whey 100% Pure (concentrado, WPC) — rótulo lado a lado",
+  "content_pillar": "products",
+  "hook": "Growth Isolado vs. Integralmédica Concentrado. Só o rótulo.",
+  "experiment_tags": [
+    "format:carousel",
+    "template:versus",
+    "series:marca-vs-marca",
+    "category:whey",
+    "pair:growth-integralmedica"
+  ],
+  "username": "@sofatosnutricao",
+  "design": {
+    "bg": "#F1ECE4",
+    "text_color": "#1F1E1B",
+    "ink2": "#6B665C",
+    "accent": "#4F6B2A"
+  },
+  "products": [
+    {
+      "name": "Growth Top Whey Isolado",
+      "brand": "Growth Supplements",
+      "image": "content/drafts/vs_032/img/growth_whey_isolado.png",
+      "label_source": {
+        "url": "https://www.gsuplementos.com.br/top-whey-protein-isolado-1kg-growth-supplements-p985937",
+        "consulted": "2026-12-05",
+        "notes": "Tabela nutricional do sabor Natural (porção 30 g, 2½ dosadores; 33 porções no pouch de 1 kg): 116 kcal, 27 g proteína, 2 g carboidrato, 0 g açúcares, 0 g gordura total, 44 mg sódio, 2.838 mg leucina. Ingrediente: proteína de soro do leite isolada (WPI) + lecitina. Rótulo: CONTÉM LACTOSE. Embalagem destaca 'Isolado 90%'."
+      }
+    },
+    {
+      "name": "Integralmédica Whey 100% Pure",
+      "brand": "Integralmédica",
+      "image": "content/drafts/vs_032/img/integralmedica_whey_concentrado.png",
+      "label_source": {
+        "url": "https://www.integralmedica.com.br/whey-protein-concentrado-900g/p",
+        "consulted": "2026-12-05",
+        "notes": "Tabela nutricional do sabor Baunilha (porção 30 g, 2 dosadores; 30 porções no pote de 900 g): 122 kcal, 21 g proteína, 5,1 g carboidrato, 3,8 g açúcares, 1,9 g gordura total (1 g saturada), 65 mg sódio. Proteína concentrada do soro (WPC, ultrafiltration protein concentrate). Rótulo: CONTÉM LACTOSE; contém derivados de leite e soja."
+      }
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "vs": true,
+      "headline": "Dois wheys.\nSó o rótulo.",
+      "items": [
+        {
+          "image": "content/drafts/vs_032/img/growth_whey_isolado.png",
+          "mode": "multiply",
+          "label": "Growth Top Whey Isolado"
+        },
+        {
+          "image": "content/drafts/vs_032/img/integralmedica_whey_concentrado.png",
+          "mode": "multiply",
+          "label": "Integralmédica Whey 100% Pure"
+        }
+      ],
+      "tagline": "Sem nota. Sem vencedor."
+    },
+    {
+      "type": "metric",
+      "headline": "Tamanho da porção",
+      "values": [
+        {
+          "value": "30 g",
+          "note": "2½ dosadores"
+        },
+        {
+          "value": "30 g",
+          "note": "2 dosadores"
+        }
+      ]
+    },
+    {
+      "type": "metric",
+      "headline": "Proteína por porção",
+      "values": [
+        {
+          "value": "27 g"
+        },
+        {
+          "value": "21 g"
+        }
+      ],
+      "footnote": "Valor energético: 116 kcal e 122 kcal por porção."
+    },
+    {
+      "type": "metric",
+      "headline": "Tipo de proteína",
+      "values": [
+        {
+          "value": "Isolado",
+          "note": "proteína isolada do soro (WPI)"
+        },
+        {
+          "value": "Concentrado",
+          "note": "proteína concentrada do soro (WPC)"
+        }
+      ]
+    },
+    {
+      "type": "metric",
+      "headline": "Carboidrato por porção",
+      "values": [
+        {
+          "value": "2 g",
+          "note": "0 g de açúcares"
+        },
+        {
+          "value": "5,1 g",
+          "note": "3,8 g de açúcares"
+        }
+      ]
+    },
+    {
+      "type": "metric",
+      "headline": "Gordura por porção",
+      "values": [
+        {
+          "value": "0 g"
+        },
+        {
+          "value": "1,9 g"
+        }
+      ],
+      "footnote": "Sódio por porção: 44 mg e 65 mg. Os dois contêm lactose."
+    },
+    {
+      "type": "fact",
+      "label": "O que o rótulo não diz",
+      "headline": "Como ler esses números.",
+      "body": "Whey isolado passa por mais filtragem: concentra mais proteína por grama e deixa quase nada de carboidrato, açúcar e gordura. O concentrado mantém mais desses. Os dois contêm lactose, em quantidades diferentes.\n\nPara músculo, as recomendações de proteína ficam entre 1,4 e 2,0 g por kg de peso ao dia, e o efeito do suplemento se estabiliza perto de 1,6 g/kg. Numa refeição, 20 a 40 g de proteína com 2 a 3 g de leucina já estimulam a síntese. O que conta é o total do dia, não a sigla no pote.",
+      "source": "Rótulos e sites oficiais Growth e Integralmédica, consultados em 05/12/2026 (sabores Natural e Baunilha).\nJäger R et al. J Int Soc Sports Nutr. 2017;14:20. Morton RW et al. Br J Sports Med. 2018;52(6):376‑384.",
+      "cta": "Que dupla você quer ver lado a lado?"
+    }
+  ],
+  "caption": "Lado a lado, só com o que está no rótulo. Sem nota e sem vencedor: a escolha depende do seu objetivo, do seu estômago e do seu bolso.\n\nGrowth Top Whey Isolado (sabor Natural): porção de 30 g, 116 kcal, 27 g de proteína, 2 g de carboidrato (0 g de açúcares), 0 g de gordura, 44 mg de sódio e 2.838 mg de leucina. É proteína isolada do soro (WPI). Contém lactose.\n\nIntegralmédica Whey 100% Pure (concentrado, sabor Baunilha): porção de 30 g, 122 kcal, 21 g de proteína, 5,1 g de carboidrato (3,8 g de açúcares), 1,9 g de gordura e 65 mg de sódio. É proteína concentrada do soro (WPC). Contém lactose.\n\nO isolado passa por mais filtragem e concentra mais proteína com menos carboidrato, açúcar e gordura; o concentrado mantém mais desses. Os números são das embalagens vendidas no Brasil, consultadas em 05/12/2026 — os valores podem variar um pouco com o sabor, então confira o rótulo do produto que você tem em mãos.\n\nPara músculo, as recomendações de proteína ficam entre 1,4 e 2,0 g por kg por dia (o efeito do suplemento se estabiliza perto de 1,6 g/kg); o que decide é o total do dia, não a sigla no pote.\n\nQue dupla você quer ver lado a lado? 👇\n\nReferências:\n• Jäger R, et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20.\n• Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength. Br J Sports Med. 2018;52(6):376–384.\n\nImagens: fotos de produto dos sites oficiais da Growth Supplements e da Integralmédica.\n\n#nutricaoesportiva #wheyprotein #proteina #corrida #ciclismo #triathlon #endurance #suplementos",
+  "cta": "Que dupla você quer ver lado a lado?",
+  "scientific_sources": [
+    {
+      "title": "International Society of Sports Nutrition Position Stand: protein and exercise",
+      "authors": "Jäger R, et al",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "year": 2017,
+      "volume": "14",
+      "pages": "20",
+      "doi": "10.1186/s12970-017-0177-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28642676/",
+      "level": "A"
+    },
+    {
+      "title": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults",
+      "authors": "Morton RW, et al",
+      "journal": "British Journal of Sports Medicine",
+      "year": 2018,
+      "volume": "52",
+      "issue": "6",
+      "pages": "376-384",
+      "doi": "10.1136/bjsports-2017-097608",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28698222/",
+      "level": "A"
+    }
+  ],
+  "image_credits": [
+    {
+      "slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "label": "Growth Top Whey Isolado",
+      "kind": "packshot",
+      "title": "top-whey-isolado-natural-1kg.png",
+      "creator": "Growth Supplements",
+      "license": "foto oficial do produto (uso editorial)",
+      "source_url": "https://www.gsuplementos.com.br/top-whey-protein-isolado-1kg-growth-supplements-p985937",
+      "changes": "fundo aparado"
+    },
+    {
+      "slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "label": "Integralmédica Whey 100% Pure",
+      "kind": "packshot",
+      "title": "whey-100-pure-concentrado-baunilha-900g.png",
+      "creator": "Integralmédica",
+      "license": "foto oficial do produto (uso editorial)",
+      "source_url": "https://www.integralmedica.com.br/whey-protein-concentrado-900g/p",
+      "changes": "fundo aparado"
+    }
+  ],
+  "notes": "Dados de rótulo conferidos em 2026-12-05 nas páginas oficiais (embalagens BR). Growth Top Whey Isolado (pouch 1 kg, sabor Natural): 30 g, 116 kcal, 27 g prot, 2 g carbo, 0 g açúcar, 0 g gordura, 44 mg Na, 2.838 mg leucina; WPI, contém lactose. Integralmédica Whey 100% Pure (pote 900 g, concentrado, sabor Baunilha): 30 g, 122 kcal, 21 g prot, 5,1 g carbo, 3,8 g açúcar, 1,9 g gordura, 65 mg Na; WPC, contém lactose. distinct_formulas=true: isolado (WPI) x concentrado (WPC) — filtragem e macros diferentes.",
+  "creative_files": [
+    "content/drafts/vs_032/slide_01.png",
+    "content/drafts/vs_032/slide_02.png",
+    "content/drafts/vs_032/slide_03.png",
+    "content/drafts/vs_032/slide_04.png",
+    "content/drafts/vs_032/slide_05.png",
+    "content/drafts/vs_032/slide_06.png",
+    "content/drafts/vs_032/slide_07.png"
+  ],
+  "face_check": {
+    "checked": 2,
+    "unverified": [],
+    "with_faces": []
+  }
+}
