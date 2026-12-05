@@ -875,3 +875,10 @@
 {"ts": "2026-12-04T20:11:50.165483+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}
 {"ts": "2026-12-04T20:18:51.877202+00:00", "level": "INFO", "msg": "Fila sem itens aprovados. Nada a publicar."}
 {"ts": "2026-12-05T19:52:38.143087+00:00", "level": "INFO", "msg": "Fila sem itens aprovados. Nada a publicar."}
+{"ts": "2026-12-05T20:04:13.376922+00:00", "level": "INFO", "msg": "Publicando vs_032 (carousel) \u2014 whey protein: Growth Top Whey Isolado (WPI) vs Integralm\u00e9dica Whey 100% Pure (concentrado, WPC) \u2014 r\u00f3tulo lado a lado"}
+{"ts": "2026-12-05T20:04:13.381710+00:00", "level": "INFO", "msg": "Quality gate aprovado."}
+{"ts": "2026-12-05T20:04:13.381843+00:00", "level": "INFO", "msg": "7 imagens: https://raw.githubusercontent.com/sugobbo9-bit/instagram-agent-sfn/main/content/drafts/vs_032/slide_01.png"}
+{"ts": "2026-12-05T20:04:14.374025+00:00", "level": "INFO", "msg": "Todas as imagens acessiveis publicamente."}
+{"ts": "2026-12-05T20:04:43.760821+00:00", "level": "INFO", "msg": "7 containers filhos criados."}
+{"ts": "2026-12-05T20:04:56.741045+00:00", "level": "INFO", "msg": "PUBLICADO: vs_032 -> media_id 18121843514118973"}
+{"ts": "2026-12-05T20:04:56.766274+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}

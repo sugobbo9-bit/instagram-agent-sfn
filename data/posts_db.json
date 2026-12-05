@@ -12306,6 +12306,61 @@
       "metrics": {},
       "performance_tier": null,
       "derivatives_created": []
+    },
+    {
+      "post_id": "18121843514118973",
+      "local_id": "vs_032",
+      "publication_date": "2026-12-05T20:04:56.741214+00:00",
+      "format": "carousel",
+      "topic": "whey protein: Growth Top Whey Isolado (WPI) vs Integralmédica Whey 100% Pure (concentrado, WPC) — rótulo lado a lado",
+      "content_pillar": "products",
+      "hook": "Growth Isolado vs. Integralmédica Concentrado. Só o rótulo.",
+      "caption": "Lado a lado, só com o que está no rótulo. Sem nota e sem vencedor: a escolha depende do seu objetivo, do seu estômago e do seu bolso.\n\nGrowth Top Whey Isolado (sabor Natural): porção de 30 g, 116 kcal, 27 g de proteína, 2 g de carboidrato (0 g de açúcares), 0 g de gordura, 44 mg de sódio e 2.838 mg de leucina. É proteína isolada do soro (WPI). Contém lactose.\n\nIntegralmédica Whey 100% Pure (concentrado, sabor Baunilha): porção de 30 g, 122 kcal, 21 g de proteína, 5,1 g de carboidrato (3,8 g de açúcares), 1,9 g de gordura e 65 mg de sódio. É proteína concentrada do soro (WPC). Contém lactose.\n\nO isolado passa por mais filtragem e concentra mais proteína com menos carboidrato, açúcar e gordura; o concentrado mantém mais desses. Os números são das embalagens vendidas no Brasil, consultadas em 05/12/2026 — os valores podem variar um pouco com o sabor, então confira o rótulo do produto que você tem em mãos.\n\nPara músculo, as recomendações de proteína ficam entre 1,4 e 2,0 g por kg por dia (o efeito do suplemento se estabiliza perto de 1,6 g/kg); o que decide é o total do dia, não a sigla no pote.\n\nQue dupla você quer ver lado a lado? 👇\n\nReferências:\n• Jäger R, et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20.\n• Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength. Br J Sports Med. 2018;52(6):376–384.\n\nImagens: fotos de produto dos sites oficiais da Growth Supplements e da Integralmédica.\n\n#nutricaoesportiva #wheyprotein #proteina #corrida #ciclismo #triathlon #endurance #suplementos",
+      "cta": "Que dupla você quer ver lado a lado?",
+      "scientific_sources": [
+        {
+          "title": "International Society of Sports Nutrition Position Stand: protein and exercise",
+          "authors": "Jäger R, et al",
+          "journal": "Journal of the International Society of Sports Nutrition",
+          "year": 2017,
+          "volume": "14",
+          "pages": "20",
+          "doi": "10.1186/s12970-017-0177-8",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28642676/",
+          "level": "A"
+        },
+        {
+          "title": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults",
+          "authors": "Morton RW, et al",
+          "journal": "British Journal of Sports Medicine",
+          "year": 2018,
+          "volume": "52",
+          "issue": "6",
+          "pages": "376-384",
+          "doi": "10.1136/bjsports-2017-097608",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28698222/",
+          "level": "A"
+        }
+      ],
+      "creative_files": [
+        "content/drafts/vs_032/slide_01.png",
+        "content/drafts/vs_032/slide_02.png",
+        "content/drafts/vs_032/slide_03.png",
+        "content/drafts/vs_032/slide_04.png",
+        "content/drafts/vs_032/slide_05.png",
+        "content/drafts/vs_032/slide_06.png",
+        "content/drafts/vs_032/slide_07.png"
+      ],
+      "experiment_tags": [
+        "format:carousel",
+        "template:versus",
+        "series:marca-vs-marca",
+        "category:whey",
+        "pair:growth-integralmedica"
+      ],
+      "metrics": {},
+      "performance_tier": null,
+      "derivatives_created": []
     }
   ]
 }
