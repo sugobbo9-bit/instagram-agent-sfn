@@ -1579,6 +1579,17 @@
       "notes": "marca x marca — category:whey, pair:growth-integralmedica",
       "published_at": "2026-12-05T20:04:56.741214+00:00",
       "post_id": "18121843514118973"
+    },
+    {
+      "local_id": "vs_033",
+      "format": "carousel",
+      "topic": "energético: Red Bull Energy Drink vs Monster Energy (rótulo lado a lado)",
+      "hook": "Red Bull vs. Monster. Energético, só o rótulo.",
+      "status": "approved",
+      "created_at": "2026-12-06T00:00:00Z",
+      "scheduled_for": null,
+      "priority": 1,
+      "notes": "marca x marca — category:energetico, pair:redbull-monster"
     }
   ]
 }
