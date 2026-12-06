@@ -883,3 +883,10 @@
 {"ts": "2026-12-05T20:04:56.741045+00:00", "level": "INFO", "msg": "PUBLICADO: vs_032 -> media_id 18121843514118973"}
 {"ts": "2026-12-05T20:04:56.766274+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}
 {"ts": "2026-12-06T19:52:03.141216+00:00", "level": "INFO", "msg": "Fila sem itens aprovados. Nada a publicar."}
+{"ts": "2026-12-06T20:03:14.453465+00:00", "level": "INFO", "msg": "Publicando vs_033 (carousel) \u2014 energ\u00e9tico: Red Bull Energy Drink vs Monster Energy (r\u00f3tulo lado a lado)"}
+{"ts": "2026-12-06T20:03:14.458075+00:00", "level": "INFO", "msg": "Quality gate aprovado."}
+{"ts": "2026-12-06T20:03:14.458172+00:00", "level": "INFO", "msg": "7 imagens: https://raw.githubusercontent.com/sugobbo9-bit/instagram-agent-sfn/main/content/drafts/vs_033/slide_01.png"}
+{"ts": "2026-12-06T20:03:17.573601+00:00", "level": "INFO", "msg": "Todas as imagens acessiveis publicamente."}
+{"ts": "2026-12-06T20:03:54.014204+00:00", "level": "INFO", "msg": "7 containers filhos criados."}
+{"ts": "2026-12-06T20:04:07.656485+00:00", "level": "INFO", "msg": "PUBLICADO: vs_033 -> media_id 18111532660976694"}
+{"ts": "2026-12-06T20:04:07.682125+00:00", "level": "INFO", "msg": "Banco de dados atualizado."}

@@ -12541,6 +12541,50 @@
       "performance_tier": null,
       "derivatives_created": [],
       "permalink": "https://www.instagram.com/p/DglGIBBjMsr/"
+    },
+    {
+      "post_id": "18111532660976694",
+      "local_id": "vs_033",
+      "publication_date": "2026-12-06T20:04:07.656649+00:00",
+      "format": "carousel",
+      "topic": "energético: Red Bull Energy Drink vs Monster Energy (rótulo lado a lado)",
+      "content_pillar": "products",
+      "hook": "Red Bull vs. Monster. Energético, só o rótulo.",
+      "caption": "Lado a lado, só com o que está no rótulo. Sem nota e sem vencedor: energético é um veículo de cafeína e açúcar, e quanto de cada um depende de quanto você bebe.\n\nRed Bull Energy Drink: lata de 250 ml, 80 mg de cafeína (32 mg por 100 ml), 27 g de açúcar e 110 kcal. Lista taurina e vitaminas do complexo B, sem as quantidades.\n\nMonster Energy: lata de 473 ml, 160 mg de cafeína (34 mg por 100 ml) e 230 kcal. Lista taurina, inositol, L-carnitina e vitaminas B, sem as quantidades. A página oficial não traz o açúcar nem o sódio.\n\nA cafeína com evidência de desempenho fica em 3 a 6 mg por kg de peso, cerca de 60 minutos antes do esforço (ISSN, 2021).\n\nDados dos rótulos e páginas oficiais Red Bull e Monster, consultados em 06/12/2026. São as fichas internacionais; a lata vendida no Brasil pode ter diferenças, então confira o rótulo do produto que você tem em mãos.\n\nQue dupla você quer ver lado a lado? 👇\n\nReferências:\n• Guest NS, et al. International Society of Sports Nutrition position stand: caffeine and exercise performance. J Int Soc Sports Nutr. 2021;18(1):1.\n\nImagens: fotos de produto dos sites oficiais da Red Bull e da Monster Energy.\n\n#nutricaoesportiva #cafeina #energetico #corrida #ciclismo #triathlon #endurance",
+      "cta": "Que dupla você quer ver lado a lado?",
+      "scientific_sources": [
+        {
+          "title": "International Society of Sports Nutrition position stand: caffeine and exercise performance",
+          "authors": "Guest NS, et al.",
+          "journal": "Journal of the International Society of Sports Nutrition",
+          "year": 2021,
+          "volume": "18",
+          "issue": "1",
+          "pages": "1",
+          "doi": "10.1186/s12970-020-00383-4",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7777221/",
+          "level": "A"
+        }
+      ],
+      "creative_files": [
+        "content/drafts/vs_033/slide_01.png",
+        "content/drafts/vs_033/slide_02.png",
+        "content/drafts/vs_033/slide_03.png",
+        "content/drafts/vs_033/slide_04.png",
+        "content/drafts/vs_033/slide_05.png",
+        "content/drafts/vs_033/slide_06.png",
+        "content/drafts/vs_033/slide_07.png"
+      ],
+      "experiment_tags": [
+        "format:carousel",
+        "template:versus",
+        "series:marca-vs-marca",
+        "category:energetico",
+        "pair:redbull-monster"
+      ],
+      "metrics": {},
+      "performance_tier": null,
+      "derivatives_created": []
     }
   ]
 }
