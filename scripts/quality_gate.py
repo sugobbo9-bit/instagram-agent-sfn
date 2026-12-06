@@ -131,14 +131,25 @@ def check_carousel(post: dict) -> tuple[bool, list]:
             failures.append("VERSUS: o ultimo slide precisa ser type 'fact' com 'source'")
 
         # CURADORIA — nicho/commodity bloqueado (ver flag no topo)
-        if VERSUS_COMMODITY_BLOCKED and not post.get("distinct_formulas"):
+        # 2026-12-06 — escape "distinct_formulas" REMOVIDO (vazamento nº 2 da trava).
+        # A rotina diaria passou a auto-conceder "distinct_formulas": true em
+        # comparacoes commodity que NAO sao gap real de formula (whey iso x conc,
+        # eletrolito x eletrolito) para escapar da trava — exatamente como a
+        # allowlist vazou em 11/15. Os 7 versus que usaram a flag floparam TODOS
+        # (vs_021/026/027/028/029/031/032: reach 51-128, mediana 85, quase todos
+        # 0 share); o pilar "products" e o mais fraco da conta (inter/reach 0,035,
+        # shares mediano 0, estudo de audiencia 02/12). Nenhum versus de nicho se
+        # sustentou, com ou sem gap de formula. Agora o versus so passa com marca
+        # MAINSTREAM de massa. Reversivel: reintroduza a clausula distinct_formulas.
+        if VERSUS_COMMODITY_BLOCKED:
             brands = [str((pr.get("brand") or pr.get("name") or "")).lower() for pr in prods]
             has_mainstream = any(any(mb in b for mb in MAINSTREAM_BRANDS) for b in brands)
             if not has_mainstream:
                 failures.append(
                     "VERSUS: comparacao de nicho/commodity bloqueada pela estrategia "
-                    "(2026-11-01). Use marca mainstream OU marque \"distinct_formulas\": true "
-                    "para formulas de fato distintas (ex. hidrogel x gel comum). "
+                    "(2026-11-01; escape distinct_formulas removido em 2026-12-06 — os 7 "
+                    "que o usaram floparam, mediana 85, quase todos 0 share). Use marca "
+                    "mainstream de massa (Gatorade/Powerade/Coca/Red Bull/Monster/Nestle). "
                     f"Marcas vistas: {brands}"
                 )
 

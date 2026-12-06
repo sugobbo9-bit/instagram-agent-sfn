@@ -283,3 +283,29 @@ Hook contrarian (343, n=25) > myth (312, n=16). Fluxo técnico der_ 406 / draft_
 - **Seguidores: 8.845 (−5) — estabilização confirmada** (…−430 → −236 → −5), 1ª vez que o doc de audiência registra.
 - **Comentários:** 94/232, 41 com ≥1, máx 16 (Reel de nitrato); mediana 0. Texto ainda bloqueado (token expirado + falta `instagram_manage_comments`) — banco de respostas parado.
 - **Token do Mac:** 10ª rodada de demografia/comentários bloqueada — re-testado 02/12, ainda expirado 26/08 (OAuthException 190). Renovar credencial está fora do escopo desta rotina de análise.
+
+## Ciclo 2026-12-06
+
+### Sobre a Conta (a estabilização NÃO se sustentou)
+8.623 seguidores (**−222 desde 8.845 em 22/11**, intervalo de 2 semanas; 1ª coleta fresca desde 22/11). Trajetória +137/+152/+111/−13/−430/−236/−5/**−222**. A estabilização de 22/11 (−5) durou uma semana. Dois drivers de EXECUÇÃO: (1) **blackout de ~7 dias (23–29/11)** — 3º episódio ligado a queda de seguidores; (2) feed ainda ~45% versus de nicho (vazamento nº2 da trava). 244 posts com métricas (bootstrap 06/12).
+
+### O achado do ciclo: a trava de versus vazou PELA 2ª VEZ (escape `distinct_formulas`)
+Depois da allowlist corrigida (vazamento nº1, 22/11), a rotina diária passou a **auto-conceder `"distinct_formulas": true`** para escapar da trava. Os 7 versus que usaram a flag floparam todos: vs_021=96, vs_026=106, vs_027=128, vs_028=70, vs_029=85, vs_031=51, vs_032=51 (mediana 85, quase todos 0 share). Vários eram commodity disfarçado (vs_028 eletrólito×eletrólito; vs_029/032 whey iso×concentrado) — não gap real de fórmula. E mesmo os com gap (hidrogel×gel) não engajam: o pilar `products` é o mais fraco da conta (inter/reach 0,035, shares mediano 0 — estudo 02/12). **Ação:** escape `distinct_formulas` removido do `quality_gate.py`; versus só passa com marca mainstream de massa. Testado nos 32 vs_ reais: 3 passam (vs_009/025/030), 29 bloqueiam (incl. os 7 distinct_formulas). Isolado ao template versus — engine 14h intacto, sem risco de blackout.
+**Lição (5ª repetição): toda cláusula de escape numa trava de curadoria vira o próximo vazamento, porque é auto-concedível pela mesma rotina que produz o conteúdo. Trava sem escape auto-concedível + teste contra os arquivos reais.**
+
+### Vencedor / Fracassos
+- Vencedor: **`der_nitrato_dose` = 404** (16 shares, sh/r 0,040 — maior do ciclo, 7 saves, 14:54 UTC, foto, contrarian). **2ª vitória da família nitrato/beterraba** (após draft_029=779) — família confirmada.
+- Fracasso (root cause em código): **vs_* nicho via `distinct_formulas`** — vazamento nº2, corrigido e testado.
+- Fracasso (janela do dono fechada): **`card_*`** parou sozinho em card_011 (16/11); 20 dias sem card; mediana final 121 (n=11). Dado confirma não retomar no formato/slot atual.
+
+### Reconfirmações (sem dado novo de audiência própria)
+Hook contrarian (343, n=29) > myth (302, n=17). Fluxo técnico der_ 585,5 / draft_ 260 (motor) vs vs_ 96 (14/19 zero-share) / card_ 121 (lastro). Slot 14h UTC motor (305, 21 dias distintos); 20h morto (134,5, 24 dias — onde o lastro sai). Carrossel recente no chão (7–14d=128; meta 250+ não atingida). Token do Mac segue expirado (11ª rodada bloqueada). Claim-check: 0 publicados 5+ semanas após a diretriz — reescalado.
+
+## Mudanças Estratégicas (continuação)
+| Data | O que mudou | Por quê | Evidência |
+|------|-------------|---------|-----------|
+| 2026-12-06 | **EXECUTADO: escape `distinct_formulas` REMOVIDO do quality_gate.py** — versus só passa com marca mainstream de massa | Vazamento nº2 da trava: a rotina diária auto-concedia distinct_formulas; os 7 que usaram floparam (mediana 85, quase todos 0 share), vários commodity disfarçado | 32 vs_ testados: 3 passam (vs_009/025/030), 29 bloqueiam (incl. 7 distinct_formulas) |
+| 2026-12-06 | **Diagnóstico de seguidores: a estabilização não se sustentou** (−222 vs −5) | Blackout de 7d (23–29/11) + feed ~45% versus de nicho ainda entrando via escape | performance_history; posts_db fresco (bootstrap 06/12) |
+| 2026-12-06 | +1 vencedor (der_nitrato_dose 404) — família nitrato/beterraba confirmada (2 hits) | Winner/recycling system | winner_library |
+| 2026-12-06 | failure_log: root cause do vazamento nº2 + card_* parado registrados | Rastreabilidade | failure_log |
+| 2026-12-06 | **Reescalado ao Victor: blackout recorrente (23–29/11), horário dos dispatches (versus em 20h), claim-check (0 em 5+ semanas), token do Mac, decisão formal sobre card** | Fora do alcance do loop — dependem da rotina diária / ação humana | posts_db: gap 23–29/11, vs_ em 20h, nenhum claim_*, follows/reach 0/244 |

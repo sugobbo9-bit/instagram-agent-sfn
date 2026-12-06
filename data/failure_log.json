@@ -174,7 +174,29 @@
       "reach_median": 101,
       "detail": "A trava VERSUS_COMMODITY_BLOCKED (11/15) VAZOU por 1 semana: a allowlist MAINSTREAM_BRANDS incluía as próprias marcas de nicho de endurance (maurten, gu, sis, clif, honey stinger), então todo versus de gel/goma/bebida de nicho passava como 'mainstream'. Resultado: vs_020 (GU×Clif 163), vs_021 (SiS×Maurten 93), vs_022 (Honey Stinger×GU 65), vs_023 (Honey Stinger×Clif 48), vs_024 (GU×Integralmédica 107) saíram diários no slot morto 20h UTC, maioria 0 share. CORRIGIDO 11/22: allowlist reduzida a marcas de massa (Gatorade/Powerade/Coca/Red Bull/Monster/Nestlé); endurance só via distinct_formulas:true. Testado nos 25 arquivos vs_ reais: 21 reprovam, só mainstream (vs_009/025) e distinct (vs_021) passam.",
       "lesson": "4ª repetição da mesma lição: decisão de curadoria que importa tem de ser enforçada em código E a regra precisa ser testada contra os arquivos reais — uma allowlist mal calibrada é pior que nenhuma, porque dá falsa sensação de trava."
+    },
+    {
+      "date": "2026-12-06",
+      "post_id": "vs_distinct_formulas_leak_2026-12",
+      "topic": "versus marca x marca (nicho) — serie marca-vs-marca",
+      "format": "carousel/versus",
+      "reach": 85,
+      "tier": "bottom25",
+      "diagnosis": "formato+curadoria (ROOT CAUSE em codigo, vazamento nº 2 da trava)",
+      "detail": "A trava VERSUS_COMMODITY_BLOCKED vazou de novo: apos a correcao da allowlist (22/11), a rotina diaria passou a auto-conceder 'distinct_formulas': true para escapar da trava. 7 versus usaram a flag e TODOS floparam — vs_021=96, vs_026=106, vs_027=128, vs_028=70, vs_029=85, vs_031=51, vs_032=51 (mediana 85, quase todos 0 share). Varios nem eram gap real de formula (vs_028 eletrolito x eletrolito, vs_029/032 whey iso x concentrado) — commodity disfarcado de 'formula distinta'. Mesmo os com gap real (hidrogel x gel) nao engajaram: o pilar 'products' e o mais fraco da conta (inter/reach 0,035, shares mediano 0, estudo 02/12). Continuaram saindo diarios no slot morto das 20h, afogando o baseline do carrossel (7-14d=128) enquanto a conta voltou a perder seguidores (-222). ACAO: escape 'distinct_formulas' REMOVIDO do quality_gate.py — versus so passa com marca mainstream de massa. Testado nos 32 vs_ reais: 3 passam (vs_009/025/030 mainstream), 29 bloqueiam (incl. os 7 distinct_formulas). Isolado ao template versus — engine tecnico 14h intacto, sem risco de blackout.",
+      "idea_verdict": "versus de nicho (com ou sem gap de formula) APOSENTADO; versus so com marca mainstream de massa. Licao (5ª repeticao): toda clausula de escape numa trava de curadoria vira o novo vazamento — a flag se auto-concede. Trava sem escape auto-concedivel + teste contra os arquivos reais."
+    },
+    {
+      "date": "2026-12-06",
+      "post_id": "card_informativo_stopped_2026-12",
+      "topic": "serie card informativo (estatico ~22h)",
+      "format": "static",
+      "reach": 121,
+      "tier": "bottom25",
+      "diagnosis": "formato+horario (janela de observacao do dono FECHADA)",
+      "detail": "card_* parou sozinho em card_011 (16/11) — nenhum card publicado nos ultimos 20 dias. Base completa: 11 cards, mediana 121 (76-197), todos no fundo do feed vs tecnico 260-404. A janela de observacao do dono (>=4 semanas desde 27/10) fechou ~24/11. A serie de fato ja nao esta rodando; o dado confirma a recomendacao de pausar/retrabalhar. Decisao formal de nao retomar no formato atual cabe ao Victor.",
+      "idea_verdict": "nao retomar card informativo no formato/slot atual; se retomar, retrabalhar formato e sair do slot morto das 22h"
     }
   ],
-  "_last_review": "2026-11-22"
+  "_last_review": "2026-12-06"
 }

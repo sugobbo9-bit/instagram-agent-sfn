@@ -237,7 +237,26 @@
         "der_nitrato_dose (fila)",
         "der_nitrato_quem_responde (fila)"
       ]
+    },
+    {
+      "post_id": "der_nitrato_dose_404",
+      "permalink_hint": "beterraba na largada chega tarde: nitrato vira gas 2-3h depois (2026-12-03, 14:54 UTC)",
+      "format": "carousel",
+      "reach": 404,
+      "shares_per_reach": 0.04,
+      "saves_per_reach": 0.017,
+      "tier": "top10_recent",
+      "why_it_worked": [
+        "2ª vitoria consecutiva da familia nitrato/beterraba (apos draft_029=779) — familia nova confirmada, nao foi sorte do 1º post",
+        "16 shares / shares-reach 0,040 — o MAIOR sh/r do ciclo, muito acima da mediana recente (quase todo post com 0 share); nitrato e tema de compra/suplemento com duvida pratica real",
+        "Hook contrarian+numerico/temporal ('chega tarde: so vira gas 2-3h depois') — mesmo padrao dos campeoes (lactato, carga de carbo, draft_029)",
+        "Receita padrao reconfirmada: slot tecnico 14-15h UTC + foto + hook contrarian. 404 = ~2,8x a mediana recente de carrossel (128 em 7-14d)"
+      ],
+      "content_family": "nitrato / beterraba — resposta ao treino / timing",
+      "derivatives_created": [
+        "der_nitrato_quem_responde (fila)"
+      ]
     }
   ],
-  "_last_review": "2026-11-22"
+  "_last_review": "2026-12-06"
 }

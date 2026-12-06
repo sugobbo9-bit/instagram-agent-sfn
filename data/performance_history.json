@@ -268,6 +268,48 @@
         "failure_log atualizado com a root cause do vazamento.",
         "REESCALADO ao Victor: horário dos dispatches (19-20h mortos), claim-check (0 em 3+ semanas) e token do Mac expirado — fora do alcance do loop."
       ]
+    },
+    {
+      "week_ending": "2026-12-06",
+      "followers_count": 8623,
+      "followers_delta_since_1122": -222,
+      "note_followers": "-222 desde 8.845 (22/11) em intervalo de 2 semanas (1ª coleta fresca desde 22/11). A estabilizacao (-5) NAO se sustentou: a sangria voltou. Trajetoria +137/+152/+111/-13/-430/-236/-5/-222. Drivers consistentes com a tese de dilucao: (1) blackout de ~7 dias (23-29/11); (2) feed ainda ~45% versus de nicho (vazamento nº2 da trava via distinct_formulas) no slot morto das 20h.",
+      "blackout": "~7 dias sem publicar (2026-11-23 a 2026-11-29)",
+      "medians_last_7d": {
+        "carousel_reach": 128
+      },
+      "medians_last_14d": {
+        "carousel_reach": 128
+      },
+      "medians_last_30d": {
+        "carousel_reach": 143.5
+      },
+      "baseline_full": {
+        "carousel_reach": 264.0,
+        "reel_reach": 256,
+        "static_reach": 197
+      },
+      "flow_30d": {
+        "der": 585.5,
+        "draft": 260,
+        "vs": 96,
+        "card": 121
+      },
+      "key_findings": [
+        "Seguidores 8.623 (-222 em 2 semanas): a estabilizacao de 22/11 (-5) nao se sustentou; a sangria voltou.",
+        "ROOT CAUSE (vazamento nº2 da trava de versus): apos a correcao da allowlist (22/11), a rotina diaria passou a auto-conceder 'distinct_formulas': true para escapar. 7 versus usaram a flag e TODOS floparam (vs_021/026/027/028/029/031/032; reach 51-128, mediana 85, quase todos 0 share). Varios eram commodity disfarcado (eletrolito x eletrolito, whey iso x conc).",
+        "Blackout de ~7 dias (23-29/11) — recorrencia do padrao ja ligado as quedas de seguidores (11/01).",
+        "Feed recente ainda ~45% versus: 30d der+draft (motor, 260-585, 0 zero-share) vs vs 96 (14/19 zero-share) + card 121. Carrossel recente no chao: 7-14d=128 (meta do ciclo passado era 250+ — nao atingida).",
+        "Vencedor: der_nitrato_dose=404, 16 shares (sh/r 0,040, maior do ciclo) — 2ª vitoria da familia nitrato/beterraba, confirma a familia.",
+        "card_* parou sozinho em card_011 (16/11): 20 dias sem card; mediana 121 (n=11). Janela do dono fechada; dado confirma pausar/retrabalhar.",
+        "Reconfirmado: hook contrarian (343, n=29) > myth (302, n=17); slot 14h UTC motor (305, 21 dias distintos), 20h morto (134,5, 24 dias — onde o versus e despejado)."
+      ],
+      "key_decisions": [
+        "EXECUTADO (fix de codigo): escape 'distinct_formulas' REMOVIDO do quality_gate.py — versus so passa com marca mainstream de massa. Testado nos 32 vs_ reais: 3 passam (vs_009/025/030), 29 bloqueiam (incl. os 7 distinct_formulas). Isolado ao template versus, engine 14h intacto, sem risco de blackout.",
+        "+1 vencedor (der_nitrato_dose 404); familia nitrato/beterraba confirmada (2 hits).",
+        "failure_log: root cause do vazamento nº2 + card_* parado registrados.",
+        "REESCALADO ao Victor (fora do alcance do loop): (a) blackout recorrente (23-29/11) — investigar por que a rotina diaria para; (b) horario dos dispatches (versus ainda sai 20h, slot morto); (c) claim-check 0 publicados 5+ semanas apos a diretriz; (d) token do Mac expirado (26/08) — 11ª rodada de demografia/comentarios bloqueada; (e) decisao formal sobre a serie card (parada de fato)."
+      ]
     }
   ],
   "account": {
